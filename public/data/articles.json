@@ -2729,7 +2729,128 @@
       ],
       "updatedAt": "2026-09-04T00:00:00.000Z",
       "verificationNote": "Reviewed September 4, 2026 against NBC News coverage and the current Google News coverage index. This is an original synthesis, not a claim of original reporting."
+    },
+
+{
+  "id": 11,
+  "slug": "southern-california-earthquake-more-than-100-aftershocks-hit-los-angeles",
+  "metaTitle": "California Earthquake: More Than 100 Aftershocks Rattle Los Angeles",
+  "metaDescription": "A magnitude 5.0 earthquake near Manhattan Beach rattled Southern California, triggering more than 100 aftershocks and prompting building inspections.",
+  "title": "California Earthquake: More Than 100 Aftershocks Rattle Los Angeles",
+  "excerpt": "Southern California experienced a series of earthquakes after a magnitude 5.0 tremor struck near Manhattan Beach. More than 100 aftershocks were recorded, prompting safety inspections and renewed earthquake preparedness warnings.",
+  "category": "u.s",
+  "eyebrow": "U.S.",
+  "newsType": "breaking",
+  "type": "normal",
+  "date": "30/11/2026",
+  "readTime": "6 min read",
+  "isPublished": "true",
+  "authorSlug": "public-life-editor",
+  "image": "/images/illustrations/california-earthquake-los-angeles-aftershocks.webp",
+  "imageAlt": "Editorial illustration showing earthquake activity near Los Angeles and Southern California",
+  "keywords": [
+    "California earthquake November 2026",
+    "Los Angeles earthquake",
+    "Manhattan Beach earthquake",
+    "Southern California aftershocks",
+    "USGS earthquake report",
+    "California earthquake safety",
+    "BusinessStandard.org"
+  ],
+  "keyTakeaways": [
+    "A magnitude 5.0 earthquake struck near Manhattan Beach on November 28, 2026.",
+    "More than 100 aftershocks were recorded following the initial earthquake.",
+    "Some buildings and businesses reported damage, including shattered glass and fallen fixtures.",
+    "Authorities reported no injuries in Manhattan Beach and continued safety inspections.",
+    "Seismologists warned that additional aftershocks could occur."
+  ],
+  "quote": "Earthquake preparedness remains essential even when the initial damage appears limited.",
+  "content": [
+    {
+      "type": "heading",
+      "text": "What happened"
+    },
+    {
+      "type": "paragraph",
+      "text": "A magnitude 5.0 earthquake struck offshore near Manhattan Beach in Los Angeles County, California, on November 28, 2026. The earthquake was felt across several parts of Southern California and was followed by a significant sequence of aftershocks. By November 29, more than 100 aftershocks had been recorded, according to reporting by the Los Angeles Times and other local news organizations."
+    },
+    {
+      "type": "heading",
+      "text": "Aftershocks continue across Southern California"
+    },
+    {
+      "type": "paragraph",
+      "text": "The initial earthquake occurred at approximately 9:30 a.m. local time on Saturday. Several additional tremors followed, including an aftershock measuring approximately magnitude 4.5. The U.S. Geological Survey recorded the main earthquake offshore southwest of Manhattan Beach. Seismologists described the sequence as relatively active and said further smaller earthquakes were possible over the following days."
+    },
+    {
+      "type": "heading",
+      "text": "Damage inspections and public safety"
+    },
+    {
+      "type": "paragraph",
+      "text": "Local authorities began inspecting buildings and public infrastructure after the earthquake. Manhattan Beach reported damage at several properties, with some receiving red or yellow safety tags. Reports also described shattered glass at Los Angeles International Airport, damaged fixtures and minor business property damage. Emergency officials reported no injuries in Manhattan Beach, while inspections continued."
+    },
+    {
+      "type": "heading",
+      "text": "What scientists are saying"
+    },
+    {
+      "type": "paragraph",
+      "text": "Seismologists explained that aftershocks are a normal part of earthquake activity, although their number and strength can vary. Caltech seismologist Lucy Jones described the sequence as relatively robust. Scientists warned that additional earthquakes were possible, with most expected to be smaller than the initial tremor. However, stronger aftershocks could still cause damage, particularly near the epicenter."
+    },
+    {
+      "type": "heading",
+      "text": "Impact on Los Angeles residents"
+    },
+    {
+      "type": "paragraph",
+      "text": "The earthquake renewed concerns about emergency preparedness across the Los Angeles metropolitan area. Residents reported feeling the tremors in multiple communities, while businesses reviewed their properties for damage. Public authorities encouraged residents to remain alert, check their surroundings and prepare emergency supplies. Even moderate earthquakes can disrupt transportation, business operations and essential services."
+    },
+    {
+      "type": "heading",
+      "text": "Why earthquake preparedness matters"
+    },
+    {
+      "type": "paragraph",
+      "text": "Southern California is located in an active seismic region, making earthquake readiness an important public safety priority. Residents should secure heavy furniture, identify safe places inside their homes and maintain emergency supplies. Authorities also recommend knowing how to shut off utilities when necessary and following official emergency alerts rather than relying on unverified social media reports."
+    },
+    {
+      "type": "heading",
+      "text": "What to watch next"
+    },
+    {
+      "type": "paragraph",
+      "text": "The next developments will include updated USGS earthquake measurements, building inspection results and further assessments from local emergency agencies. Residents should monitor official alerts for additional seismic activity. Scientists will continue evaluating the aftershock pattern to better understand how the earthquake sequence may develop."
     }
+  ],
+  "whyItMatters": "The earthquake highlights the continuing seismic risks facing Southern California. Its aftershocks and property damage reinforce the importance of emergency preparedness, infrastructure inspections and accurate public safety information.",
+  "whatToWatch": "Follow USGS earthquake updates, Caltech seismic assessments, local emergency announcements and further building inspection reports.",
+  "sources": [
+    {
+      "name": "Associated Press — Aftershocks expected to continue following California earthquake",
+      "url": "https://apnews.com/article/75fff8c44da8aa851c23e531baecce80",
+      "type": "News reporting"
+    },
+    {
+      "name": "CBS Los Angeles — Earthquakes continue overnight",
+      "url": "https://www.cbsnews.com/losangeles/news/los-angeles-area-earthquakes-continue-overnight/",
+      "type": "Local news reporting"
+    },
+    {
+      "name": "U.S. Geological Survey — Earthquake ShakeAlert information",
+      "url": "https://earthquake.usgs.gov/pdl/products/urn%3Ausgs-product%3Aew%3Ashake-alert%3Aew1795887030%3A1795887279000/contents/summary.pdf",
+      "type": "Official scientific source"
+    },
+    {
+      "name": "Los Angeles Times — Aftershocks keep rattling Los Angeles",
+      "url": "https://www.latimes.com/california/story/2026-11-29/la-me-aftershocks-la-quake",
+      "type": "News reporting"
+    }
+  ],
+  "updatedAt": "2026-11-30T00:00:00.000Z",
+  "verificationNote": "Prepared November 30, 2026 using AP, CBS Los Angeles, USGS and Los Angeles Times reporting. Original editorial synthesis, not original reporting."
+}
+
   ],
   "business": [
     {
@@ -4416,6 +4537,7 @@
       ],
       "updatedAt": "2026-11-25T00:00:00.000Z"
     },
+    
     {
   "id": 14,
   "slug": "black-friday-shoppers-stock-up-everyday-essentials-november-2026",
