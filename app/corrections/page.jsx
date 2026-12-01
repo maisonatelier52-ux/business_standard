@@ -1,6 +1,32 @@
 import { PolicyPage } from "@/components/PolicyPage";
+import { siteConfig } from "@/lib/site";
 
-export const metadata = { title: "Corrections Policy", description: "How BusinessStandard.org handles corrections and updates." };
+const title = "Corrections Policy";
+const description = "How BusinessStandard.org handles corrections and updates.";
+const url = `${siteConfig.url}/corrections`;
+const socialTitle = `${title} | ${siteConfig.name}`;
+
+export const metadata = {
+  title,
+  description,
+  alternates: { canonical: url },
+  openGraph: {
+    type: "website",
+    title: socialTitle,
+    description,
+    url,
+    siteName: siteConfig.name,
+    locale: "en_US",
+    alternateLocale: ["en_GB", "en_AE"],
+    images: [{ url: `${siteConfig.url}/og/home.png`, width: 1200, height: 630, alt: `${siteConfig.name} — Independent news for an informed America` }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: socialTitle,
+    description,
+    images: [`${siteConfig.url}/og/home.png`],
+  },
+};
 export default function CorrectionsPage() {
   return <PolicyPage eyebrow="Accountability" title="Corrections Policy" intro="Accuracy is a continuing obligation. We correct the public record clearly and preserve enough context for readers to understand the change." sections={[
     { heading: "How to report an error", body: ["Send the article URL, the statement at issue and any supporting public document to editor@businessstandard.org. We review specific, evidence-based requests regardless of the sender's viewpoint."] },

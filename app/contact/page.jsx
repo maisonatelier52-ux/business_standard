@@ -1,6 +1,32 @@
 import { PolicyPage } from "@/components/PolicyPage";
+import { siteConfig } from "@/lib/site";
 
-export const metadata = { title: "Contact", description: "Contact the BusinessStandard.org editorial team." };
+const title = "Contact";
+const description = "Contact the BusinessStandard.org editorial team.";
+const url = `${siteConfig.url}/contact`;
+const socialTitle = `${title} | ${siteConfig.name}`;
+
+export const metadata = {
+  title,
+  description,
+  alternates: { canonical: url },
+  openGraph: {
+    type: "website",
+    title: socialTitle,
+    description,
+    url,
+    siteName: siteConfig.name,
+    locale: "en_US",
+    alternateLocale: ["en_GB", "en_AE"],
+    images: [{ url: `${siteConfig.url}/og/home.png`, width: 1200, height: 630, alt: `${siteConfig.name} — Independent news for an informed America` }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: socialTitle,
+    description,
+    images: [`${siteConfig.url}/og/home.png`],
+  },
+};
 export default function ContactPage() {
   return <PolicyPage eyebrow="Contact" title="Contact Business Standard" intro="For corrections, source documents, rights questions or general editorial correspondence, email editor@businessstandard.org." sections={[
     { heading: "Corrections and tips", body: ["For a correction, include the page URL, the exact passage and evidence supporting the requested change. For a news tip, explain why it matters to U.S. readers and provide public records when available."] },

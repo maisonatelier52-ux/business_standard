@@ -1,6 +1,32 @@
 import { PolicyPage } from "@/components/PolicyPage";
+import { siteConfig } from "@/lib/site";
 
-export const metadata = { title: "Terms and Conditions", description: "Terms governing use of BusinessStandard.org." };
+const title = "Terms and Conditions";
+const description = "Terms governing use of BusinessStandard.org.";
+const url = `${siteConfig.url}/terms`;
+const socialTitle = `${title} | ${siteConfig.name}`;
+
+export const metadata = {
+  title,
+  description,
+  alternates: { canonical: url },
+  openGraph: {
+    type: "website",
+    title: socialTitle,
+    description,
+    url,
+    siteName: siteConfig.name,
+    locale: "en_US",
+    alternateLocale: ["en_GB", "en_AE"],
+    images: [{ url: `${siteConfig.url}/og/home.png`, width: 1200, height: 630, alt: `${siteConfig.name} — Independent news for an informed America` }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: socialTitle,
+    description,
+    images: [`${siteConfig.url}/og/home.png`],
+  },
+};
 export default function TermsPage() {
   return <PolicyPage eyebrow="Legal" title="Terms & Conditions" intro="These terms govern access to BusinessStandard.org and are intended to protect readers, sources and the publication's independent editorial work." sections={[
     { heading: "Informational purpose", body: ["BusinessStandard.org publishes news synthesis, analysis and explainers for general information. Nothing on the site is personalized legal, financial, medical or investment advice. Readers should consult an appropriately qualified professional before acting on high-stakes matters."] },

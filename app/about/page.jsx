@@ -2,11 +2,31 @@ import Link from "next/link";
 import { authors } from "@/data/news";
 import { siteConfig } from "@/lib/site";
 
+const title = "About Us";
+const description = `Learn how ${siteConfig.name} researches, sources and edits independent U.S.-focused news.`;
+const url = `${siteConfig.url}/about`;
+const socialTitle = `${title} | ${siteConfig.name}`;
+
 export const metadata = {
-  title: "About Us",
-  description: `Learn how ${siteConfig.name} researches, sources and edits independent U.S.-focused news.`,
-  openGraph: { title: `About ${siteConfig.name}`, description: `How BusinessStandard.org verifies, explains and corrects its journalism.`, images: [{ url: `${siteConfig.url}/og/about.png`, width: 1200, height: 630 }] },
-  twitter: { card: "summary_large_image", images: [`${siteConfig.url}/og/about.png`] },
+  title,
+  description,
+  alternates: { canonical: url },
+  openGraph: {
+    type: "website",
+    title: socialTitle,
+    description,
+    url,
+    siteName: siteConfig.name,
+    locale: "en_US",
+    alternateLocale: ["en_GB", "en_AE"],
+    images: [{ url: `${siteConfig.url}/og/home.png`, width: 1200, height: 630, alt: `${siteConfig.name} — Independent news for an informed America` }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: socialTitle,
+    description,
+    images: [`${siteConfig.url}/og/home.png`],
+  },
 };
 
 const SHELL = "w-[min(1240px,calc(100%-40px))] max-[780px]:w-[min(100%-28px,1240px)] mx-auto";

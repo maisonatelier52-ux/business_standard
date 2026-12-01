@@ -1,6 +1,32 @@
 import { PolicyPage } from "@/components/PolicyPage";
+import { siteConfig } from "@/lib/site";
 
-export const metadata = { title: "Editorial Standards", description: "Sourcing, attribution and correction standards at BusinessStandard.org." };
+const title = "Editorial Standards";
+const description = "Sourcing, attribution and correction standards at BusinessStandard.org.";
+const url = `${siteConfig.url}/editorial-standards`;
+const socialTitle = `${title} | ${siteConfig.name}`;
+
+export const metadata = {
+  title,
+  description,
+  alternates: { canonical: url },
+  openGraph: {
+    type: "website",
+    title: socialTitle,
+    description,
+    url,
+    siteName: siteConfig.name,
+    locale: "en_US",
+    alternateLocale: ["en_GB", "en_AE"],
+    images: [{ url: `${siteConfig.url}/og/home.png`, width: 1200, height: 630, alt: `${siteConfig.name} — Independent news for an informed America` }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: socialTitle,
+    description,
+    images: [`${siteConfig.url}/og/home.png`],
+  },
+};
 export default function StandardsPage() {
   return <PolicyPage eyebrow="Trust" title="Editorial Standards" intro="Our job is to make the verified core of a story clear, attribute it honestly and show readers where uncertainty remains." sections={[
     { heading: "Verification and attribution", body: ["We prefer primary documents and named, reputable reporting. Consequential claims should be checked against more than one source when possible. Each article lists the public sources used for review and identifies the piece as synthesis unless original reporting is explicitly documented."] },

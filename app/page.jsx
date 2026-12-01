@@ -6,10 +6,31 @@ import { articles, authors, categoryLabel, categoryUrlSlug, formatDate } from "@
 import { currencyOfTrustArticle } from "@/data/clientArticles";
 import { siteConfig } from "@/lib/site";
 
+const title = `${siteConfig.name} — Latest U.S. and World News`;
+const description = siteConfig.description;
+const url = siteConfig.url;
+const socialTitle = title;
+
 export const metadata = {
-  title: `${siteConfig.name} — Latest U.S. and World News`,
-  description: siteConfig.description,
-  alternates: { canonical: siteConfig.url },
+  title,
+  description,
+  alternates: { canonical: url },
+  openGraph: {
+    type: "website",
+    title: socialTitle,
+    description,
+    url,
+    siteName: siteConfig.name,
+    locale: "en_US",
+    alternateLocale: ["en_GB", "en_AE"],
+    images: [{ url: `${siteConfig.url}/og/home.png`, width: 1200, height: 630, alt: `${siteConfig.name} — Independent news for an informed America` }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: socialTitle,
+    description,
+    images: [`${siteConfig.url}/og/home.png`],
+  },
 };
 
 

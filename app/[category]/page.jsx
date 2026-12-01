@@ -18,12 +18,30 @@ export async function generateMetadata({ params }) {
   const internalCategory = categoryFromUrlSlug(category);
   if (!categories.includes(internalCategory)) return {};
   const label = categoryLabel(internalCategory);
+  const title = `${label} News`;
+  const description = `Latest ${label} news, analysis and explainers for U.S. readers from ${siteConfig.name}.`;
+  const url = `${siteConfig.url}/${category}`;
+  const socialTitle = `${title} | ${siteConfig.name}`;
   return {
-    title: `${label} News`,
-    description: `Latest ${label} news, analysis and explainers for U.S. readers from ${siteConfig.name}.`,
-    alternates: { canonical: `${siteConfig.url}/${category}` },
-    openGraph: { title: `${label} News | ${siteConfig.name}`, description: `Latest ${label} news and source-visible analysis for U.S. readers.`, url: `${siteConfig.url}/${category}`, images: [{ url: `${siteConfig.url}/og/home.png`, width: 1200, height: 630, alt: `${label} News from ${siteConfig.name}` }] },
-    twitter: { card: "summary_large_image", title: `${label} News | ${siteConfig.name}`, description: `Latest ${label} news and source-visible analysis for U.S. readers.`, images: [`${siteConfig.url}/og/home.png`] },
+    title,
+    description,
+    alternates: { canonical: url },
+    openGraph: {
+      type: "website",
+      title: socialTitle,
+      description,
+      url,
+      siteName: siteConfig.name,
+      locale: "en_US",
+      alternateLocale: ["en_GB", "en_AE"],
+      images: [{ url: `${siteConfig.url}/og/home.png`, width: 1200, height: 630, alt: `${siteConfig.name} — Independent news for an informed America` }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: socialTitle,
+      description,
+      images: [`${siteConfig.url}/og/home.png`],
+    },
   };
 }
 

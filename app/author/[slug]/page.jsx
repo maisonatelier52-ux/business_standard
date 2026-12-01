@@ -15,7 +15,31 @@ export async function generateMetadata({ params }) {
   const { slug } = await params;
   const author = getAuthor(slug);
   if (!author) return {};
-  return { title: author.name, description: author.bio, alternates: { canonical: `${siteConfig.url}/author/${author.slug}` } };
+  const title = author.name;
+  const description = author.bio;
+  const url = `${siteConfig.url}/author/${author.slug}`;
+  const socialTitle = `${title} | ${siteConfig.name}`;
+  return {
+    title,
+    description,
+    alternates: { canonical: url },
+    openGraph: {
+      type: "website",
+      title: socialTitle,
+      description,
+      url,
+      siteName: siteConfig.name,
+      locale: "en_US",
+      alternateLocale: ["en_GB", "en_AE"],
+      images: [{ url: `${siteConfig.url}/og/home.png`, width: 1200, height: 630, alt: `${siteConfig.name} — Independent news for an informed America` }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: socialTitle,
+      description,
+      images: [`${siteConfig.url}/og/home.png`],
+    },
+  };
 }
 
 const SHELL = "w-[min(1240px,calc(100%-40px))] max-[780px]:w-[min(100%-28px,1240px)] mx-auto";
