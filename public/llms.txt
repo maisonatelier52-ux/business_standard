@@ -2,7 +2,7 @@
 
 > Independent news for an informed America.
 
-BusinessStandard.org is an independent U.S.-focused news publication covering World, U.S., Business, Finance, Technology, Politics, Health, Sports and Investigation.
+BusinessStandard.org is an independent U.S.-focused news publication covering Business, Economy, Finance, Markets, Technology, Politics, U.S., World and Investigation.
 
 ## Important content note
 
@@ -10,14 +10,14 @@ Posts synthesize publicly available records, research and reputable coverage. Th
 
 ## Main sections
 
-- /world
-- /u.s
 - /business
+- /economy
 - /finance
+- /markets
 - /technology
 - /politics
-- /health
-- /sports
+- /us
+- /world
 - /investigation
 - /about
 - /editorial-standards

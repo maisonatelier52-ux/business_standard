@@ -56,11 +56,21 @@ function sectionsFromContent(content) {
 
 function buildArticles() {
   const all = [];
+  const seenRoutes = new Set();
+  const seenIds = new Set();
   for (const [category, items] of Object.entries(articlesByCategory)) {
     for (const item of items) {
+      if (item.category !== category) throw new Error(`Mismatched article category: ${item.category}/${item.slug}`);
+      if (item.isPublished === false || item.isPublished === "false") continue;
+      const route = `${item.category}/${item.slug}`;
+      if (seenRoutes.has(route)) throw new Error(`Duplicate article route: ${route}`);
+      seenRoutes.add(route);
+      const id = `${category}-${item.id}`;
+      if (seenIds.has(id)) throw new Error(`Duplicate article ID: ${id}`);
+      seenIds.add(id);
       const publishedAt = parseDdMmYyyy(item.date).toISOString();
       all.push({
-        id: `${category}-${item.id}`,
+        id,
         slug: item.slug,
         title: item.title,
         category: item.category,
@@ -81,6 +91,7 @@ function buildArticles() {
         whyItMatters: item.whyItMatters,
         whatToWatch: item.whatToWatch,
         verificationNote: item.verificationNote,
+        editorialReviewRequired: Boolean(item.editorialReviewRequired),
         sources: item.sources || [],
         sections: sectionsFromContent(item.content),
       });
@@ -92,7 +103,14 @@ function buildArticles() {
 
 export const articles = buildArticles();
 
-export const categories = Array.from(new Set(articles.map((article) => article.category)));
+// Configured categories can exist before their first original article is added.
+export const categories = Object.keys(articlesByCategory);
+
+// Only posts explicitly published in this category belong in its feed.
+export function getCategoryArticles(category) {
+  if (!categories.includes(category)) return [];
+  return articles.filter((article) => article.category === category);
+}
 
 export function getArticle(category, slug) {
   return articles.find(

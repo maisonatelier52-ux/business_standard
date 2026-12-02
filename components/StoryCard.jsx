@@ -7,6 +7,7 @@ export function StoryCard({
   article,
   variant = "default",
   priority = false,
+  displayCategory = article.category,
 }) {
   const isOverlay = variant === "overlay";
   const isHorizontal = variant === "horizontal";
@@ -103,7 +104,7 @@ const imageAspect = isLead
         </span>
       </Link>
       <div className={copyClass}>
-        <Link className={categoryClass} href={`/${categoryUrlSlug(article.category)}`}>{categoryLabel(article.category)}</Link>
+        <Link className={categoryClass} href={`/${categoryUrlSlug(displayCategory)}`}>{categoryLabel(displayCategory)}</Link>
         <h3 className={h3Class}><Link href={`/${categoryUrlSlug(article.category)}/${article.slug}`}>{article.title}</Link></h3>
         {(isLead || isDefault) && <p className={pClass}>{article.summary}</p>}
         <div className={metaClass}>

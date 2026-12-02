@@ -1,7 +1,7 @@
 // Static client article: "The Currency of Trust".
 // Lives outside public/data/articles.json on purpose, so it never changes
-// the generated article list/counts. It is pinned by hand on the homepage
-// and on the Business category page, and rendered by
+// the generated article list/counts. It is featured in the homepage spotlight
+// and the Business category hero row, and rendered by
 // components/clientArticlePage.jsx.
 
 export const CURRENCY_OF_TRUST_SLUG = "julio-herrera-velutini-banking-legacy-currency-of-trust";

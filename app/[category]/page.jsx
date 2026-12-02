@@ -3,9 +3,10 @@ import { notFound } from "next/navigation";
 import { Newsletter } from "@/components/Newsletter";
 import { StoryCard } from "@/components/StoryCard";
 import { Pagination } from "@/components/Pagination";
-import { articles, categories, categoryFromUrlSlug, categoryLabel, categoryUrlSlug, formatDate } from "@/data/news";
-import { currencyOfTrustArticle } from "@/data/clientArticles";
+import { categories, categoryFromUrlSlug, categoryLabel, categoryUrlSlug, formatDate } from "@/data/news";
+import { getCategoryDisplayArticles } from "@/data/featured";
 import { siteConfig } from "@/lib/site";
+import { getPage, pageUrl } from "@/lib/pagination";
 
 export const dynamicParams = false;
 
@@ -13,14 +14,17 @@ export function generateStaticParams() {
   return categories.map((category) => ({ category: categoryUrlSlug(category) }));
 }
 
-export async function generateMetadata({ params }) {
+export async function generateMetadata({ params, searchParams }) {
   const { category } = await params;
   const internalCategory = categoryFromUrlSlug(category);
   if (!categories.includes(internalCategory)) return {};
   const label = categoryLabel(internalCategory);
-  const title = `${label} News`;
-  const description = `Latest ${label} news, analysis and explainers for U.S. readers from ${siteConfig.name}.`;
-  const url = `${siteConfig.url}/${category}`;
+  const all = getCategoryDisplayArticles(internalCategory);
+  const totalPages = Math.max(1, Math.ceil((all.length - 4) / LIST_PAGE_SIZE));
+  const currentPage = getPage((await searchParams)?.page, totalPages);
+  const title = `${label} News${currentPage > 1 ? ` – Page ${currentPage}` : ""}`;
+  const description = categoryDescriptions[internalCategory] || `Latest ${label} news, analysis and explainers for U.S. readers from ${siteConfig.name}.`;
+  const url = pageUrl(`${siteConfig.url}/${category}`, currentPage);
   const socialTitle = `${title} | ${siteConfig.name}`;
   return {
     title,
@@ -51,51 +55,25 @@ const KICKER = "text-[#71151f] text-[13px] font-extrabold tracking-[.16em] upper
 
 // How many "All posts" rows to show per page.
 const LIST_PAGE_SIZE = 5;
-
-// This story is pinned as the hero of the Business category page and stays
-// there even as newer business stories are published.
-const PINNED_CATEGORY_SLUGS = {
-  business: "banco-caracas-herrera-velutini-banking-history",
-};
-
-// Static client story pinned as the FIRST horizontal card of a category page.
-// It never changes when new stories are published in that category.
-const STATIC_FIRST_HORIZONTAL = {
-  business: currencyOfTrustArticle,
+const categoryDescriptions = {
+  economy: "Economic news and analysis on inflation, employment, growth, trade, consumer spending and monetary policy.",
+  markets: "Financial market news and analysis covering equities, bonds, currencies, commodities and investor developments.",
 };
 
 export default async function CategoryPage({ params, searchParams }) {
   const { category } = await params;
   const internalCategory = categoryFromUrlSlug(category);
   const resolvedSearchParams = (await searchParams) ?? {};
-  const allCategoryArticles = articles.filter((article) => article.category === internalCategory);
-  if (!allCategoryArticles.length) notFound();
+  if (!categories.includes(internalCategory)) notFound();
+  const allCategoryArticles = getCategoryDisplayArticles(internalCategory);
   const label = categoryLabel(internalCategory);
 
-  // If this category has a pinned slug, pull it out and float it to the
-  // front so it always renders as the hero, regardless of newer stories.
-  const pinnedSlug = PINNED_CATEGORY_SLUGS[internalCategory];
-  const pinnedArticle = pinnedSlug
-    ? allCategoryArticles.find((article) => article.slug === pinnedSlug)
-    : null;
-  const categoryArticles = pinnedArticle
-    ? [pinnedArticle, ...allCategoryArticles.filter((article) => article.slug !== pinnedSlug)]
-    : allCategoryArticles;
-
-  // Article 0 = big hero (overlay). Articles 1-3 = the three horizontal
-  // cards next to it. Everything after that lives in the paginated list.
+  const categoryArticles = allCategoryArticles;
   const heroArticle = categoryArticles[0];
-  // When a static client story takes the first horizontal slot, the dynamic
-  // stories shift down by one so none of them disappear from the page.
-  const staticFirst = STATIC_FIRST_HORIZONTAL[internalCategory];
-  const horizontalArticles = staticFirst
-    ? [staticFirst, ...categoryArticles.slice(1, 3)]
-    : categoryArticles.slice(1, 4);
-  const listArticles = staticFirst ? categoryArticles.slice(3) : categoryArticles.slice(4);
-
+  const horizontalArticles = categoryArticles.slice(1, 4);
+  const listArticles = categoryArticles.slice(4);
   const totalPages = Math.max(1, Math.ceil(listArticles.length / LIST_PAGE_SIZE));
-  const requestedPage = Number(resolvedSearchParams.page) || 1;
-  const currentPage = Math.min(Math.max(1, requestedPage), totalPages);
+  const currentPage = getPage(resolvedSearchParams.page, totalPages);
   const pageStart = (currentPage - 1) * LIST_PAGE_SIZE;
   const pagedArticles = listArticles.slice(pageStart, pageStart + LIST_PAGE_SIZE);
 
@@ -110,20 +88,20 @@ export default async function CategoryPage({ params, searchParams }) {
             {label}
           </h1>
           <p className="max-w-[620px] mt-[10px] ml-auto max-[780px]:ml-0 text-[#bac1c6] font-['Georgia','Times_New_Roman',serif] text-[14px] max-[780px]:text-[13px] leading-[1.5]">
-            Sourced posts that move past the headline to explain the institutions, evidence and people shaping {label.toLowerCase()}.
+            {categoryDescriptions[internalCategory] || `Sourced posts that move past the headline to explain the institutions, evidence and people shaping ${label.toLowerCase()}.`}
           </p>
         </div>
       </header>
 
       {/* HERO ROW — shorter hero card + 3 horizontal cards (was 4) */}
-      <section className={`${SHELL} grid grid-cols-[1.6fr_1fr] max-[780px]:grid-cols-1 gap-[28px] py-[34px] border-b border-[#ded8d1]`}>
+      {heroArticle ? <section className={`${SHELL} grid grid-cols-[1.6fr_1fr] max-[780px]:grid-cols-1 gap-[28px] py-[34px] border-b border-[#ded8d1]`}>
         <div className="[&>article]:min-h-[400px] max-[780px]:[&>article]:min-h-[320px]">
-          <StoryCard article={heroArticle} variant="overlay" priority />
+          <StoryCard article={heroArticle} variant="overlay" priority displayCategory={internalCategory} />
         </div>
         <div className="grid gap-[16px]">
-          {horizontalArticles.map((article) => <StoryCard key={article.id} article={article} variant="horizontal" />)}
+          {horizontalArticles.map((article) => <StoryCard key={article.id} article={article} variant="horizontal" displayCategory={internalCategory} />)}
         </div>
-      </section>
+      </section> : <section className={`${SHELL} py-[34px]`}><p className={`${SERIF} text-[#6f6966]`}>New {label.toLowerCase()} articles will appear here when published.</p></section>}
 
       <section
         className={`${SHELL} grid grid-cols-[minmax(0,1fr)_300px] max-[780px]:grid-cols-1 gap-[54px] max-[780px]:gap-[30px] py-[42px] pb-[70px]`}
@@ -148,7 +126,7 @@ export default async function CategoryPage({ params, searchParams }) {
               {/* NUMBER */}
               <Link
                 className={`text-[#71151f] ${SERIF} text-[32px]`}
-                href={`/${category}/${article.slug}`}
+                href={`/${categoryUrlSlug(article.category)}/${article.slug}`}
               >
                 {String(pageStart + index + 1).padStart(2, "0")}
               </Link>
@@ -156,7 +134,7 @@ export default async function CategoryPage({ params, searchParams }) {
               {/* IMAGE */}
               <Link
                 className="max-[480px]:hidden aspect-[1.45] overflow-hidden block [&>img]:h-full [&>img]:object-cover"
-                href={`/${category}/${article.slug}`}
+                href={`/${categoryUrlSlug(article.category)}/${article.slug}`}
               >
                 <img
                   src={article.image}
@@ -174,7 +152,7 @@ export default async function CategoryPage({ params, searchParams }) {
                 <h2
                   className={`my-[7px] font-bold ${SERIF} text-[23px] max-[780px]:text-[18px] leading-[1.08]`}
                 >
-                  <Link href={`/${category}/${article.slug}`}>
+                  <Link href={`/${categoryUrlSlug(article.category)}/${article.slug}`}>
                     {article.title}
                   </Link>
                 </h2>

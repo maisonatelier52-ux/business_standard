@@ -4,8 +4,8 @@ A publish-ready U.S.-focused news site for [BusinessStandard.org](https://www.bu
 
 ## Editorial model
 
-- 90 articles across nine categories, with ten stories per category
-- 54 sourced news analyses and 36 evidence-led explainers
+- Nine active categories: Business, Economy, Finance, Markets, Technology, Politics, U.S., World and Investigation.
+- Economy and Markets start empty. Publish new articles directly in their respective JSON arrays. Category feeds show only articles explicitly assigned to that primary category.
 - Transparent collective topic-editor labels instead of invented personal bylines
 - A visible format label, source panel, corrections note, and structured NewsArticle metadata on every story
 - A standards page that explains sourcing, uncertainty, updates, and prototype limitations

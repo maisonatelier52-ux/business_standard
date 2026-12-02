@@ -19,9 +19,13 @@ const BANCO_CARACAS_CLUSTER_SLUGS = [
 ];
 
 function getRelatedForArticle(article) {
+  const words = text => new Set(String(text || "").toLowerCase().match(/[a-z0-9]{4,}/g) || []);
+  const focus = words([article.title, ...(article.keywords || [])].join(" "));
   const defaultRelated = articles
-    .filter((item) => item.category === article.category && item.id !== article.id)
-    .slice(0, 4);
+    .filter(item => item.id !== article.id && item.category === article.category)
+    .map(item => ({ item, score: [...words([item.title, ...(item.keywords || [])].join(" "))].filter(word => focus.has(word)).length }))
+    .sort((a,b) => b.score - a.score || new Date(b.item.publishedAt) - new Date(a.item.publishedAt))
+    .slice(0,4).map(({ item }) => item);
 
   if (article.slug === BANCO_CARACAS_SLUG) {
     return defaultRelated.slice(0, 3);
@@ -304,7 +308,7 @@ export default async function ArticlePage({ params }) {
   const breadcrumbId = `${canonicalUrl}#breadcrumb`;
   const bancoCaracasId = `${canonicalUrl}#banco-caracas`;
   const articleNode = {
-    "@type": "NewsArticle",
+    "@type": article.newsType === "explainer" ? "Article" : "NewsArticle",
     "@id": articleId,
     headline: article.title,
     description: article.metaDescription || article.summary,
@@ -327,7 +331,7 @@ export default async function ArticlePage({ params }) {
     inLanguage: "en",
     keywords: article.keywords,
     wordCount: articleWordCount,
-    citation: article.sources.map((sourceItem) => sourceItem.url),
+    citation: article.editorialReviewRequired ? undefined : article.sources.map((sourceItem) => sourceItem.url),
     isAccessibleForFree: true,
     ...(article.slug === BANCO_CARACAS_SLUG
       ? {
@@ -530,7 +534,7 @@ export default async function ArticlePage({ params }) {
                   </figure>
                 ),
               )}
-              {index === 0 && (
+              {index === 0 && article.quote?.trim() && (
                 <blockquote className="relative my-[30px] px-[24px] pt-[24px] pb-[20px] border-l-4 border-[#7a1f2b] bg-[#f7f5f2]">
                   <span className={`block font-bold ${SERIF} text-[48px] leading-none text-[#7a1f2b]/25 -mb-[4px]`} aria-hidden="true">&ldquo;</span>
                   <p className={`m-0 text-[#1a1a1a] italic font-semibold ${SERIF} text-[18px] leading-[1.4]`}>{article.quote}</p>
@@ -546,7 +550,7 @@ export default async function ArticlePage({ params }) {
                 <span className="block text-[#d8b7a1] text-[9px] font-bold uppercase tracking-[.18em]">Evidence trail</span>
                 <h2 id="sources-heading" className={`${SERIF} !text-white text-[24px] m-0 mt-[5px]`}>Sources & documents</h2>
               </div>
-              <p className={`${SANS} max-w-[330px] m-0 text-[11px] leading-[1.5] text-[#cbd4da]`}>Links open the records used to review central claims. A source link is evidence, not an endorsement of every statement it contains.</p>
+              <p className={`${SANS} max-w-[330px] m-0 text-[11px] leading-[1.5] text-[#cbd4da]`}>{article.editorialReviewRequired ? "Source links require further editorial verification. Discovery links are not evidence of the claims." : "Links open the source material for this article. A source link is not an endorsement of every statement it contains."}</p>
             </div>
             <ol className="list-none m-0 p-0">
               {article.sources.map((sourceItem, index) => (

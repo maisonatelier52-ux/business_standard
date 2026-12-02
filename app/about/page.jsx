@@ -55,7 +55,7 @@ export default function AboutPage() {
             Ideas that respect<br />your attention.
           </h1>
           <p className="max-w-[650px] ml-auto text-[#c6cdd1] font-['Georgia','Times_New_Roman',serif] text-[19px] leading-[1.6]">
-            BusinessStandard.org is an independent U.S.-focused news publication built around a simple promise: show the evidence, explain the stakes and make uncertainty visible.
+            BusinessStandard.org covers business, finance, economic policy and technology alongside U.S. and world news. Our editorial desk aims to show the evidence, explain the stakes and make uncertainty visible.
           </p>
         </div>
       </section>

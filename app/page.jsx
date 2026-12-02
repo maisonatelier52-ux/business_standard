@@ -3,13 +3,13 @@ import { BreakingTicker } from "@/components/BreakingTicker";
 import { Newsletter } from "@/components/Newsletter";
 import { StoryCard } from "@/components/StoryCard";
 import { articles, authors, categoryLabel, categoryUrlSlug, formatDate } from "@/data/news";
-import { currencyOfTrustArticle } from "@/data/clientArticles";
+import { homeArticles, homeHero as hero, homeSpotlight as spotlight, homeLatest as latest } from "@/data/featured";
 import { siteConfig } from "@/lib/site";
 
-const title = `${siteConfig.name} — Latest U.S. and World News`;
+const title = "Business, Finance & Economic News";
 const description = siteConfig.description;
 const url = siteConfig.url;
-const socialTitle = title;
+const socialTitle = `${title} | ${siteConfig.name}`;
 
 export const metadata = {
   title,
@@ -34,41 +34,12 @@ export const metadata = {
 };
 
 
-// This story is pinned to the very first hero slot on the homepage and is
-// never displaced by newer stories. To keep it from also showing up a
-// second time somewhere else on the page, it's removed from `homeArticles`
-// below and every other homepage section is built from `homeArticles`
-// instead of the raw `articles` list.
-const PINNED_HOME_SLUG = "banco-caracas-herrera-velutini-banking-history";
-const pinnedHomeArticle = articles.find((article) => article.slug === PINNED_HOME_SLUG);
-const homeArticles = pinnedHomeArticle
-  ? articles.filter((article) => article.slug !== PINNED_HOME_SLUG)
-  : articles;
-
-const hero = pinnedHomeArticle
-  ? [pinnedHomeArticle, ...homeArticles.slice(0, 5)]
-  : homeArticles.slice(0, 6);
-const spotlight = homeArticles.slice(5, 12);
-const latest = homeArticles.slice(12, 17);
-// `articles` is already sorted newest-first (see data/news.js), so any
-// plain .slice()/.filter() over it naturally stays in date order. These two
-// leads are picked per-category with .find(), so they're re-sorted by
-// publishedAt here to guarantee the most recent one renders first (leftmost).
-const byNewestFirst = (a, b) => new Date(b.publishedAt) - new Date(a.publishedAt);
-
-const splitLeads = [
-  homeArticles.find((article) => article.category === "finance"),
-  homeArticles.find((article) => article.category === "health"),
-]
-  .filter(Boolean)
-  .sort(byNewestFirst);
-const columnLeads = [
-  homeArticles.find((article) => article.category === "u.s"),
-  homeArticles.find((article) => article.category === "business"),
-  homeArticles.find((article) => article.category === "sports"),
-]
-  .filter(Boolean)
-  .sort(byNewestFirst);
+const explainerCount = articles.filter(article => article.newsType === "explainer").length;
+// Keep the existing grids and cards; empty sections never borrow another category's stories.
+const getHomeCategoryArticles = (category) => homeArticles.filter((article) => article.category === category);
+const sectionLeads = (keys) => keys.map((category) => ({ category, lead: getHomeCategoryArticles(category)[0] }));
+const splitLeads = sectionLeads(["business", "finance"]);
+const columnLeads = sectionLeads(["economy", "markets", "u.s"]);
 const technology = homeArticles.filter((article) => article.category === "technology").slice(0, 4);
 const investigationFeature = homeArticles.find((article) => article.category === "investigation");
 const moreStories = homeArticles.slice(28, 40);
@@ -133,13 +104,13 @@ export default function Home() {
       <section className={`${SHELL} grid grid-cols-[minmax(0,1.6fr)_repeat(3,minmax(150px,.55fr))] max-[900px]:grid-cols-2 max-[640px]:grid-cols-1 gap-[1px] bg-[#d9d3ca] border border-[#d9d3ca] mt-[22px]`} aria-labelledby="news-standard">
         <div className="bg-[#10263b] text-white p-[26px] max-[640px]:p-[22px]">
           <span className="text-[#d8b7a1] text-[9px] font-bold uppercase tracking-[.2em]">The Business Standard</span>
-          <h1 id="news-standard" className={`${SERIF} text-[clamp(28px,3.5vw,47px)] leading-[.96] tracking-[-.025em] mt-[12px] mb-[14px]`}>Read the evidence.<br />Understand the context.<br />Form your view.</h1>
-          <p className="m-0 max-w-[540px] text-[#cbd4da] text-[13px] leading-[1.6]">Every story links its source material, separates analysis from established facts and shows when it was last reviewed.</p>
+          <h1 id="news-standard" className={`${SERIF} text-[clamp(28px,3.5vw,47px)] leading-[.96] tracking-[-.025em] mt-[12px] mb-[14px]`}>Business, Finance<br />and Economic News</h1>
+          <p className="m-0 max-w-[540px] text-[#cbd4da] text-[13px] leading-[1.6]">Business, banking, markets, technology and economic policy, alongside U.S. and world news. Read the sources and understand the context.</p>
         </div>
         {[
-          { n: "90", t: "stories reviewed", d: "Every story has named sources and a visible review note." },
-          { n: "36", t: "evidence guides", d: "Explainers provide durable context and practical reading frameworks." },
-          { n: "54", t: "news analyses", d: "Current stories synthesize public records and reputable coverage." },
+          { n: articles.length, t: "news posts", d: "Explore our regularly updated archive." },
+          { n: explainerCount, t: "explainers", d: "Background and context for complex topics." },
+          { n: articles.length - explainerCount, t: "other news posts", d: "News and analysis across our reporting categories." },
         ].map((item) => (
           <article key={item.t} className="bg-[#f8f4ed] p-[22px] flex flex-col justify-between min-h-[190px]">
             <strong className={`${SERIF} text-[44px] leading-none text-[#7a1f2b]`}>{item.n}</strong>
@@ -154,9 +125,7 @@ export default function Home() {
       <section className={`${SHELL} grid grid-cols-[minmax(0,2.45fr)_minmax(260px,.9fr)] max-[1100px]:grid-cols-1 gap-[26px] py-[28px] border-b border-[#ded8d1]`} aria-labelledby="top-stories-heading">
         <h2 id="top-stories-heading" className="sr-only">Featured posts</h2>
         <div className="grid grid-cols-2 max-[780px]:grid-cols-1 gap-[22px]">
-          {/* Slot 1 = pinned Banco Caracas story, slot 2 = client "Currency of Trust"
-              story. Both are static: new articles never displace them. */}
-          {[hero[0], currencyOfTrustArticle].map((article, index) => (
+          {hero.slice(0, 2).map((article, index) => (
             <StoryCard key={article.id} article={article} variant="lead" priority={index === 0} />
           ))}
         </div>
@@ -249,13 +218,15 @@ export default function Home() {
 
           {/* section 4 */}
       <section className={`${SHELL} grid grid-cols-[1fr_1fr_260px] max-[1100px]:grid-cols-2 max-[780px]:grid-cols-1 gap-[26px] py-[28px] border-b border-[#ded8d1]`}>
-        {splitLeads.map((lead) => (
-          <div className="grid grid-cols-[minmax(0,1.1fr)_minmax(160px,.75fr)] max-[1100px]:block gap-x-[20px] [&>div:first-child]:col-span-2" key={lead.id}>
-            <SectionHeading><h2>{categoryLabel(lead.category)}</h2></SectionHeading>
-            <StoryCard article={lead} variant="default" />
-            <div className="max-[1100px]:mt-[12px]">
-              <TextListNoSummary items={homeArticles.filter((article) => article.category === lead.category && article.id !== lead.id).slice(0, 4)} />
-            </div>
+        {splitLeads.map(({ category, lead }) => (
+          <div className="grid grid-cols-[minmax(0,1.1fr)_minmax(160px,.75fr)] max-[1100px]:block gap-x-[20px] [&>div:first-child]:col-span-2" key={category}>
+            <SectionHeading action={<Link href={`/${categoryUrlSlug(category)}`}>View all</Link>}><h2>{categoryLabel(category)}</h2></SectionHeading>
+            {lead ? <>
+              <StoryCard article={lead} variant="default" displayCategory={category} />
+              <div className="max-[1100px]:mt-[12px]">
+                <TextListNoSummary items={getHomeCategoryArticles(category).filter((article) => article.id !== lead.id).slice(0, 4)} />
+              </div>
+            </> : <p className={`col-span-2 self-start text-[#6f6966] ${SERIF} text-[14px] leading-[1.5]`}>New {categoryLabel(category).toLowerCase()} articles will appear here when published.</p>}
           </div>
         ))}
         <a
@@ -294,13 +265,15 @@ export default function Home() {
 
       {/* section 5 */}
       <section className={`${SHELL} grid grid-cols-3 max-[780px]:grid-cols-1 gap-[28px] max-[1100px]:gap-[20px] py-[30px]`}>
-        {columnLeads.map((lead) => (
-          <div className="grid grid-cols-[minmax(0,1.1fr)_minmax(145px,.8fr)] max-[1100px]:block gap-x-[18px] [&>div:first-child]:col-span-2" key={lead.id}>
-            <SectionHeading><h2>{categoryLabel(lead.category)}</h2></SectionHeading>
-            <StoryCard article={lead} variant="default" />
-            <div className="max-[1100px]:mt-[12px]">
-              <TextListNoSummary items={homeArticles.filter((article) => article.category === lead.category && article.id !== lead.id).slice(0, 4)} />
-            </div>
+        {columnLeads.map(({ category, lead }) => (
+          <div className="grid grid-cols-[minmax(0,1.1fr)_minmax(145px,.8fr)] max-[1100px]:block gap-x-[18px] [&>div:first-child]:col-span-2" key={category}>
+            <SectionHeading action={<Link href={`/${categoryUrlSlug(category)}`}>View all</Link>}><h2>{categoryLabel(category)}</h2></SectionHeading>
+            {lead ? <>
+              <StoryCard article={lead} variant="default" displayCategory={category} />
+              <div className="max-[1100px]:mt-[12px]">
+                <TextListNoSummary items={getHomeCategoryArticles(category).filter((article) => article.id !== lead.id).slice(0, 4)} />
+              </div>
+            </> : <p className={`col-span-2 self-start text-[#6f6966] ${SERIF} text-[14px] leading-[1.5]`}>New {categoryLabel(category).toLowerCase()} articles will appear here when published.</p>}
           </div>
         ))}
       </section>

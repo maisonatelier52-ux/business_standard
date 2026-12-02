@@ -4,6 +4,7 @@ import { Newsletter } from "@/components/Newsletter";
 import { AuthorArticles } from "@/components/AuthorArticles";
 import { articles, authors, getAuthor } from "@/data/news";
 import { siteConfig } from "@/lib/site";
+import { getPage, pageUrl } from "@/lib/pagination";
 
 export const dynamicParams = false;
 
@@ -11,13 +12,15 @@ export function generateStaticParams() {
   return authors.map((author) => ({ slug: author.slug }));
 }
 
-export async function generateMetadata({ params }) {
+export async function generateMetadata({ params, searchParams }) {
   const { slug } = await params;
   const author = getAuthor(slug);
   if (!author) return {};
-  const title = author.name;
+  const total = articles.filter(a => a.authorSlug === slug).length;
+  const page = getPage((await searchParams)?.page, Math.ceil(total / 6));
+  const title = `${author.name}${page > 1 ? ` – Page ${page}` : ""}`;
   const description = author.bio;
-  const url = `${siteConfig.url}/author/${author.slug}`;
+  const url = pageUrl(`${siteConfig.url}/author/${author.slug}`, page);
   const socialTitle = `${title} | ${siteConfig.name}`;
   return {
     title,
@@ -46,13 +49,14 @@ const SHELL = "w-[min(1240px,calc(100%-40px))] max-[780px]:w-[min(100%-28px,1240
 const SERIF = "font-['Georgia','Times_New_Roman',serif]";
 const SANS = "font-['Arial','Helvetica',sans-serif]";
 
-export default async function AuthorPage({ params }) {
+export default async function AuthorPage({ params, searchParams }) {
   const { slug } = await params;
   const author = getAuthor(slug);
   if (!author) notFound();
   const posts = articles.filter((article) => article.authorSlug === slug);
-  const canonicalUrl = `${siteConfig.url}/author/${author.slug}`;
-  const authorId = `${canonicalUrl}#author`;
+  const page = getPage((await searchParams)?.page, Math.ceil(posts.length / 6));
+  const canonicalUrl = pageUrl(`${siteConfig.url}/author/${author.slug}`, page);
+  const authorId = `${siteConfig.url}/author/${author.slug}#author`;
   const authorJsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -72,7 +76,7 @@ export default async function AuthorPage({ params }) {
         description: author.bio,
         image: author.image ? `${siteConfig.url}${author.image}` : undefined,
         memberOf: { "@id": `${siteConfig.url}/#organization` },
-        url: canonicalUrl,
+        url: `${siteConfig.url}/author/${author.slug}`,
       },
     ],
   };
@@ -122,7 +126,7 @@ export default async function AuthorPage({ params }) {
         <h2 className={`m-0 mb-[22px] pb-[10px] font-bold ${SERIF} text-[18px] border-b-2 border-[#7a1f2b]`}>
           Posts edited by {author.name}
         </h2>
-        <AuthorArticles authorName={author.name} stories={posts} />
+        <AuthorArticles authorName={author.name} stories={posts} page={page} basePath={`/author/${author.slug}`} />
       </section>
 
       <div className={`${SHELL} pt-[8px] pb-[30px]`}>

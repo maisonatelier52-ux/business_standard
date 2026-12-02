@@ -59,7 +59,8 @@ const siteJsonLd = {
     {
       "@type": "WebSite",
       "@id": `${siteConfig.url}/#website`,
-      name: siteConfig.name,
+      name: "BusinessStandard.org",
+      alternateName: siteConfig.name,
       url: siteConfig.url,
       publisher: { "@id": `${siteConfig.url}/#organization` },
       inLanguage: "en",
@@ -86,7 +87,7 @@ export default function RootLayout({
             summary,
             category,
             slug,
-            searchText: Array.isArray(keywords) ? keywords.join(" ") : keywords || "",
+            searchText: (Array.isArray(keywords) ? keywords : [keywords || ""]).join(" "),
           }))}
         />
         {children}

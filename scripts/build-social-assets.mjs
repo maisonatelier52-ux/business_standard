@@ -12,8 +12,8 @@ const cards = {
   finance: ["FINANCE", "Markets, money and economic policy"],
   technology: ["TECHNOLOGY", "Innovation, power and accountability"],
   politics: ["POLITICS", "Policy, elections and public institutions"],
-  health: ["HEALTH", "Public health, medicine and access"],
-  sports: ["SPORTS", "Competition, culture and the games that matter"],
+  economy: ["ECONOMY", "Growth, employment, inflation and trade"],
+  markets: ["MARKETS", "Equities, bonds, currencies and commodities"],
   investigation: ["INVESTIGATION", "Documents, oversight and public accountability"],
 };
 
