@@ -29,7 +29,7 @@ export const homeSpotlight = [
 ];
 export const getHomeCategoryArticles = category => homeArticles.filter(article => article.category === category);
 export const homeCategoryFeeds = Object.fromEntries(
-  Object.entries({ world: 3, politics: 4, business: 5, finance: 5, economy: 5, markets: 5, "u.s": 5, technology: 4, investigation: 5 })
+  Object.entries({ world: 3, politics: 3, business: 5, finance: 5, economy: 5, markets: 5, "u.s": 5, technology: 4, investigation: 5 })
     .map(([category, count]) => [category, getHomeCategoryArticles(category).slice(0, count)]),
 );
 const primaryHomeStories = [...homeHero, ...homeSpotlight, ...homeLatest, ...Object.values(homeCategoryFeeds).flat()];
