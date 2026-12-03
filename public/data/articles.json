@@ -1691,6 +1691,160 @@
       "verificationNote": "Primary sources have been added for the death announcement, leadership transition and quarterly results. Final editorial approval and external originality checks remain pending.",
       "editorialReviewRequired": true,
       "editorialStatus": "pending"
+    },
+    {
+      "id": 16,
+      "slug": "google-17-billion-georgia-data-center-campus-ai-investment-jobs",
+      "metaTitle": "Google to Invest $17B in New Georgia Data Center Campus",
+      "metaDescription": "Google plans a $17 billion data center campus in Columbia County, Georgia, with 450 permanent jobs, $15M for energy bills and electrician training funds.",
+      "title": "Google to Invest $17 Billion in a New Georgia Data Center Campus as AI Infrastructure Demand Grows",
+      "excerpt": "Google says it will spend $17 billion on a data center campus in Columbia County, Georgia, creating thousands of construction jobs and about 450 permanent roles, as scrutiny of data centers' power use grows.",
+      "category": "business",
+      "categoryName": "Business",
+      "eyebrow": "Technology Investment & AI Infrastructure",
+      "newsType": "breaking",
+      "type": "normal",
+      "date": "03/12/2026",
+      "readTime": "5 min read",
+      "isPublished": "true",
+      "authorSlug": "business-standard-editorial-desk",
+      "image": "/images/illustrations/google-17-billion-georgia-data-center-campus-ai-investment-jobs.webp",
+      "imageAlt": "Concept illustration of a proposed data center campus amid wooded Georgia hills, with power lines crossing the background.",
+      "keywords": [
+        "Google Georgia data center investment",
+        "Google AI infrastructure",
+        "Georgia data center jobs",
+        "Alphabet investment",
+        "US technology investment",
+        "Columbia County Georgia",
+        "data center power costs",
+        "Google $17 billion",
+        "AI data centers",
+        "IBEW apprenticeship Georgia"
+      ],
+      "keyTakeaways": [
+        "Google announced on December 2 that it plans to invest $17 billion in a new data center campus in Columbia County, Georgia.",
+        "The company expects thousands of construction jobs and about 450 long-term operational positions.",
+        "Google is raising its Georgia energy impact funding to $15 million for home repairs and efficiency upgrades that help households cut electricity bills.",
+        "It will also give $1 million to each IBEW/NECA apprenticeship training center in Georgia, with a goal of training more than 2,700 apprentices by 2030.",
+        "The announcement comes as data centers face growing political scrutiny over electricity use and local impact."
+      ],
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Google has announced plans to spend $17 billion on a new data center campus in Columbia County, Georgia. The company said on Wednesday, December 2, that the project is part of its push to add computing capacity as demand for artificial intelligence services keeps climbing. It is one of the largest single-site commitments the company has made this year."
+        },
+        {
+          "type": "heading",
+          "text": "What Google Announced"
+        },
+        {
+          "type": "paragraph",
+          "text": "According to Google and Reuters, the campus is expected to create thousands of construction jobs and about 450 long-term operational positions. The company did not give a construction schedule or an opening date in its announcement."
+        },
+        {
+          "type": "paragraph",
+          "text": "The project did not appear out of nowhere. Local news outlet WRDW reported in September that Columbia County and Google had agreed a payment deal worth $280 million over seven years, roughly $40 million a year, which the county intends to use for homestead property tax relief. A study by the county's economic development authority put the campus's benefit to the area at about $4 billion over 35 years, though that is a local projection and not a Google figure."
+        },
+        {
+          "type": "heading",
+          "text": "Funding for Power Bills and Electricians"
+        },
+        {
+          "type": "paragraph",
+          "text": "Alongside the investment, Google said it will lift its energy impact funding in Georgia to $15 million. The money is meant for pre-weatherization repairs, energy efficiency upgrades and other programs that help households reduce their electricity bills."
+        },
+        {
+          "type": "paragraph",
+          "text": "The company also pledged $1 million to each IBEW/NECA apprenticeship training center across the state. The program aims to train more than 2,700 new apprentices by 2030 and, in Google's words, raise Georgia's projected pipeline of new electricians by more than 120%. Skilled electricians are in short supply as utilities and developers race to build power infrastructure."
+        },
+        {
+          "type": "heading",
+          "text": "Why Data Centers Are Under Scrutiny"
+        },
+        {
+          "type": "paragraph",
+          "text": "Data centers need huge amounts of electricity, and that has turned them into a political issue. Reuters noted that Democratic wins in November's midterms, including in Texas and Georgia, which are both major data center hubs, could bring divided government and closer examination of how these facilities are developed."
+        },
+        {
+          "type": "paragraph",
+          "text": "Georgia is at the center of that debate. WRDW reported in early November that governor-elect Keisha Lance Bottoms has promised an executive order for a temporary pause on new data center approvals, and that Democrats will hold a 3-2 majority on the state's Public Service Commission for the first time in three decades. The same report said the pause would mainly affect future approvals and that existing projects, including Google's in Columbia County, were expected to go ahead under deals already in place."
+        },
+        {
+          "type": "paragraph",
+          "text": "Editorial analysis: the political backdrop does not appear to threaten this specific project, according to local reporting, but it may shape how future data centers are approved, taxed and charged for power in the state. Readers should treat that as a developing issue."
+        },
+        {
+          "type": "heading",
+          "text": "A Second $17 Billion Commitment in a Month"
+        },
+        {
+          "type": "paragraph",
+          "text": "This is not Google's first big announcement of this kind recently. Last month the company said it would invest $17 billion to build its first data center in Wyoming, near Cheyenne. In that announcement, Google said it would pay for 100% of the power it uses, and described plans to rely on partners such as Tallgrass Energy, Black Hills Energy and American Electric Power."
+        },
+        {
+          "type": "paragraph",
+          "text": "The pace of spending lines up with the business behind it. Alphabet reported third-quarter revenue of $127.6 billion, up 25%, with Google Cloud revenue of $30.71 billion, roughly double the year-earlier figure, according to coverage of its October 28 earnings. Strong cloud demand is one reason technology companies are building capacity so quickly."
+        },
+        {
+          "type": "heading",
+          "text": "What Is Still Unclear"
+        },
+        {
+          "type": "paragraph",
+          "text": "Several details were not part of Google's announcement. The company has not said how the campus will be powered, how much water it will use or when it will open. Claims that residents will not see higher bills because of the project come from county officials and company statements, and have not been independently verified."
+        },
+        {
+          "type": "paragraph",
+          "text": "Editorial analysis: the $17 billion figure is a company plan, not money that has already been spent, and large projects like this are usually built in phases. Investors and residents will get a clearer picture from future regulatory filings, utility agreements and local government approvals."
+        },
+        {
+          "type": "heading",
+          "text": "What to Watch Next"
+        },
+        {
+          "type": "paragraph",
+          "text": "The main things to follow are Georgia's rules on data center power costs, any action by the new Public Service Commission, construction milestones in Columbia County, and Alphabet's next capital spending update. This article is editorial analysis and is not investment advice."
+        }
+      ],
+      "whyItMatters": "Google's $17 billion plan shows how much money is flowing into physical AI infrastructure, and how closely communities and regulators are watching its effect on jobs, power prices and local taxes.",
+      "whatToWatch": "Construction timelines, how the campus will be powered, Georgia's data center policy under the new governor and Public Service Commission, local tax relief decisions and Alphabet's next capital spending disclosures.",
+      "sources": [
+        {
+          "name": "Reuters - Google to invest $17 billion in new Georgia data center campus, December 2, 2026",
+          "url": "https://www.reuters.com/technology/google-invest-17-billion-new-data-center-campus-georgia-2026-12-02/",
+          "type": "Primary news report"
+        },
+        {
+          "name": "Google - Columbia County data center investment and community plan",
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/",
+          "type": "Primary company announcement"
+        },
+        {
+          "name": "WRDW - Google data center could generate billions, add jobs and new households, September 23, 2026",
+          "url": "https://www.wrdw.com/2026/09/23/google-data-center-could-generate-billions-add-jobs-new-households/",
+          "type": "Local reporting on county deal and impact study"
+        },
+        {
+          "name": "WRDW - From boom to backlash: Ga. election brings a reckoning for data centers, November 6, 2026",
+          "url": "https://www.wrdw.com/2026/11/06/election-may-bring-reckoning-data-centers-georgia/",
+          "type": "Local reporting on political context"
+        },
+        {
+          "name": "Google - Investing in Wyoming's infrastructure, energy and workforce",
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center/",
+          "type": "Primary company announcement"
+        },
+        {
+          "name": "9to5Google - Alphabet Q3 2026 earnings, October 28, 2026",
+          "url": "https://9to5google.com/2026/10/28/alphabet-q3-2026-earnings/",
+          "type": "Earnings coverage"
+        }
+      ],
+      "updatedAt": "2026-12-03T00:00:00.000Z",
+      "verificationNote": "Core facts are from Google's announcement and Reuters. County payment, impact-study and political-context details come from local reporting and should be checked against the primary documents. Final editorial approval and external originality checks remain pending.",
+      "editorialReviewRequired": true,
+      "editorialStatus": "pending"
     }
   ],
   "economy": [
@@ -2212,6 +2366,148 @@
       ],
       "updatedAt": "2026-12-02T00:00:00.000Z",
       "verificationNote": "Editorial review pending: verify the linked reports and any material claims before relying on or republishing this article.",
+      "editorialReviewRequired": true
+    },
+    {
+      "id": 5,
+      "slug": "us-private-payrolls-add-76000-jobs-in-november-as-hiring-remains-moderate",
+      "metaTitle": "US Private Payrolls Add 76,000 Jobs in November: ADP",
+      "metaDescription": "US private employers added 76,000 jobs in November, ADP says, with health and education leading and October revised down to 67,000. See the full breakdown.",
+      "title": "US Private Employers Add 76,000 Jobs in November as Hiring Stays Moderate and October Is Revised Lower",
+      "excerpt": "ADP says private employers added 76,000 jobs in November, slightly under the roughly 80,000 many economists expected. Education and health services led hiring, manufacturing lost jobs, and October was revised down to 67,000.",
+      "category": "economy",
+      "categoryName": "Economy",
+      "eyebrow": "US Labor Market & Employment",
+      "newsType": "breaking",
+      "type": "normal",
+      "date": "03/12/2026",
+      "readTime": "5 min read",
+      "isPublished": "true",
+      "authorSlug": "business-standard-editorial-desk",
+      "image": "/images/illustrations/us-private-payrolls-add-76000-jobs-in-november-as-hiring-remains-moderate.webp",
+      "imageAlt": "Illustration of a healthcare worker, a teacher, and a construction worker alongside three rising bars representing private-sector job growth.",
+      "keywords": [
+        "US private payrolls November 2026",
+        "ADP employment report",
+        "American job growth",
+        "US labor market",
+        "November employment data",
+        "ADP National Employment Report",
+        "private sector hiring",
+        "education and health jobs",
+        "manufacturing jobs decline",
+        "Federal Reserve rate hike"
+      ],
+      "keyTakeaways": [
+        "ADP reported that US private employers added 76,000 jobs in November 2026.",
+        "October's gain was revised down from 86,000 to 67,000.",
+        "Education and health services added 40,000 jobs, while manufacturing lost 5,000 and professional and business services lost 5,000.",
+        "Annual pay growth was 3.3% for all workers and 4.8% for job-changers, versus 3.0% for those who stayed in their jobs.",
+        "The government's official November jobs report is due Friday, December 4."
+      ],
+      "quote": "The job market is following a familiar script, and in the short run that's a good thing.",
+      "quoteAuthor": "Dr. Nela Richardson, chief economist, ADP",
+      "quoteContext": "ADP National Employment Report, December 2, 2026",
+      "quoteSource": "https://mediacenter.adp.com/2026-12-02-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-76,000-Jobs-in-November",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "American private employers kept hiring in November, but at a modest pace. The ADP National Employment Report, produced with the Stanford Digital Economy Lab, showed businesses adding 76,000 jobs during the month. That was a little below the roughly 80,000 that economists had expected, and it came with a downward revision to October."
+        },
+        {
+          "type": "heading",
+          "text": "What the ADP Report Shows"
+        },
+        {
+          "type": "paragraph",
+          "text": "The headline figure of 76,000 compares with a revised 67,000 for October. ADP had originally put October at 86,000, so last month's hiring looks weaker than first reported, and November's pickup is measured against a lower starting point."
+        },
+        {
+          "type": "paragraph",
+          "text": "Expectations differed depending on the source. Fox Business cited economists' estimates of 80,000, while other coverage pointed to a Dow Jones survey of 75,000. Either way, the result landed very close to forecasts, which is why most commentary described it as steady rather than surprising."
+        },
+        {
+          "type": "heading",
+          "text": "Which Industries Hired and Which Cut Jobs"
+        },
+        {
+          "type": "paragraph",
+          "text": "Service-providing industries accounted for nearly all of the gain, adding 73,000 jobs, while goods-producing industries added just 3,000. Education and health services led by a wide margin with 40,000 new positions. Leisure and hospitality added 18,000, financial activities 13,000 and construction 12,000."
+        },
+        {
+          "type": "paragraph",
+          "text": "Not every sector grew. Manufacturing shed 5,000 jobs and professional and business services lost 5,000, while natural resources and mining fell by 4,000. The manufacturing loss is worth noting because other data this week looked stronger for factories: the Institute for Supply Management's employment gauge hit its highest reading since August 2022. The two surveys measure different things, and they do not always agree."
+        },
+        {
+          "type": "paragraph",
+          "text": "ADP also noted that construction and education and health services have added jobs every month this year, while professional and business services and natural resources and mining are down for 2026 so far."
+        },
+        {
+          "type": "heading",
+          "text": "Regional and Company-Size Breakdown"
+        },
+        {
+          "type": "paragraph",
+          "text": "The South did most of the work, adding 52,000 jobs, with the South Atlantic region contributing 46,000 of them. The Midwest added 25,000 and the West 7,000, while the Northeast lost 7,000 jobs, driven by a 12,000 decline in New England."
+        },
+        {
+          "type": "paragraph",
+          "text": "By company size, medium-sized employers added 37,000 jobs, small businesses 28,000 and large firms with 500 or more employees 13,000. Within the medium group, companies with 250 to 499 workers accounted for 28,000 of the gains."
+        },
+        {
+          "type": "heading",
+          "text": "Pay Growth: Job-Changers Still Win"
+        },
+        {
+          "type": "paragraph",
+          "text": "Wages kept rising at a steady clip. Annual base pay growth for all workers was 3.3% and gross pay growth was 4.8%. The gap between staying and switching stood out: workers who stayed in their jobs saw base pay rise 3.0% over the year, while those who changed jobs saw 4.8%, or 7.7% when bonuses and other pay are included."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nela Richardson, ADP's chief economist, summed up the mood by saying the job market is following a familiar pattern that is acceptable in the short term, though she would like to see more dynamism over the longer run. That last point matters, because fewer people changing jobs usually means less upward pressure on wages and slower movement in the economy."
+        },
+        {
+          "type": "heading",
+          "text": "How This Fits the Wider Labor Picture"
+        },
+        {
+          "type": "paragraph",
+          "text": "Taken together, the data paint a labor market with low layoffs and slow hiring. The Labor Department's JOLTS report on Tuesday showed job openings rising to 7.739 million in October, while hires fell, and Reuters reported that layoffs dropped to their lowest level in nearly two and a half years."
+        },
+        {
+          "type": "paragraph",
+          "text": "The numbers also matter for the Federal Reserve. Reuters has reported that the central bank is widely expected to raise interest rates by a quarter point at its meeting next week. A jobs market that is firm but not overheating gives policymakers less reason to move more aggressively, although inflation remains the bigger concern."
+        },
+        {
+          "type": "heading",
+          "text": "What to Watch Next"
+        },
+        {
+          "type": "paragraph",
+          "text": "The next major test is the government's official November jobs report on Friday, December 4. Reuters' survey of economists points to a gain of about 90,000 jobs and an unemployment rate holding at 4.1%, though ADP's figures often differ noticeably from the official count. ADP's next report, covering December, is due on January 6, 2027."
+        }
+      ],
+      "whyItMatters": "Private payroll data gives an early read on how many jobs US employers are adding before the official government report. Moderate hiring with steady wage growth shapes expectations for consumer spending and for how far the Federal Reserve goes with interest rates.",
+      "whatToWatch": "Friday's official November jobs report, the unemployment rate, revisions to October data, wage growth for job-changers, the Federal Reserve's December rate decision and ADP's December report on January 6.",
+      "sources": [
+        {
+          "name": "ADP - National Employment Report: Private Sector Employment Increased by 76,000 Jobs in November",
+          "url": "https://mediacenter.adp.com/2026-12-02-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-76,000-Jobs-in-November",
+          "type": "Primary data source"
+        },
+        {
+          "name": "Fox Business - Private sector added 76,000 jobs in November, slightly below expectations, ADP says",
+          "url": "https://www.foxbusiness.com/economy/private-sector-added-76000-jobs-november-below-expectations-adp-says",
+          "type": "Economic reporting"
+        },
+        {
+          "name": "StockAnalysis - US private employers add 76,000 jobs in November, slightly more than forecast",
+          "url": "https://stockanalysis.com/news/adp-private-payrolls-november-2026/",
+          "type": "Market data and forecast context"
+        }
+      ],
+      "updatedAt": "2026-12-03T00:00:00.000Z",
+      "verificationNote": "Editorial review pending: ADP figures come from the company's release. Forecast figures differ by source (75,000 to 80,000), and the Friday payrolls forecast and Fed expectation come from Reuters reporting; verify before relying on or republishing this article.",
       "editorialReviewRequired": true
     }
   ],
@@ -3391,6 +3687,147 @@
       ],
       "updatedAt": "2026-11-20T14:30:00.000Z",
       "verificationNote": "Prepared November 20, 2026 using Reuters reporting and official U.S. agricultural and trade data resources. Specific agreement performance figures are attributed to Reuters. This is an independent editorial synthesis, not original reporting."
+    },
+    {
+      "id": 14,
+      "slug": "sec-settles-morgan-stanley-swap-reporting-case-over-financial-compliance-failures",
+      "metaTitle": "SEC Settles Morgan Stanley Swap Reporting Case, No Fine",
+      "metaDescription": "The SEC settled charges against three Morgan Stanley entities over swap reporting failures, issuing a censure and cease-and-desist order but no penalty.",
+      "title": "SEC Settles Swap Reporting Case With Three Morgan Stanley Entities, Imposing a Censure but No Civil Penalty",
+      "excerpt": "The SEC says three Morgan Stanley swap dealer entities failed to keep proper procedures for reporting security-based swap trades from November 2021 to June 2024. The firms agreed to a censure and a cease-and-desist order, and no fine was imposed.",
+      "category": "finance",
+      "eyebrow": "Regulation & Compliance",
+      "newsType": "analysis",
+      "type": "normal",
+      "date": "03/12/2026",
+      "readTime": "5 min read",
+      "isPublished": "true",
+      "authorSlug": "business-culture-editor",
+      "image": "/images/illustrations/sec-settles-morgan-stanley-swap-reporting-case-over-financial-compliance-failures.webp",
+      "imageAlt": "Illustration of an analyst comparing transaction records on a monitor, with a compliance checklist on the desk and a glass office tower outside.",
+      "keywords": [
+        "Morgan Stanley SEC reporting violations",
+        "SEC enforcement",
+        "financial reporting compliance",
+        "security-based swaps",
+        "Wall Street regulation",
+        "Regulation SBSR",
+        "SEC settled charges",
+        "swap dealer compliance",
+        "cease-and-desist order",
+        "Morgan Stanley settlement"
+      ],
+      "keyTakeaways": [
+        "The SEC announced settled charges against Morgan Stanley Capital Services LLC, Morgan Stanley & Co. International PLC and Morgan Stanley Europe SE over security-based swap reporting.",
+        "The SEC says the failures ran from November 2021 through June 2024 and involved the accuracy of reported price and notional amounts and the timely correction of errors.",
+        "The firms agreed to a censure and a cease-and-desist order without admitting or denying the SEC's findings.",
+        "The SEC imposed no civil penalty, citing Morgan Stanley's cooperation and remediation.",
+        "The case turns on the SEC's rule for reporting swap trades to data repositories, which the agency uses to monitor risk and detect misconduct."
+      ],
+      "quote": "Accurate and complete SBS reporting is an important investor-protection safeguard.",
+      "quoteAuthor": "Eric Werner, Chief of the SEC Enforcement Division's Complex Financial Instruments Unit",
+      "quoteContext": "SEC announcement of settled charges against Morgan Stanley entities, December 1, 2026",
+      "quoteSource": "https://www.sec.gov/newsroom/press-releases",
+      "content": [
+        {
+          "type": "heading",
+          "text": "What happened"
+        },
+        {
+          "type": "paragraph",
+          "text": "The US Securities and Exchange Commission announced on December 1, 2026, that it had settled charges against three Morgan Stanley entities for failing to keep adequate systems for reporting security-based swap trades. The firms are Morgan Stanley Capital Services LLC, Morgan Stanley & Co. International PLC and Morgan Stanley Europe SE, all registered with the SEC as security-based swap dealers. The agency said it did not impose a civil penalty, citing the firms' cooperation and remediation."
+        },
+        {
+          "type": "paragraph",
+          "text": "Reuters reported that Morgan Stanley did not immediately respond to a request for comment, so the company's own account of the matter was not available at the time of writing."
+        },
+        {
+          "type": "heading",
+          "text": "What the SEC found"
+        },
+        {
+          "type": "paragraph",
+          "text": "According to the SEC's order, the problems lasted from November 2021 through June 2024. During that period the firms did not establish, maintain and enforce policies and procedures reasonably designed to comply with Regulation SBSR, the rule that sets out how swap trades must be reported. The SEC said the gaps covered two areas: making sure the price and notional amounts sent to security-based swap data repositories were accurate, and correcting erroneous reports on time."
+        },
+        {
+          "type": "paragraph",
+          "text": "The order cites Exchange Act Rules 905(a) and 901(h) for those specific shortcomings, and finds that Morgan Stanley willfully violated Rule 906(c). In securities law, the word willful generally refers to a person intentionally doing the act in question, not to a deliberate plan to break the law, so it should not be read as an accusation of fraud."
+        },
+        {
+          "type": "heading",
+          "text": "Why swap reporting matters"
+        },
+        {
+          "type": "paragraph",
+          "text": "Security-based swaps are derivative contracts tied to the performance of a single security or a narrow group of securities, or to events involving a company. Under Regulation SBSR, dealers and certain other participants must report these transactions to registered data repositories, which then make some of the information public and pass data to the SEC."
+        },
+        {
+          "type": "paragraph",
+          "text": "Eric Werner, who leads the enforcement unit that handles complex financial instruments, described accurate and complete reporting as an investor-protection safeguard. In his words, it gives transparency into complicated markets and lets the Commission track trading activity, spot risks and detect misconduct. If reported prices or amounts are wrong, regulators and market participants are working from a distorted picture."
+        },
+        {
+          "type": "paragraph",
+          "text": "The market is not small. An SEC report released in June, covering calendar year 2025, showed that gross notional amounts outstanding at one of the two main repositories, DTCC Data Repository, rose from about $4.03 trillion in January 2025 to about $5.22 trillion in December. The SEC's data is aggregated and anonymized, and a notional amount is the face value of contracts, not the money actually at risk."
+        },
+        {
+          "type": "heading",
+          "text": "Censure, cease-and-desist and no fine"
+        },
+        {
+          "type": "paragraph",
+          "text": "Without admitting or denying the SEC's findings, which is standard in settlements of this kind, Morgan Stanley agreed to a censure and a cease-and-desist order. A censure is a formal public rebuke. A cease-and-desist order requires the firms to stop the conduct and not repeat it, and a future breach can carry harsher consequences."
+        },
+        {
+          "type": "paragraph",
+          "text": "The more unusual feature is the absence of a penalty. The SEC said it chose not to impose one in recognition of the firms' cooperation and remediation. It specifically pointed to Morgan Stanley's efforts to identify and report additional issues and to address the deficiencies. Werner said the outcome reflects the importance of meaningful cooperation and remediation."
+        },
+        {
+          "type": "heading",
+          "text": "What this signals for banks"
+        },
+        {
+          "type": "paragraph",
+          "text": "Editorial analysis: the case is a clear example of the SEC rewarding self-reporting and cleanup, which is a message to other swap dealers that finding and disclosing problems on their own can reduce the cost of an enforcement action. It also shows that routine reporting controls remain a focus even when no customer losses are alleged. Other firms in the market may want to review how they validate reported data and how quickly they fix mistakes."
+        },
+        {
+          "type": "paragraph",
+          "text": "The SEC order is a summary of findings the firms did not contest, and it does not describe how many transactions were affected. Readers who need the exact terms should consult the order itself on the SEC's website."
+        },
+        {
+          "type": "heading",
+          "text": "What to watch next"
+        },
+        {
+          "type": "paragraph",
+          "text": "Watch for any statement from Morgan Stanley, further SEC enforcement involving security-based swap dealers, and updates to the SEC's reporting and examination priorities for the swap market. This article is an editorial summary of public sources and is not legal or investment advice."
+        }
+      ],
+      "whyItMatters": "Accurate swap transaction reporting helps regulators monitor risk and detect misconduct in complex derivatives markets. The case shows how the SEC treats reporting-control failures and how cooperation and remediation can shape the outcome of an enforcement action.",
+      "whatToWatch": "Any response from Morgan Stanley, further SEC action against security-based swap dealers, SEC guidance and examination priorities on swap reporting, and compliance changes at other dealers.",
+      "sources": [
+        {
+          "name": "U.S. Securities and Exchange Commission - Newsroom and press releases",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
+          "type": "Primary regulatory announcement"
+        },
+        {
+          "name": "Reuters via Investing.com - US SEC says Morgan Stanley settled charges of security-based swap reporting violations",
+          "url": "https://www.investing.com/news/stock-market-news/us-sec-says-morgan-stanley-settled-charges-of-securitybased-swap-reporting-violations-5061936",
+          "type": "Independent reporting"
+        },
+        {
+          "name": "Asset Servicing Times - SEC charges Morgan Stanley with security-based swap reporting violations",
+          "url": "https://www.assetservicingtimes.com/assetservicesnews/regulationarticle.php?article_id=18612",
+          "type": "Industry reporting on order details"
+        },
+        {
+          "name": "U.S. Securities and Exchange Commission - Report on security-based swaps, June 26, 2026",
+          "url": "https://www.sec.gov/files/tm/report-security-based-swaps-062626.pdf",
+          "type": "Official market data"
+        }
+      ],
+      "updatedAt": "2026-12-03T00:00:00.000Z",
+      "verificationNote": "Prepared December 3, 2026 from the SEC announcement text supplied, Reuters and industry reporting. The direct link to the SEC press release and order was not confirmed, so check the order terms on sec.gov before publishing. This is an independent editorial synthesis, not original reporting."
     }
   ],
   "markets": [
@@ -3923,6 +4360,140 @@
       ],
       "updatedAt": "2026-12-02T00:00:00.000Z",
       "verificationNote": "Editorial review pending: verify the linked reports and any material claims before relying on or republishing this article.",
+      "editorialReviewRequired": true
+    },
+    {
+      "id": 5,
+      "slug": "us-dollar-climbs-to-21-month-high-as-economic-growth-and-fed-rate-hike-bets-strengthen",
+      "metaTitle": "Dollar Hits 21-Month High on Fed Rate-Hike Bets",
+      "metaDescription": "The US dollar index hit a 21-month high of 104.97 as growth and Fed hike bets grew. The euro, sterling and yen slid, and Japan is on intervention watch.",
+      "title": "US Dollar Climbs to a 21-Month High as Growth and Fed Rate-Hike Bets Strengthen, With Japan on Intervention Watch",
+      "excerpt": "The dollar index reached 104.97 on Thursday, its strongest in 21 months, as traders fully priced a quarter-point Fed hike next week. The euro, sterling, New Zealand dollar and yen all felt the pressure ahead of Friday's jobs report.",
+      "category": "markets",
+      "categoryName": "Markets",
+      "eyebrow": "Currencies & Forex Markets",
+      "newsType": "breaking",
+      "type": "normal",
+      "date": "03/12/2026",
+      "readTime": "5 min read",
+      "isPublished": "true",
+      "authorSlug": "business-standard-editorial-desk",
+      "image": "/images/illustrations/us-dollar-climbs-to-21-month-high-as-economic-growth-and-fed-rate-hike-bets-strengthen.webp",
+      "imageAlt": "Illustration of U.S. dollar bills beside a rising green line, with euro, pound, and yen symbols below it.",
+      "keywords": [
+        "US dollar 21-month high",
+        "US Dollar Index",
+        "currency market",
+        "Federal Reserve interest rates",
+        "forex trading",
+        "Treasury yields",
+        "dollar yen intervention",
+        "euro dollar exchange rate",
+        "sterling below 1.30",
+        "US jobs report Friday"
+      ],
+      "keyTakeaways": [
+        "The US dollar index hit 104.97 on Thursday, its highest in 21 months.",
+        "The euro fell to $1.0825, its weakest since April 2025, and sterling dropped below $1.30 for the first time in more than 20 months.",
+        "Traders fully priced a 25 basis point Fed rate hike next week and saw about a 9% chance of a 50 basis point move, according to Reuters.",
+        "The yen touched 161.47 per dollar before recovering on reports of a Japan-US finance ministers' meeting that raised the prospect of intervention.",
+        "Friday's US jobs report could strengthen the case for further Fed hikes."
+      ],
+      "quote": "It's really one way traffic at the moment.",
+      "quoteAuthor": "Nick Twidale, chief market analyst, ATFX Global",
+      "quoteContext": "Reuters report on the dollar's rally, December 3, 2026",
+      "quoteSource": "https://www.reuters.com/world/africa/dollar-climbs-traders-bet-us-growth-interest-rate-hikes-2026-12-03/",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "The US dollar kept charging higher on Thursday, reaching its strongest level against a basket of major currencies in 21 months. The driving force is a mix of firm American growth, stubborn inflation and a growing belief that the Federal Reserve will keep raising interest rates. With the November jobs report due on Friday, traders are wary of betting against the currency."
+        },
+        {
+          "type": "heading",
+          "text": "How Far the Dollar Has Moved"
+        },
+        {
+          "type": "paragraph",
+          "text": "The US dollar index, which measures the currency against six major peers, touched 104.97, according to Reuters. The euro slid to $1.0825, the weakest it has been since April 2025, and sterling fell below $1.30 for the first time in more than 20 months."
+        },
+        {
+          "type": "paragraph",
+          "text": "Smaller currencies fared worse. The New Zealand dollar dropped 0.4% to $0.5405, a 17-year low, and the Australian dollar slipped 0.2% to $0.6627. The dollar also held at 0.8511 Swiss francs, a level it first reached on Wednesday and the highest in 20 months."
+        },
+        {
+          "type": "heading",
+          "text": "Why the Dollar Keeps Rising"
+        },
+        {
+          "type": "paragraph",
+          "text": "What makes this rally unusual is how many different things have helped it. Reuters noted that the dollar gained during the artificial intelligence boom, kept gaining when enthusiasm for AI stocks wobbled, and gained again as sticky inflation and strong job numbers made the case for higher US rates. Nick Twidale of ATFX Global described the market as one-way traffic."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wednesday's ADP report added to the picture. It showed private employers adding 76,000 jobs in November, a little short of forecasts but not enough to change the mood. Traders have now fully priced a quarter-point Fed rate hike next week and see roughly a 9% chance of a half-point move. A day earlier, CME FedWatch data cited by Reuters had put the chance of the larger move at 11%."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nervousness in equity markets has also helped. When investors worry about stocks, they often move into the dollar, which is still the main safe-haven currency."
+        },
+        {
+          "type": "heading",
+          "text": "The Yen and Japan's Intervention Warning"
+        },
+        {
+          "type": "paragraph",
+          "text": "The yen has been the most closely watched casualty. The dollar touched a four-month high of 161.47 yen on Thursday before easing back to around 160.6, after reports that Japanese Finance Minister Satsuki Katayama would meet US Treasury Secretary Scott Bessent in a virtual meeting. A government source told Reuters that talks were planned for around 1400 GMT, and the news raised the possibility of joint action."
+        },
+        {
+          "type": "paragraph",
+          "text": "Japan and the United States have already stepped in this year to try to slow the yen's decline, which hit a 40-year low in July. Katayama said on Wednesday that Japan is ready to take decisive action in the currency market, according to a market report from FinScans. Brent Donnelly of Spectra Markets told clients that the zone between 162.82 and 163.97 is where intervention is most likely."
+        },
+        {
+          "type": "paragraph",
+          "text": "Analysts said the prospect of official yen-buying is limiting the dollar's gains against the Japanese currency. Reuters stressed, however, that much of the yen's weakness this time comes from dollar strength and not from anything specific to Japan."
+        },
+        {
+          "type": "heading",
+          "text": "How Long Can the Rally Last?"
+        },
+        {
+          "type": "paragraph",
+          "text": "There is no agreement on the answer. Analysts said it depends largely on the AI boom. TD Securities warned in an outlook note that if an AI correction turns into a US growth shock, the dollar could end up on the wrong side of a risk-off trade, and the bank expects the dollar to peak in the first quarter of next year."
+        },
+        {
+          "type": "paragraph",
+          "text": "Editorial analysis: a stronger dollar has mixed effects. It makes imports cheaper for American households and eases some inflation pressure, but it squeezes US exporters, raises the cost of dollar debt for borrowers abroad, and puts pressure on central banks in countries whose currencies are falling."
+        },
+        {
+          "type": "heading",
+          "text": "What to Watch Next"
+        },
+        {
+          "type": "paragraph",
+          "text": "The key event is Friday's US jobs report, which could confirm the hawkish outlook or challenge it. After that comes the Federal Reserve's decision next week, along with its guidance on early 2027, and any announcement from the Japan-US finance ministers' talks. This article is a summary of market reporting and is not investment advice."
+        }
+      ],
+      "whyItMatters": "The dollar's value affects import prices, corporate earnings, emerging-market debt and central bank decisions around the world. A 21-month high driven by rate-hike expectations shows how closely currency markets are tied to US growth and inflation data.",
+      "whatToWatch": "Friday's November jobs report, the Federal Reserve's December rate decision and guidance, the dollar index, dollar-yen moves and any Japanese intervention, and whether concerns about AI stocks begin to hit US growth expectations.",
+      "sources": [
+        {
+          "name": "Reuters - Dollar rallies on US growth, interest rate bets, December 3, 2026",
+          "url": "https://www.reuters.com/world/africa/dollar-climbs-traders-bet-us-growth-interest-rate-hikes-2026-12-03/",
+          "type": "Primary news report"
+        },
+        {
+          "name": "FinScans - USD/JPY holds near 161.00 as Japan officials signal intervention readiness",
+          "url": "https://finscans.com/news/2026/12/03/usdjpy-holds-near-16100-as-japan-officials-signal",
+          "type": "Currency market report"
+        },
+        {
+          "name": "Reuters via Investing.com - Japan's Katayama, US Treasury's Bessent to hold online meeting on Thursday, source says",
+          "url": "https://investing.com/news/economy-news/japans-katayama-us-treasurys-bessent-to-hold-online-meeting-on-thursday-source-says-5062989",
+          "type": "Independent reporting"
+        }
+      ],
+      "updatedAt": "2026-12-03T00:00:00.000Z",
+      "verificationNote": "Editorial review pending: market levels change quickly, so verify current exchange rates and the dollar index against a live data source before relying on or republishing this article.",
       "editorialReviewRequired": true
     }
   ],
@@ -5255,6 +5826,149 @@
       ],
       "updatedAt": "2026-12-02T00:00:00.000Z",
       "verificationNote": "Revised December 2, 2026 using the linked reporting. Allegations are attributed and remain disputed; this is not an independent determination of wrongdoing."
+    },
+    {
+      "id": 13,
+      "slug": "major-us-technology-companies-support-post-quantum-encryption-transition-after-nsa-warning",
+      "metaTitle": "Tech Giants Back US Post-Quantum Encryption Push",
+      "metaDescription": "Anthropic, Google, Microsoft and others back US post-quantum guidance after an NSA warning. Agencies say no immediate, widespread threat to encryption.",
+      "title": "Major Tech Companies Back US Post-Quantum Encryption Push After NSA Urges Faster Transition",
+      "excerpt": "Anthropic, Amazon, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle have endorsed US guidance urging a move to NIST's post-quantum encryption standards, while federal agencies say recent AI advances do not pose an immediate, widespread threat.",
+      "category": "technology",
+      "eyebrow": "Cybersecurity & Encryption",
+      "newsType": "news",
+      "type": "normal",
+      "date": "03/12/2026",
+      "readTime": "5 min read",
+      "isPublished": "true",
+      "authorSlug": "technology-science-editor",
+      "image": "/images/illustrations/major-us-technology-companies-support-post-quantum-encryption-transition-after-nsa-warning.webp",
+      "imageAlt": "Editorial illustration of a digital padlock made of circuit lines beside quantum-computing symbols and a government building",
+      "keywords": [
+        "US post-quantum encryption guidance",
+        "NSA cybersecurity warning",
+        "quantum-resistant encryption",
+        "NIST cryptography standards",
+        "AI cybersecurity",
+        "post-quantum cryptography",
+        "CNSA 2.0",
+        "lattice cryptography",
+        "ML-KEM ML-DSA",
+        "harvest now decrypt later"
+      ],
+      "keyTakeaways": [
+        "The NSA urged owners, operators and vendors of national security systems on December 2 to immediately accelerate their move to post-quantum cryptography.",
+        "Anthropic, Amazon, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle jointly said they strongly support US guidance urging adoption of NIST's post-quantum standards.",
+        "A joint statement from federal agencies said recent AI advances do not pose an immediate and widespread threat to current cryptography.",
+        "The NSA's own release does not name any company or algorithm, and it does not say what specific discovery prompted the warning.",
+        "Organizations are advised to inventory their cryptographic dependencies and prepare for firmware and hardware that is difficult to update."
+      ],
+      "quote": "",
+      "content": [
+        {
+          "type": "heading",
+          "text": "What has been announced"
+        },
+        {
+          "type": "paragraph",
+          "text": "Some of the biggest names in technology are lining up behind a faster move to quantum-resistant encryption. On Wednesday, December 2, Anthropic, Amazon, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement backing US government guidance that urges organizations to adopt the post-quantum cryptography standards published by the National Institute of Standards and Technology (NIST) and to speed up the migration as soon as possible, according to Reuters."
+        },
+        {
+          "type": "paragraph",
+          "text": "The statement followed a separate advisory from the National Security Agency (NSA). The agency told owners, operators and vendors of national security systems to immediately accelerate their transition to post-quantum cryptography, warning that delay exposes sensitive information, raises costs and can disrupt critical mission systems."
+        },
+        {
+          "type": "heading",
+          "text": "What the NSA is asking organizations to do"
+        },
+        {
+          "type": "paragraph",
+          "text": "The NSA said adversaries are already collecting encrypted information so they can decrypt it once the capability exists, a tactic often called harvest now, decrypt later. It also pointed to a less obvious problem: firmware signatures and hardware roots of trust can be extremely hard to update across a device's lifetime, so buying equipment without quantum-resistant protections could lock in weaknesses and force expensive hardware replacement."
+        },
+        {
+          "type": "paragraph",
+          "text": "Its recommendations are practical. Operators should prioritize the Commercial National Security Algorithm Suite 2.0, known as CNSA 2.0, inventory the cryptographic dependencies they rely on, write CNSA 2.0 requirements into purchasing contracts, plan for replacing fielded equipment, and make sure systems have enough processing power and memory to swap algorithms later. A companion advisory, titled Immediate Actions to Push Toward Post-Quantum, lays out the steps, and the agency summarized them as inventory, assess risk, then triage and implement."
+        },
+        {
+          "type": "heading",
+          "text": "The AI connection, and what is unclear"
+        },
+        {
+          "type": "paragraph",
+          "text": "The NSA release says leading AI companies have worked with the US government to responsibly disclose recent discoveries that affect the security of some cryptographic systems currently in use. It does not name those companies or the algorithms involved."
+        },
+        {
+          "type": "paragraph",
+          "text": "Other reporting connects the timing to research published by Anthropic. Fortune and VentureBeat reported that the company released four papers on lattice cryptography, saying unreleased versions of its Claude models helped find the results. An independent review panel described the main finding as a quantum algorithm against structured lattices, the math behind two NIST standards known as ML-KEM and ML-DSA. According to those reports, attacking the current standards with it would require vastly more computation than the best earlier attacks. None of the three government documents mention Anthropic by name, and the NSA has not confirmed that its warning relates to that work."
+        },
+        {
+          "type": "heading",
+          "text": "Agencies say there is no immediate, widespread threat"
+        },
+        {
+          "type": "paragraph",
+          "text": "The government has tried to lower the temperature. A joint statement from the NSA, the Cybersecurity and Infrastructure Security Agency and the White House Office of the National Cyber Director said recent AI advances do not pose an immediate and widespread threat to today's cryptographic systems, though the fast-moving capabilities could create future risks."
+        },
+        {
+          "type": "paragraph",
+          "text": "Outside experts quoted by Fortune struck a similar note. Vadim Lyubashevsky of IBM, who helped lead teams behind two of the NIST standards, said the gap between theory and a practical attack remains very large and advised organizations to keep following NIST's guidance. Noah Stephens-Davidowitz of Cornell said running such an attack would take science-fiction-level resources, while Vinod Vaikuntanathan of MIT called the results an important milestone that should not change adoption plans, and suggested hybrid schemes that combine several methods."
+        },
+        {
+          "type": "paragraph",
+          "text": "Not everyone read the NSA's wording the same way. Cryptographer Filippo Valsorda, cited by VentureBeat, interpreted the advisory as a sign that some widely used systems could be exposed to attacks that do not need a quantum computer. The NSA has not confirmed that reading, and it should be treated as one expert's inference."
+        },
+        {
+          "type": "heading",
+          "text": "Why it matters for businesses and consumers"
+        },
+        {
+          "type": "paragraph",
+          "text": "Encryption protects payments, messaging, cloud services, software updates and critical infrastructure. Most organizations will not feel a change overnight, but the guidance signals that migration planning can no longer be treated as a distant project. VentureBeat reported that the head of the UK's National Cyber Security Centre, Richard Horne, said the NSA advisory supports the UK's own timeline, which calls for the highest-priority work to be done by the start of 2031."
+        },
+        {
+          "type": "paragraph",
+          "text": "Editorial analysis: for most companies, the immediate step is not a rushed replacement of everything but an inventory of where encryption is used, which vendors support post-quantum algorithms, and which hardware cannot be updated. Firms that sell to government agencies are likely to face the earliest requirements. Anthropic is both a subject of this story and the developer of Claude, so readers should rely on the NSA, NIST and independent researchers for the technical assessment."
+        },
+        {
+          "type": "heading",
+          "text": "What to watch next"
+        },
+        {
+          "type": "paragraph",
+          "text": "Watch for further guidance from NIST and the NSA, any official confirmation of what the AI-related discoveries involve, vendor announcements on post-quantum support, and follow-up from cryptography researchers who are still examining the new results. This article is a summary of public reporting and is not security advice."
+        }
+      ],
+      "whyItMatters": "Encryption underpins payments, communications and national security systems. Government urging and industry backing for a faster move to quantum-resistant standards signals that organizations should plan their migration now, even though agencies say the current risk is not immediate or widespread.",
+      "whatToWatch": "NIST and NSA updates, any official explanation of the AI-related discoveries, vendor timelines for post-quantum support, federal procurement requirements and further independent analysis of the lattice research.",
+      "sources": [
+        {
+          "name": "Reuters - Anthropic, others support US post-quantum encryption guidance, December 3, 2026",
+          "url": "https://www.reuters.com/legal/government/anthropic-others-support-us-post-quantum-encryption-guidance-2026-12-03/",
+          "type": "Independent reporting"
+        },
+        {
+          "name": "NSA - NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+          "type": "Primary government announcement"
+        },
+        {
+          "name": "NSA - Immediate Actions to Push Toward Post-Quantum (advisory)",
+          "url": "https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF",
+          "type": "Primary government guidance"
+        },
+        {
+          "name": "Fortune - Days after Anthropic's cryptography breakthrough, the NSA urges national security systems to speed up quantum-safe upgrades",
+          "url": "https://fortune.com/2026/12/02/days-after-anthropics-cryptography-breakthrough-the-nsa-urges-national-security-systems-to-speed-up-quantum-safe-upgrades/",
+          "type": "Independent reporting"
+        },
+        {
+          "name": "VentureBeat - NSA cites AI discoveries in encryption warning, and a cryptographer says the threat may not require quantum computers",
+          "url": "https://venturebeat.com/security/nsa-cites-ai-discoveries-in-encryption-warning-as-a-cryptographer-says-the-threat-may-not-require-quantum-computers",
+          "type": "Independent reporting"
+        }
+      ],
+      "updatedAt": "2026-12-03T00:00:00.000Z",
+      "verificationNote": "Prepared December 3, 2026 using Reuters, NSA materials and independent reporting. The NSA release does not name the companies or algorithms involved; the link to Anthropic's research comes from press reports and has not been confirmed by the agency. This is an independent editorial synthesis, not original reporting."
     }
   ],
   "politics": [
@@ -6804,6 +7518,144 @@
       ],
       "updatedAt": "2026-11-23T00:00:00.000Z",
       "verificationNote": "Prepared using Reuters reporting dated November 20 and November 23, 2026, alongside Al Jazeera and CBS News coverage of diplomatic negotiations and regional mediation. Statements attributed to officials are distinguished from independently established developments."
+    },
+    {
+      "id": 14,
+      "slug": "house-democrats-outline-stock-trading-ban-immigration-and-snap-policy-priorities",
+      "metaTitle": "House Democrats Set Stock Ban, SNAP, Dreamers Agenda",
+      "metaDescription": "Incoming Speaker Hakeem Jeffries outlined a stock trading ban, residency for Dreamers and SNAP restoration as House Democrats' early 2027 priorities.",
+      "title": "House Democrats Outline Stock-Trading Ban, Dreamer Residency and SNAP Restoration as Early Priorities for 2027",
+      "excerpt": "Incoming House Speaker Hakeem Jeffries says Democrats will move quickly in January on a ban on lawmakers trading stocks, then pursue residency for certain immigrants brought to the US as children and the restoration of SNAP funding. These are proposals, not enacted law.",
+      "category": "politics",
+      "eyebrow": "US Politics",
+      "newsType": "news",
+      "type": "normal",
+      "date": "03/12/2026",
+      "readTime": "5 min read",
+      "isPublished": "true",
+      "authorSlug": "public-life-editor",
+      "image": "/images/illustrations/house-democrats-outline-stock-trading-ban-immigration-and-snap-policy-priorities.webp",
+      "imageAlt": "Illustration of Hakeem Jeffries in profile in front of the U.S. House seal and American flags.",
+      "keywords": [
+        "House Democrats legislative priorities 2027",
+        "congressional stock trading ban",
+        "SNAP benefits",
+        "US immigration legislation",
+        "House Democrats",
+        "Hakeem Jeffries",
+        "Dreamers residency",
+        "Medicaid cuts",
+        "US midterm elections 2026",
+        "government funding deadline"
+      ],
+      "keyTakeaways": [
+        "Hakeem Jeffries, expected to become House Speaker when Democrats take control on January 3, says a comprehensive stock trading ban for members of the House and Senate will be one of the first bills.",
+        "He says the House will also pass legislation within the first 100 days offering 10 years of permanent resident status to certain immigrants who entered the US as minors.",
+        "Democrats aim to reverse about $187 billion in SNAP reductions over 10 years that Republicans enacted last year.",
+        "Jeffries called restoring SNAP and about $1 trillion in Medicaid cuts urgent challenges.",
+        "These are stated priorities, not enacted laws, and any bill would still need to pass the Senate and be signed by President Donald Trump."
+      ],
+      "quote": "What I can promise is that come January, House Democrats are going to pass a comprehensive stock trading ban that prohibits members of the House and the Senate from trading stocks.",
+      "content": [
+        {
+          "type": "heading",
+          "text": "What Jeffries announced"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hakeem Jeffries, who is set to become Speaker of the House when Democrats take control of the chamber on January 3, has started laying out what the new majority wants to do first. At a news conference late on Wednesday, he pointed to a handful of ideas Democrats highlighted during the midterm campaign: a ban on stock trading by members of Congress, a path to permanent residency for certain young immigrants, and a restoration of food assistance."
+        },
+        {
+          "type": "paragraph",
+          "text": "According to Reuters, Democrats won 259 House seats to the Republicans' 173 in the November 3 election, with three races still undecided, and will hold 56 Senate seats to the Republicans' 44. Everything Jeffries described is a proposal. None of it has been passed, and a bill would still need Senate approval and a presidential signature."
+        },
+        {
+          "type": "heading",
+          "text": "The stock trading ban"
+        },
+        {
+          "type": "paragraph",
+          "text": "The stock trading ban is first in line. Jeffries promised that House Democrats will pass a comprehensive prohibition on members of both chambers trading stocks. In remarks to CNN on December 1, he also said corruption should be addressed across the federal government, which a summary of his statement read as a wish to extend the ban to the executive branch."
+        },
+        {
+          "type": "paragraph",
+          "text": "The announcement came just as Republicans ran into trouble with their own version. On Tuesday, House Republican leaders pulled a planned final vote on the Stop Insider Trading Act, a partial ban. According to Yahoo Finance, the bill would bar lawmakers and their families from buying new individual stocks and require public notice at least seven days before a sale, but it would let them keep stocks they already own. Democratic leaders told members to vote no, calling it inadequate, and Representative Chip Roy of Texas, a Republican, reportedly objected that it did not go far enough."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bryan Steil of Wisconsin, the bill's Republican sponsor, argued that lawmakers should not let perfection get in the way of meaningful progress. Democrats are weighing whether to use a standalone bill or a change to House rules, and Democratic proposals differ on whether the president and vice president should be covered. That question could complicate talks, since President Trump has made many stock trades during his second term, according to Yahoo Finance."
+        },
+        {
+          "type": "heading",
+          "text": "Residency for young immigrants"
+        },
+        {
+          "type": "paragraph",
+          "text": "In the first 100 days, Jeffries said the House will vote on legislation giving certain immigrants who entered the country as minors 10 years of permanent resident status. To qualify, they would need to pass background checks and be enrolled in, or have completed, certain educational programs. These are often called Dreamers."
+        },
+        {
+          "type": "paragraph",
+          "text": "The political backdrop matters. Reuters reported that after the Republican defeat on November 3, President Trump said his immigration crackdown may have been too aggressive, but he has also promoted Stephen Miller, one of the main architects of those policies, to White House chief of staff. That mixed signal makes the bill's prospects in the Senate hard to predict."
+        },
+        {
+          "type": "heading",
+          "text": "SNAP and Medicaid"
+        },
+        {
+          "type": "paragraph",
+          "text": "On food aid, Jeffries said Democrats are working to restore about $187 billion in reductions to the Supplemental Nutrition Assistance Program, or SNAP, over 10 years, cuts that Republicans enacted last year. Reuters noted that more than 5.5 million people have lost benefits. He described both SNAP and roughly $1 trillion in Medicaid spending cuts as urgent challenges for Congress."
+        },
+        {
+          "type": "paragraph",
+          "text": "Republicans have defended the changes. A 2025 statement from Speaker Mike Johnson's office said the law stops waste, fraud and abuse, strengthens work requirements for able-bodied adults without dependents, and gives states a financial stake in keeping error rates down, while keeping help for groups such as pregnant women, disabled people, older adults and children. Those figures and claims come from the Speaker's office and have not been independently verified here."
+        },
+        {
+          "type": "heading",
+          "text": "The December 11 funding deadline"
+        },
+        {
+          "type": "paragraph",
+          "text": "There is also an immediate deadline. Congress is trying to reach agreements by December 11, while Republicans still control it, on government funding through September 30. It was not clear whether Jeffries meant to tackle SNAP funding this month or after Democrats take over in January."
+        },
+        {
+          "type": "heading",
+          "text": "What to watch next"
+        },
+        {
+          "type": "paragraph",
+          "text": "Watch whether the funding talks produce any SNAP changes before the year ends, how Democrats settle the scope of the stock trading ban, and how Senate Republicans and the White House respond to the immigration proposal. Editorial analysis: announced priorities often change once bills are written, scored for cost and tested for votes, so the details are likely to shift. This article is a summary of public reporting."
+        }
+      ],
+      "whyItMatters": "The priorities Jeffries laid out show what the House's new Democratic majority intends to bring to the floor first, from congressional ethics to food assistance and immigration, and preview the negotiations ahead with the Senate and the White House.",
+      "whatToWatch": "The December 11 government funding deadline, the form of the stock trading ban, details of any Dreamer residency bill, how Republicans and the White House respond, and whether SNAP and Medicaid restorations advance.",
+      "sources": [
+        {
+          "name": "Reuters - Stock trade ban, 'dreamer' migrants, food stamp benefits topping US House Democrats' agenda",
+          "url": "https://www.reuters.com/legal/government/stock-trade-ban-dreamer-migrants-food-stamp-benefits-topping-us-house-democrats-2026-12-03/",
+          "type": "Independent news report",
+          "date": "03/12/2026"
+        },
+        {
+          "name": "Yahoo Finance - Republicans abruptly pull a vote to partially ban lawmakers' stock trading. Democrats say they will move a 'comprehensive' ban next year.",
+          "url": "https://finance.yahoo.com/markets/article/republicans-abruptly-pull-a-vote-to-partially-ban-lawmakers-stock-trading-democrats-say-they-will-move-a-comprehensive-ban-next-year-205554553.html",
+          "type": "Independent news report",
+          "date": "01/12/2026"
+        },
+        {
+          "name": "Forth News - Jeffries Promises Stock-Trading Ban, SNAP Restoration as House Democrats Take Control",
+          "url": "https://forth.news/stories/Chdkp6UvE363aoC51DjFg",
+          "type": "Summary of statements and press releases",
+          "date": "02/12/2026"
+        },
+        {
+          "name": "Office of the Speaker - The One Big Beautiful Bill Stops Waste, Fraud and Abuse in SNAP",
+          "url": "https://www.speaker.gov/2025/06/17/the-one-big-beautiful-bill-stops-waste-fraud-and-abuse-in-snap/",
+          "type": "Official Republican statement",
+          "date": "17/06/2025"
+        }
+      ],
+      "updatedAt": "2026-12-03T00:00:00.000Z",
+      "verificationNote": "Prepared December 3, 2026 using Reuters reporting, Yahoo Finance coverage of the House stock-trading vote and a Republican leadership statement on SNAP. Statements by officials are attributed to them; the proposals described have not been enacted. This is an independent editorial synthesis, not original reporting."
     }
   ],
   "u.s": [
@@ -8371,6 +9223,139 @@
       ],
       "updatedAt": "2026-11-30T00:00:00.000Z",
       "verificationNote": "Prepared November 30, 2026 using AP, CBS Los Angeles, USGS and Los Angeles Times reporting. Original editorial synthesis, not original reporting."
+    },
+    {
+      "id": 14,
+      "slug": "supreme-court-weighs-state-assault-weapons-bans-in-major-second-amendment-challenges",
+      "metaTitle": "Supreme Court Appears Split on Assault Weapons Bans",
+      "metaDescription": "The Supreme Court heard challenges to Connecticut and Cook County rifle bans and seemed divided, with Barrett and Roberts seen as key votes. No ruling yet.",
+      "title": "Supreme Court Appears Divided Over State and Local Assault Weapons Bans After Second Amendment Arguments",
+      "excerpt": "The justices heard challenges to semiautomatic rifle bans in Connecticut and Cook County, Illinois, and appeared split along familiar lines. The decision, expected by mid-2027, could affect laws in about a dozen states.",
+      "category": "u.s",
+      "eyebrow": "U.S.",
+      "newsType": "news",
+      "type": "normal",
+      "date": "03/12/2026",
+      "readTime": "6 min read",
+      "isPublished": "true",
+      "authorSlug": "public-life-editor",
+      "image": "/images/illustrations/supreme-court-weighs-state-assault-weapons-bans-in-major-second-amendment-challenges.webp",
+      "imageAlt": "Editorial illustration of protesters outside the U.S. Supreme Court, with scales of justice, a gavel and constitutional documents representing legal challenges to assault weapons bans under the Second Amendment.",
+      "keywords": [
+        "Supreme Court assault-weapons ban case",
+        "Second Amendment",
+        "Supreme Court arguments",
+        "state firearm laws",
+        "constitutional rights",
+        "Grant v. Higgins",
+        "Khaya v. Cook County",
+        "AR-15 ban",
+        "Justice Amy Coney Barrett",
+        "Heller and Bruen"
+      ],
+      "keyTakeaways": [
+        "The Supreme Court heard arguments on December 2 in two consolidated cases challenging Connecticut's state ban and Cook County, Illinois's ordinance on certain semiautomatic rifles.",
+        "Four conservative justices appeared inclined to find the bans unconstitutional, while the three liberal justices appeared ready to uphold them, according to the Associated Press.",
+        "Justice Amy Coney Barrett and Chief Justice John Roberts are seen as the likely deciding votes.",
+        "No ruling has been issued. The court is expected to decide by mid-2027.",
+        "About a dozen states have similar laws, so the outcome could affect gun regulation across much of the country."
+      ],
+      "quote": "You could perhaps regulate the heck out of it in all kinds of other ways.",
+      "content": [
+        {
+          "type": "heading",
+          "text": "What happened at the Supreme Court"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Supreme Court appeared deeply divided on Wednesday, December 2, as it heard arguments over whether state and local bans on certain semiautomatic rifles violate the Second Amendment. The justices considered two consolidated cases, Grant v. Higgins, which challenges Connecticut's law, and Khaya v. Cook County, which challenges an ordinance in the Chicago area. No decision has been issued."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Associated Press reported that four of the court's conservative justices seemed inclined to find the bans unconstitutional, while the three liberal justices appeared ready to uphold them. Because of that split, the outcome is widely expected to depend on Justice Amy Coney Barrett and Chief Justice John Roberts."
+        },
+        {
+          "type": "heading",
+          "text": "The laws at issue"
+        },
+        {
+          "type": "paragraph",
+          "text": "Connecticut first adopted an assault weapons ban in 1993 and expanded it in 2013, months after the Sandy Hook Elementary School shooting that killed 20 children and six educators. Lower courts upheld both the Connecticut and Cook County measures. About a dozen states have similar laws, according to the AP, and CT Mirror counted 11 states plus the District of Columbia. A federal ban expired in 2004 and has not been renewed."
+        },
+        {
+          "type": "paragraph",
+          "text": "The term assault weapon is a legal label used by lawmakers, not a single technical category. Definitions differ, but they generally cover semiautomatic firearms such as the AR-15 that have features like detachable magazines, pistol grips or folding stocks. These guns fire one round for each pull of the trigger."
+        },
+        {
+          "type": "heading",
+          "text": "The case against the bans"
+        },
+        {
+          "type": "paragraph",
+          "text": "Gun rights advocates argue that a categorical ban on some of the country's most popular rifles is unconstitutional. They say tens of millions of Americans own such guns, with the AP citing a figure of about 26 million owners, and that the rifles account for only a small share of overall gun violence. That is their claim, not an independent finding."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Trump administration backed the challengers. Solicitor General D. John Sauer argued that the Constitution protects weapons in common use by law-abiding citizens and that the people, not state governments, decide what is too dangerous. The challengers' lawyer, Peter Patterson, urged a straightforward application of the court's 2008 decision in District of Columbia v. Heller, which recognized a right to own handguns."
+        },
+        {
+          "type": "heading",
+          "text": "The case for the bans"
+        },
+        {
+          "type": "paragraph",
+          "text": "Defenders of the laws say the AR-15 was developed for military use and remains unusually dangerous. Elizabeth Prelogar, a former solicitor general who argued for Connecticut and Cook County, said the rifles combine features such as long-range accuracy, lower recoil and high-velocity ammunition, and that the laws are narrowly aimed at mass shootings."
+        },
+        {
+          "type": "paragraph",
+          "text": "Justice Sonia Sotomayor pressed the same theme, noting that such a rifle can kill many people within seconds and asking why a legislature cannot decide it is too dangerous to carry. Connecticut Attorney General William Tong said afterward that he was hopeful a majority would uphold the state's law, calling it lawful and broadly supported."
+        },
+        {
+          "type": "heading",
+          "text": "The questions that stood out"
+        },
+        {
+          "type": "paragraph",
+          "text": "Several justices challenged both sides. Roberts questioned how a test based on common use would work, and appeared unconvinced that popularity alone should protect a weapon. Barrett asked the challengers whether they had any argument besides common use, and told Connecticut's lawyer she did not see how its approach could get around Heller. She also suggested that governments could still impose a wide range of other regulations, pointing to the 1800s-era restrictions on Bowie knives, such as heavy taxes and limits on sales."
+        },
+        {
+          "type": "paragraph",
+          "text": "Those old laws matter because of a 2022 decision, New York State Rifle & Pistol Association v. Bruen, which said modern gun restrictions must be consistent with the nation's historical tradition of firearm regulation. Justice Brett Kavanaugh raised a different point, asking how the court should account for the fact that most gun murders involve handguns."
+        },
+        {
+          "type": "paragraph",
+          "text": "Outside the building, families of Sandy Hook victims joined supporters of the bans. Mark Barden, whose seven-year-old son Daniel was killed in the shooting, asked the justices to let states keep the option to protect children. On the other side, the Connecticut Citizens Defense League, one of the challengers, called the arguments the result of 13 years of work."
+        },
+        {
+          "type": "heading",
+          "text": "What happens next"
+        },
+        {
+          "type": "paragraph",
+          "text": "The court is expected to rule by mid-2027, and major cases often come near the end of the term in the summer. A ruling for the challengers could put similar laws in about a dozen states at risk, while a ruling for the states would leave those laws in place and could encourage others to pass them. Editorial analysis: oral arguments show what concerns the justices, but they are an imperfect guide to the final vote or reasoning, and the court sometimes decides cases on narrower grounds than expected. This article is a summary of public reporting."
+        }
+      ],
+      "whyItMatters": "The ruling could define how far states may go in restricting popular semiautomatic rifles, affecting laws in about a dozen states and the legal test courts use for gun regulations nationwide.",
+      "whatToWatch": "The court's final decision, expected by mid-2027, the reasoning of Justices Barrett and Roberts, any impact on other state gun laws, and responses from Congress and state legislatures.",
+      "sources": [
+        {
+          "name": "Associated Press via Local 10 - Supreme Court seems split on whether assault weapons bans violate the Second Amendment",
+          "url": "https://www.local10.com/news/politics/2026/12/02/supreme-court-seems-split-on-whether-assault-weapons-bans-violate-the-second-amendment/",
+          "type": "News reporting"
+        },
+        {
+          "name": "CT Mirror - Supreme Court questions constitutionality of CT's AR-15 ban",
+          "url": "https://ctmirror.org/2026/12/02/supreme-court-questions-constitutionality-of-cts-ar-15-ban/",
+          "type": "Local news reporting"
+        },
+        {
+          "name": "Everytown for Gun Safety - What to know about the Supreme Court assault weapons ban case",
+          "url": "https://www.everytown.org/supreme-court-assault-weapons-ban-case-summary-oral-argument/",
+          "type": "Advocacy organization case summary"
+        }
+      ],
+      "updatedAt": "2026-12-03T00:00:00.000Z",
+      "verificationNote": "Prepared December 3, 2026 using Associated Press and CT Mirror reporting of the December 2 arguments. Observations about how justices may vote are press assessments, not rulings. Case names and docket details were drawn from an advocacy group's summary and should be confirmed on supremecourt.gov. Original editorial synthesis, not original reporting."
     }
   ],
   "world": [
@@ -9613,6 +10598,142 @@
       ],
       "updatedAt": "2026-11-09T00:00:00.000Z",
       "verificationNote": "Summarized from Associated Press reporting. This is an original rewrite, not a claim of original reporting."
+    },
+    {
+      "id": 12,
+      "slug": "trump-clears-syria-for-us-military-assistance-as-washington-moves-to-normalize-relations",
+      "metaTitle": "Trump Clears Syria to Receive U.S. Military Assistance",
+      "metaDescription": "Trump has declared Syria eligible for U.S. military assistance, a new step in Washington's shift toward normal ties with Damascus after Assad's fall.",
+      "title": "Trump Clears Syria to Receive U.S. Military Assistance as Washington Keeps Rebuilding Ties With Damascus",
+      "excerpt": "President Donald Trump has formally determined that Syria is eligible for U.S. military assistance, the latest move in Washington's gradual shift toward normal relations with Damascus. The paperwork does not say what help might actually be sent.",
+      "category": "world",
+      "eyebrow": "World",
+      "newsType": "news",
+      "type": "normal",
+      "date": "03/12/2026",
+      "readTime": "5 min read",
+      "isPublished": "true",
+      "authorSlug": "security-diplomacy-editor",
+      "image": "/images/illustrations/trump-clears-syria-for-us-military-assistance-as-washington-moves-to-normalize-relations.webp",
+      "imageAlt": "Editorial illustration of diplomatic leaders, American and Syrian flags, and military equipment representing Syria's eligibility for U.S. military assistance and renewed diplomatic relations",
+      "keywords": [
+        "U.S. military assistance to Syria",
+        "U.S. Syria relations",
+        "Trump foreign policy",
+        "Syria military assistance",
+        "Middle East diplomacy",
+        "Ahmed al-Sharaa",
+        "Federal Register",
+        "Leahy Laws"
+      ],
+      "keyTakeaways": [
+        "President Donald Trump has determined that Syria is eligible to receive U.S. military assistance, defense equipment and defense services.",
+        "The determination was signed on November 20 and published in the Federal Register on December 2, but it does not say what aid or arms might be sent.",
+        "Existing U.S. laws, including Leahy vetting and export controls, still apply to any future help."
+      ],
+      "quote": "Eligibility is not the same as delivery.",
+      "content": [
+        {
+          "type": "heading",
+          "text": "A short document with long consequences"
+        },
+        {
+          "type": "paragraph",
+          "text": "Washington has taken another formal step toward rebuilding military ties with Damascus. A presidential determination signed by Donald Trump on November 20, and published in the Federal Register on Wednesday, declares Syria eligible to receive U.S. military assistance, defense equipment and defense services."
+        },
+        {
+          "type": "paragraph",
+          "text": "In the text, Trump argues that supplying this kind of support to Syria would strengthen American security and promote peace more broadly. He also told the secretary of state to send the determination to Congress, along with a memorandum explaining the reasoning. Regional reports say it was issued under the Foreign Assistance Act of 1961 and the Arms Export Control Act, the two laws that govern U.S. military aid and arms exports."
+        },
+        {
+          "type": "heading",
+          "text": "What the paper does not say"
+        },
+        {
+          "type": "paragraph",
+          "text": "The most important detail may be what is missing. The document names no weapons, sets no timetable and gives no sign that any arms transfer is being prepared. It simply removes a legal barrier. An envoy cited in regional coverage described it as something that lets both governments start negotiating military cooperation, without any guarantee that help will follow."
+        },
+        {
+          "type": "paragraph",
+          "text": "That distinction matters. Being eligible only means Syria can now be considered for assistance. Each training program, equipment sale or aid package would still need its own approvals. Neither the White House nor the Pentagon responded to requests for comment on what comes next."
+        },
+        {
+          "type": "heading",
+          "text": "A relationship rebuilt one restriction at a time"
+        },
+        {
+          "type": "paragraph",
+          "text": "The decision fits a pattern. Since Bashar al-Assad was overthrown in December 2024, the Trump administration has been taking apart the layers of restrictions that once isolated Syria, while building a working relationship with President Ahmed al-Sharaa and his government."
+        },
+        {
+          "type": "paragraph",
+          "text": "The steps have come steadily. Sweeping economic sanctions were lifted in December 2025. In August, Syria was removed from the U.S. list of state sponsors of terrorism, ending a label it had carried since 1979. A September State Department waiver then cleared the way for government-to-government arms sales and foreign military financing, which had been blocked under a law aimed at preventing the spread of chemical and biological weapons."
+        },
+        {
+          "type": "paragraph",
+          "text": "In October, Washington eased limits on defense exports to Syria so that license applications could be judged one by one. A separate State Department determination, signed in July and made public last month, waived further legal restrictions on aid to Syria on national-interest grounds. This latest document sits on top of all of those moves."
+        },
+        {
+          "type": "heading",
+          "text": "How Damascus responded"
+        },
+        {
+          "type": "paragraph",
+          "text": "Syria's foreign ministry welcomed the decision. It said the move would help strengthen the capabilities of the Syrian army and would have a positive effect on the Syrian people and on neighboring countries. The government has been trying to rebuild a national military after years of war, and access to U.S. support would be a significant boost to that effort."
+        },
+        {
+          "type": "heading",
+          "text": "Restrictions that remain in place"
+        },
+        {
+          "type": "paragraph",
+          "text": "Syria is not free of controls yet. The country is still listed in Country Group E:1 under U.S. export regulations, a category that places extra limits on shipments of dual-use goods and technology, meaning items with both civilian and military uses."
+        },
+        {
+          "type": "paragraph",
+          "text": "A State Department spokesperson also stressed that all U.S. military training and security assistance involving foreign forces must follow applicable American law, including Leahy vetting. The Leahy Laws bar help to foreign security units that are credibly linked to gross human rights violations. In practice, that means any future cooperation with Syrian units could face close screening."
+        },
+        {
+          "type": "heading",
+          "text": "A possible first project: clearing explosives"
+        },
+        {
+          "type": "paragraph",
+          "text": "There are early hints of what practical cooperation might look like. Reuters reported last week that Washington is discussing a multinational program to train Syrian soldiers in demining and explosive ordnance disposal, possibly starting in March. The idea could involve personnel from about 15 U.S. allies."
+        },
+        {
+          "type": "paragraph",
+          "text": "If it goes ahead, it would be the first American training mission with Syria's military since former rebels took power in Damascus. It would also be a relatively low-risk starting point, since removing unexploded munitions is a need that few people would dispute in a country shaped by years of fighting."
+        },
+        {
+          "type": "heading",
+          "text": "A very different picture from a few years ago"
+        },
+        {
+          "type": "paragraph",
+          "text": "The shift is easier to appreciate against the recent past. The United States pulled its last troops out of Syria in April, ending a deployment that lasted about a decade. During that time, American forces fought Islamic State alongside Kurdish-led fighters, not alongside the Syrian government."
+        },
+        {
+          "type": "paragraph",
+          "text": "Now Washington is preparing to deal directly with the authorities in Damascus. The security picture is still fragile, and Islamic State remains a threat inside Syria, which is one reason supporters of closer ties say a better-equipped Syrian army could matter."
+        }
+      ],
+      "whyItMatters": "The decision removes another legal barrier between Washington and Damascus and signals that the U.S. now sees Syria's government as a possible security partner after years of sanctions and isolation.",
+      "whatToWatch": "Watch for any announcement of specific aid or arms, whether the demining training program starts in March, how Congress responds, and how Leahy vetting is applied to Syrian units.",
+      "sources": [
+        {
+          "name": "Reuters: Trump clears Syria to receive US military assistance in latest step towards normalising ties",
+          "url": "https://www.reuters.com/world/middle-east/trump-clears-syria-receive-us-military-assistance-latest-step-towards-2026-12-02/",
+          "type": "Independent source"
+        },
+        {
+          "name": "Federal Register: Rescission of the State Sponsor of Terrorism Determination Regarding Syria",
+          "url": "https://www.federalregister.gov/documents/2026/08/31/2026-17653/rescission-of-the-state-sponsor-of-terrorism-determination-regarding-syria",
+          "type": "Official source"
+        }
+      ],
+      "updatedAt": "2026-12-03T00:00:00.000Z",
+      "verificationNote": "Summarized from Reuters reporting and the Federal Register. This is an original rewrite, not a claim of original reporting."
     }
   ],
   "investigation": [
@@ -10799,6 +11920,146 @@
       ],
       "updatedAt": "2026-11-24T00:00:00.000Z",
       "verificationNote": "Based on the supplied Associated Press source reference. Allegations remain unproven, the investigation is ongoing and the subject has not been charged."
+    },
+    {
+      "id": 12,
+      "slug": "doj-indicts-chinese-businesswoman-over-alleged-foreign-agent-activities-and-false-statements",
+      "metaTitle": "DOJ Indicts Chinese Woman Over Foreign-Agent Charges",
+      "metaDescription": "A grand jury indicted Chinese citizen Di Jin on foreign-agent and false-statement charges. Prosecutors say she gathered information from U.S. officials.",
+      "title": "DOJ Indicts Chinese Businesswoman Over Alleged Foreign-Agent Activities and False Statements",
+      "excerpt": "A federal grand jury has indicted Chinese citizen Di Jin, accusing her of acting as an unregistered agent of China and lying to federal agents. Prosecutors say she gathered information from current and former U.S. officials. The allegations have not been proven in court.",
+      "category": "investigation",
+      "eyebrow": "Investigation",
+      "newsType": "news",
+      "type": "normal",
+      "date": "03/12/2026",
+      "readTime": "5 min read",
+      "isPublished": true,
+      "authorSlug": "sources-standards-editor",
+      "image": "/images/illustrations/doj-indicts-chinese-businesswoman-over-alleged-foreign-agent-activities-and-false-statements.webp",
+      "imageAlt": "Editorial illustration of FBI agents escorting a woman, with the Department of Justice seal, Chinese flag, Detroit Metropolitan Airport and indictment documents representing alleged foreign-agent activities",
+      "keywords": [
+        "Chinese businesswoman foreign agent indictment",
+        "Di Jin",
+        "DOJ national security investigation",
+        "foreign agent charges",
+        "FBI investigation",
+        "U.S. counterintelligence",
+        "Detroit Metropolitan Airport",
+        "Eastern District of Michigan"
+      ],
+      "keyTakeaways": [
+        "A federal grand jury has indicted Chinese citizen Di Jin on charges of acting as an unregistered foreign agent and making false statements to federal agents.",
+        "Prosecutors allege she traveled to the U.S. repeatedly from about 2022 to September 2026 and met current or former officials at the direction of Chinese intelligence personnel.",
+        "The FBI is investigating, and an indictment is only an allegation. Jin is presumed innocent unless proven guilty in court."
+      ],
+      "quote": "An indictment is where a case begins, not where it ends.",
+      "content": [
+        {
+          "type": "heading",
+          "text": "A grand jury steps in after the airport stop"
+        },
+        {
+          "type": "paragraph",
+          "text": "A federal grand jury has formally charged a Chinese citizen named Di Jin, whom border officers first encountered at Detroit Metropolitan Airport in September. The Justice Department announced the indictment on Tuesday, December 1. It accuses her of acting as an unregistered agent of a foreign government and of making false statements to federal agents."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prosecutors say Jin worked in the United States on behalf of the Chinese government from roughly 2022 until September 2026 without giving the notice that federal law requires. The case is being handled by the U.S. Attorney's Office for the Eastern District of Michigan, together with the National Security Division's Counterintelligence and Export Control Section. The FBI is investigating."
+        },
+        {
+          "type": "heading",
+          "text": "What prosecutors say she did"
+        },
+        {
+          "type": "paragraph",
+          "text": "According to the allegations, Jin made repeated trips to the United States and met with current or former U.S. government officials to obtain information. Prosecutors say she did this at the request and direction of Chinese intelligence personnel, and that she used a think tank based in Beijing as cover for the work."
+        },
+        {
+          "type": "paragraph",
+          "text": "That detail is central to how the government describes the case. A think tank visit sounds routine, since researchers and analysts often meet policymakers and former officials. Prosecutors argue that in this instance the label hid a different purpose. Those claims have not been tested in court."
+        },
+        {
+          "type": "heading",
+          "text": "How the case began"
+        },
+        {
+          "type": "paragraph",
+          "text": "Court details made public earlier in the case show it started well before the indictment. Reports say Jin arrived in Detroit from Shanghai on September 8 and told customs officers she was visiting an 81-year-old friend in Washington, D.C., for 11 days. She was reportedly carrying three mobile phones."
+        },
+        {
+          "type": "paragraph",
+          "text": "She was charged in a criminal complaint on September 11, and a judge ordered her held in federal custody pending trial on September 15. Reports also say Justice Department database checks on September 10 found no record of her registering as a foreign agent or notifying the attorney general. The grand jury indictment now replaces that early complaint with formal charges."
+        },
+        {
+          "type": "paragraph",
+          "text": "Some outlets have reported that she is 41, lives in Tianjin, and has also used the names Sophie Jin and Xin Sui. Those details come from coverage of court filings, not from the Justice Department's announcement, so readers should treat them with some care."
+        },
+        {
+          "type": "heading",
+          "text": "What the charges actually cover"
+        },
+        {
+          "type": "paragraph",
+          "text": "It helps to be precise about the counts. CBS News reports that Jin faces one count of acting as an unregistered agent of a foreign government and one count of making false statements to federal law enforcement. She has not been charged with spying itself. The intelligence-gathering allegations describe the conduct behind the case, but the formal charges are about failing to notify the attorney general and about what she said to agents."
+        },
+        {
+          "type": "paragraph",
+          "text": "Under the law in question, an agent is generally someone who agrees to operate in the United States under the direction or control of a foreign government or official. Reports on the earlier complaint said the agent count carries a maximum sentence of up to 10 years. A conviction is far from certain, and a trial date has not been announced in the material reviewed."
+        },
+        {
+          "type": "heading",
+          "text": "What officials are saying"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jerome F. Gorgon, the U.S. Attorney for the Eastern District of Michigan, called the alleged behavior part of an alarming pattern and said foreign adversaries are threatening national security. A Customs and Border Protection official said the indictment shows what agencies can achieve when they work together to detect and prosecute unlawful foreign influence."
+        },
+        {
+          "type": "paragraph",
+          "text": "The head of the FBI's Detroit office said the Chinese government continues to use many tactics to collect information at the expense of U.S. security. He added that the bureau will keep pursuing anyone who acts as an unauthorized agent of a foreign government on American soil."
+        },
+        {
+          "type": "heading",
+          "text": "A wider pattern, but a separate case"
+        },
+        {
+          "type": "paragraph",
+          "text": "The indictment comes as U.S. authorities have brought several cases tied to alleged Chinese intelligence activity. CBS News noted that a Southern California realtor accused of watching the Taiwanese president's son was arrested in October, and that a student accused of photographing airplanes in Chicago was indicted last month. Both have pleaded not guilty."
+        },
+        {
+          "type": "paragraph",
+          "text": "Those cases involve different people and different allegations, and none of them proves anything about Jin. They show, though, that counterintelligence cases are drawing steady attention from federal prosecutors."
+        },
+        {
+          "type": "heading",
+          "text": "What remains unknown"
+        },
+        {
+          "type": "paragraph",
+          "text": "Much of the story is still unanswered. The public record does not say which officials Jin allegedly met, what information she is accused of collecting, or how much of it was sensitive. Her side of the story has also not been laid out in the material published so far."
+        },
+        {
+          "type": "paragraph",
+          "text": "As with any indictment, the charges are allegations. Jin is presumed innocent unless and until prosecutors prove their case beyond a reasonable doubt in court. Further filings, hearings and any plea or trial will show how much of the government's account holds up."
+        }
+      ],
+      "whyItMatters": "The case shows how U.S. authorities are using foreign-agent registration laws and false-statement charges to pursue alleged covert influence and information gathering. It also reflects growing concern about access to current and former officials.",
+      "whatToWatch": "Watch for Jin's court appearances and plea, any further filings that name the officials or information involved, whether more charges are added, and any response from Chinese authorities.",
+      "sources": [
+        {
+          "name": "U.S. Department of Justice: Chinese 'Businesswoman' Indicted on Charges of Acting as a Foreign Agent and Making False Statements to Federal Agencies",
+          "url": "https://www.justice.gov/opa/pr/chinese-businesswoman-indicted-charges-acting-foreign-agent-and-making-false-statements",
+          "type": "Official source"
+        },
+        {
+          "name": "CBS News: Feds accuse Chinese citizen of gathering intel in U.S. under cover of Beijing-based think tank",
+          "url": "https://www.cbsnews.com/news/feds-accuse-chinese-citizen-intel-u-s-beijing-think-tank-di-jin/",
+          "type": "Independent news report"
+        }
+      ],
+      "updatedAt": "2026-12-03T00:00:00.000Z",
+      "verificationNote": "Based on the Justice Department announcement and independent news reports. The allegations are unproven, an indictment is not evidence of guilt, and the defendant is presumed innocent."
     }
   ]
 }
