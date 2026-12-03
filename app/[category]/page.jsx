@@ -112,7 +112,7 @@ export default async function CategoryPage({ params, searchParams }) {
         <div>
           <div className="flex items-end justify-between gap-[12px] mb-[16px] pb-[8px] border-b-2 border-[#171515]">
             <h2 className="m-0 font-bold font-['Georgia','Times_New_Roman',serif] text-[18px] uppercase tracking-[.04em]">
-              All {label} posts
+              More {label} posts
             </h2>
 
             <span className="text-[#6f6966] text-[11px] uppercase tracking-[.1em]">
