@@ -212,68 +212,136 @@ export default function Home() {
           </div>
         </div>
       </section>
-
-          {/* section 4 */}
-      <section className={`${SHELL} grid grid-cols-[1fr_1fr_260px] max-[1100px]:grid-cols-2 max-[780px]:grid-cols-1 gap-[26px] py-[28px] border-b border-[#ded8d1]`}>
+     
+      {/* section 4 */}
+      <section
+        className={`${SHELL} grid grid-cols-[1fr_1fr_260px] items-start max-[1100px]:grid-cols-2 max-[780px]:grid-cols-1 gap-[26px] py-[28px] border-b border-[#ded8d1]`}
+      >
         {splitLeads.map(({ category, lead }) => (
-          <div className="grid grid-cols-[minmax(0,1.1fr)_minmax(160px,.75fr)] max-[1100px]:block gap-x-[20px] [&>div:first-child]:col-span-2" key={category}>
-            <SectionHeading action={<Link href={`/${categoryUrlSlug(category)}`}>View all</Link>}><h2>{categoryLabel(category)}</h2></SectionHeading>
-            {lead ? <>
-              <StoryCard article={lead} variant="default" displayCategory={category} />
-              <div className="max-[1100px]:mt-[12px]">
-                <TextListNoSummary items={getHomeCategoryArticles(category).filter((article) => article.id !== lead.id).slice(0, 4)} />
+          <div
+            key={category}
+            className="min-w-0 self-start"
+          >
+            <SectionHeading
+              action={
+                <Link href={`/${categoryUrlSlug(category)}`}>
+                  View all
+                </Link>
+              }
+            >
+              <h2>{categoryLabel(category)}</h2>
+            </SectionHeading>
+
+            {lead ? (
+              <div className="grid grid-cols-[minmax(0,1.1fr)_minmax(160px,.75fr)] items-start content-start max-[1100px]:block gap-x-[20px]">
+                <StoryCard
+                  article={lead}
+                  variant="default"
+                  displayCategory={category}
+                />
+
+                <div className="max-[1100px]:mt-[12px]">
+                  <TextListNoSummary
+                    items={getHomeCategoryArticles(category)
+                      .filter((article) => article.id !== lead.id)
+                      .slice(0, 4)}
+                  />
+                </div>
               </div>
-            </> : <p className={`col-span-2 self-start text-[#6f6966] ${SERIF} text-[14px] leading-[1.5]`}>New {categoryLabel(category).toLowerCase()} articles will appear here when published.</p>}
+            ) : (
+              <p
+                className={`text-[#6f6966] ${SERIF} text-[14px] leading-[1.5]`}
+              >
+                New {categoryLabel(category).toLowerCase()} articles
+                will appear here when published.
+              </p>
+            )}
           </div>
         ))}
+
+        {/* Advertisement */}
         <a
-          className="relative sticky top-[24px] self-start min-h-[400px] max-[1100px]:col-span-2 max-[1100px]:min-h-0 max-[1100px]:aspect-[2048/768] max-[780px]:col-span-1 overflow-hidden bg-[#101c27] block"
+          className="sticky top-[24px] self-start min-h-[400px] max-[1100px]:col-span-2 max-[1100px]:min-h-0 max-[1100px]:aspect-[2048/768] max-[780px]:col-span-1 overflow-hidden bg-[#101c27] block"
           href="#"
           target="_blank"
           rel="sponsored noopener noreferrer"
           aria-label="Advertisement"
         >
-          {/* Desktop: shown above 1100px — build at 260x400 (2x: 520x800) */}
+          {/* Desktop advertisement */}
           <img
             src="/images/ads/ad-desktop.webp"
             alt="Advertisement"
             loading="lazy"
             className="absolute inset-0 w-full h-full object-contain !block max-[1100px]:!hidden"
           />
-          {/* Tablet: shown between 781px and 1100px — build at 2048x768 (or any 2.67:1 banner) */}
+
+          {/* Tablet advertisement */}
           <img
             src="/images/ads/ad-tablet.webp"
             alt="Advertisement"
             loading="lazy"
             className="absolute inset-0 w-full h-full object-cover !hidden max-[1100px]:!block max-[780px]:!hidden"
           />
-          {/* Mobile: shown at 780px and below — build at 2048x768 (or any 2.67:1 banner) */}
+
+          {/* Mobile advertisement */}
           <img
             src="/images/ads/ad-mobile.webp"
             alt="Advertisement"
             loading="lazy"
             className="absolute inset-0 w-full h-full object-cover !hidden max-[780px]:!block"
           />
-          {/* <span className="absolute top-[8px] left-1/2 -translate-x-1/2 text-[#eee] text-[9px] uppercase tracking-[.16em] bg-black/40 px-[8px] py-[2px] rounded-[2px]">
-            Advertisement
-          </span> */}
         </a>
       </section>
 
+      
       {/* section 5 */}
-      <section className={`${SHELL} grid grid-cols-3 max-[780px]:grid-cols-1 gap-[28px] max-[1100px]:gap-[20px] py-[30px]`}>
+      <section
+        className={`${SHELL} grid grid-cols-3 items-start max-[780px]:grid-cols-1 gap-[28px] max-[1100px]:gap-[20px] py-[30px]`}
+      >
         {columnLeads.map(({ category, lead }) => (
-          <div className="grid grid-cols-[minmax(0,1.1fr)_minmax(145px,.8fr)] max-[1100px]:block gap-x-[18px] [&>div:first-child]:col-span-2" key={category}>
-            <SectionHeading action={<Link href={`/${categoryUrlSlug(category)}`}>View all</Link>}><h2>{categoryLabel(category)}</h2></SectionHeading>
-            {lead ? <>
-              <StoryCard article={lead} variant="default" displayCategory={category} />
-              <div className="max-[1100px]:mt-[12px]">
-                <TextListNoSummary items={getHomeCategoryArticles(category).filter((article) => article.id !== lead.id).slice(0, 4)} />
+          <div
+            key={category}
+            className="min-w-0 self-start"
+          >
+            <SectionHeading
+              action={
+                <Link href={`/${categoryUrlSlug(category)}`}>
+                  View all
+                </Link>
+              }
+            >
+              <h2>{categoryLabel(category)}</h2>
+            </SectionHeading>
+
+            {lead ? (
+              <div className="grid grid-cols-[minmax(0,1.1fr)_minmax(145px,.8fr)] items-start content-start max-[1100px]:block gap-x-[18px]">
+                <StoryCard
+                  article={lead}
+                  variant="default"
+                  displayCategory={category}
+                />
+
+                <div className="max-[1100px]:mt-[12px]">
+                  <TextListNoSummary
+                    items={getHomeCategoryArticles(category)
+                      .filter((article) => article.id !== lead.id)
+                      // .slice(0, category === "u.s" ? 4 : 3)}
+                      .slice(0, 4)}
+                  />
+                </div>
               </div>
-            </> : <p className={`col-span-2 self-start text-[#6f6966] ${SERIF} text-[14px] leading-[1.5]`}>New {categoryLabel(category).toLowerCase()} articles will appear here when published.</p>}
+            ) : (
+              <p
+                className={`text-[#6f6966] ${SERIF} text-[14px] leading-[1.5]`}
+              >
+                New {categoryLabel(category).toLowerCase()} articles
+                will appear here when published.
+              </p>
+            )}
           </div>
         ))}
       </section>
+
 
       {/* section 6 */}
       <div className={`${SHELL} pt-[8px] pb-[30px]`}><Newsletter /></div>
