@@ -1,3 +1,4 @@
+import { serializeJsonLd } from "@/lib/json-ld";
 import Link from "next/link";
 import { FiArrowUpRight, FiCalendar, FiClock, FiFolder, FiLink, FiTag } from "react-icons/fi";
 import { ShareRow } from "@/components/ShareRow";
@@ -40,7 +41,7 @@ export default function PillarNewsarticle({ article, canonicalUrl, related, json
 
   return (
     <main id="main-content" className="bg-[#fffefa] pb-[56px] text-[#1e1b18]">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(jsonLd) }} />
 
       <nav className={`${SHELL} flex min-w-0 items-center gap-[8px] overflow-hidden py-[18px] text-[11px] text-[#837d76]`} aria-label="Breadcrumb">
         <Link className="hover:text-[#9d302e]" href="/">Home</Link><span>/</span>

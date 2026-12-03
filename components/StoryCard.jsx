@@ -10,21 +10,22 @@ export function StoryCard({
   displayCategory = article.category,
 }) {
   const isOverlay = variant === "overlay";
-  const isHorizontal = variant === "horizontal";
+  const isHomeHorizontal = variant === "homehorizontal";
+  const isHorizontal = variant === "horizontal" || isHomeHorizontal;
   const isMini = variant === "mini";
   const isLead = variant === "lead";
   const isDefault = variant === "default";
   const isExplainer = article.newsType === "explainer";
 
-const imageAspect = isLead
-  ? "aspect-[1.36]"
-  : isHorizontal
-  ? "aspect-[1.25]"
-  : isMini
-  ? "aspect-[1.35]"
-  : isDefault
-  ? "aspect-[0.90]"
-  : "";
+  const imageAspect = isLead
+    ? "aspect-[1.36]"
+    : isHorizontal
+    ? "aspect-[1.25]"
+    : isMini
+    ? "aspect-[1.35]"
+    : isDefault
+    ? "aspect-[0.90]"
+    : "";
 
   const articleClass = [
     "group min-w-0",
@@ -60,13 +61,24 @@ const imageAspect = isLead
     .filter(Boolean)
     .join(" ");
 
+  const titleSize = isHomeHorizontal
+    ? "text-[12px]"
+    : isHorizontal
+    ? "text-[14px]"
+    : isLead
+    ? "text-[clamp(25px,2.2vw,34px)]"
+    : isMini
+    ? "text-[16px]"
+    : isOverlay
+    ? "text-[clamp(32px,3.6vw,50px)]"
+    : "text-[15px]";
+
   const h3Class = [
-    `mt-[5px] mb-[7px] font-bold leading-[1.12] ${SERIF} text-[15px]`,
+    `mt-[5px] mb-[7px] font-bold leading-[1.12] ${SERIF}`,
+    titleSize,
     "[&_a:hover]:text-[#71151f]",
-    isLead && "text-[clamp(25px,2.2vw,34px)]",
-    isHorizontal && "text-[14px] my-[4px] mb-[8px] leading-[1.2]",
-    isMini && "text-[16px]",
-    isOverlay && "text-[clamp(32px,3.6vw,50px)] max-w-[700px]",
+    isHorizontal && "my-[4px] mb-[8px] leading-[1.2]",
+    isOverlay && "max-w-[700px]",
   ]
     .filter(Boolean)
     .join(" ");
@@ -89,28 +101,53 @@ const imageAspect = isLead
 
   return (
     <article className={articleClass}>
-      <Link className={imageClass} href={`/${categoryUrlSlug(article.category)}/${article.slug}`} aria-label={article.title}>
+      <Link
+        className={imageClass}
+        href={`/${categoryUrlSlug(article.category)}/${article.slug}`}
+        aria-label={article.title}
+      >
         <img
           className="w-full h-full object-cover transition-transform duration-[550ms] ease-in-out group-hover:scale-[1.035]"
           src={article.image}
           alt={article.imageAlt}
           loading={priority ? "eager" : "lazy"}
         />
+
         {isOverlay && (
           <span className="absolute inset-0 bg-[linear-gradient(180deg,transparent_30%,rgba(5,8,12,.92))]" />
         )}
+
         <span className="absolute z-[1] top-[10px] left-[10px] bg-[#10263b]/90 text-[#fffaf0] px-[8px] py-[5px] text-[7px] font-bold uppercase tracking-[.14em]">
           Editorial illustration
         </span>
       </Link>
+
       <div className={copyClass}>
-        <Link className={categoryClass} href={`/${categoryUrlSlug(displayCategory)}`}>{categoryLabel(displayCategory)}</Link>
-        <h3 className={h3Class}><Link href={`/${categoryUrlSlug(article.category)}/${article.slug}`}>{article.title}</Link></h3>
-        {(isLead || isDefault) && <p className={pClass}>{article.summary}</p>}
+        <Link
+          className={categoryClass}
+          href={`/${categoryUrlSlug(displayCategory)}`}
+        >
+          {categoryLabel(displayCategory)}
+        </Link>
+
+        <h3 className={h3Class}>
+          <Link
+            href={`/${categoryUrlSlug(article.category)}/${article.slug}`}
+          >
+            {article.title}
+          </Link>
+        </h3>
+
+        {(isLead || isDefault) && (
+          <p className={pClass}>{article.summary}</p>
+        )}
+
         <div className={metaClass}>
           <span>{formatDate(article.publishedAt)}</span>
           <span>{article.readTime}</span>
-          <span className="font-bold text-[#7a1f2b]">{isExplainer ? "Explainer" : "Analysis"}</span>
+          <span className="font-bold text-[#7a1f2b]">
+            {isExplainer ? "Explainer" : "Analysis"}
+          </span>
         </div>
       </div>
     </article>

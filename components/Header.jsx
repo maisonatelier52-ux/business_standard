@@ -4,8 +4,9 @@ import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { navCategories, siteConfig } from "@/lib/site";
 import { submitNewsletterSignup, validateNewsletterEmail } from "@/lib/newsletter";
-import { categoryUrlSlug } from "@/data/news";
+import { categoryUrlSlug } from "@/lib/categories";
 import { SocialIcon } from "./SocialIcon";
+import { useDialogFocus } from "@/lib/use-dialog-focus";
 
 function SubscribeModal({ onClose }) {
   const [email, setEmail] = useState("");
@@ -15,9 +16,8 @@ function SubscribeModal({ onClose }) {
   const [connected, setConnected] = useState(false);
   const inputRef = useRef(null);
 
-  useEffect(() => {
-    inputRef.current?.focus();
-  }, []);
+  const subscribeDialogRef = useRef(null);
+  useDialogFocus(true, subscribeDialogRef, inputRef);
 
   async function handleSubmit(event) {
     event.preventDefault();
@@ -47,6 +47,8 @@ function SubscribeModal({ onClose }) {
       role="dialog"
       aria-modal="true"
       aria-label="Subscribe to Business Standard"
+      ref={subscribeDialogRef}
+      tabIndex={-1}
       onMouseDown={(event) => {
         if (event.currentTarget === event.target) onClose();
       }}
@@ -69,7 +71,7 @@ function SubscribeModal({ onClose }) {
               Subscribe to Business Standard
             </h2>
             <p className="mt-[10px] mb-[20px] text-[#6f6966] text-[13px] leading-[1.6]">
-              Get source-reviewed reporting delivered to your inbox. Enter your email
+              Get news and analysis delivered to your inbox. Enter your email
               address to get started.
             </p>
 
@@ -136,15 +138,35 @@ function SubscribeModal({ onClose }) {
   );
 }
 
-export function Header({ searchItems = [] }) {
+export function Header() {
+  const [searchItems, setSearchItems] = useState([]);
+  const [searchStatus, setSearchStatus] = useState("idle");
+  const searchLoaded = useRef(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const [subscribeOpen, setSubscribeOpen] = useState(false);
   const [query, setQuery] = useState("");
   const inputRef = useRef(null);
+  const searchDialogRef = useRef(null);
+  useDialogFocus(searchOpen, searchDialogRef, inputRef);
 
   useEffect(() => {
-    if (searchOpen) inputRef.current?.focus();
+    if (!searchOpen) return;
+    if (searchLoaded.current) return;
+    const controller = new AbortController();
+    // State changes occur in the asynchronous request callbacks, not during render.
+    Promise.resolve().then(() => { if (!controller.signal.aborted) setSearchStatus("loading"); });
+    fetch("/api/search-index", { signal: controller.signal })
+      .then(response => { if (!response.ok) throw new Error("Search unavailable"); return response.json(); })
+      .then(items => {
+        if (controller.signal.aborted) return;
+        if (!Array.isArray(items)) throw new Error("Invalid search response");
+        searchLoaded.current = true;
+        setSearchItems(items);
+        setSearchStatus("ready");
+      })
+      .catch(() => { if (!controller.signal.aborted) setSearchStatus("error"); });
+    return () => controller.abort();
   }, [searchOpen]);
 
   useEffect(() => {
@@ -188,8 +210,8 @@ export function Header({ searchItems = [] }) {
       <div className="min-h-[38px] max-[780px]:justify-center flex items-center gap-[20px] border-b border-[#ded8d1] text-[#69625e] text-[10px] font-['Arial','Helvetica',sans-serif] w-[min(1240px,calc(100%-40px))] max-[780px]:w-[min(100%-28px,1240px)] mx-auto">
         <span>{dateLabel}</span>
         <span className="pl-[20px] border-l border-[#ded8d1] max-[780px]:hidden">Edition: United States</span>
-        <div className="ml-auto max-[780px]:hidden flex items-center gap-[14px]" aria-label="Blog trust signals">
-          <span className="text-[#1b5e4b] font-bold">90 stories source-reviewed</span>
+        <div className="ml-auto max-[780px]:hidden flex items-center gap-[14px]" aria-label="Editorial standards and corrections">
+          <span className="text-[#1b5e4b] font-bold">Editorial standards</span>
           <Link className="hover:text-[#71151f] underline underline-offset-2" href="/about#standards">Sources & corrections</Link>
         </div>
       </div>
@@ -246,6 +268,8 @@ export function Header({ searchItems = [] }) {
           role="dialog"
           aria-modal="true"
           aria-label="Search posts"
+          ref={searchDialogRef}
+          tabIndex={-1}
           onMouseDown={(event) => {
             if (event.currentTarget === event.target) setSearchOpen(false);
           }}
@@ -274,8 +298,10 @@ export function Header({ searchItems = [] }) {
               <button type="submit" className="sr-only" disabled={results.length === 0}>Open first search result</button>
             </form>
             <div className="pt-[10px]" aria-live="polite">
+              {searchStatus === "loading" && <p className="text-[#6f6966] text-[14px]">Loading search…</p>}
+              {searchStatus === "error" && <p className="text-[#71151f] text-[14px]">Search is temporarily unavailable. Close and reopen to retry.</p>}
               {query.trim().length < 2 && <p className="text-[#6f6966] text-[14px]">Type at least two characters to search.</p>}
-              {query.trim().length >= 2 && results.length === 0 && <p className="text-[#6f6966] text-[14px]">No posts found. Try another term.</p>}
+              {query.trim().length >= 2 && searchStatus === "ready" && results.length === 0 && <p className="text-[#6f6966] text-[14px]">No posts found. Try another term.</p>}
               {results.map((item) => (
                 <Link
                   key={item.slug}

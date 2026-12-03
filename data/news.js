@@ -34,7 +34,7 @@ function sectionsFromContent(content) {
         current = { id: `section-${sections.length + 1}`, heading: "", blocks: [] };
         sections.push(current);
       }
-      current.blocks.push({ type: "paragraph", text: block.text });
+      current.blocks.push({ type: "paragraph", text: block.text, links: Array.isArray(block.links) ? block.links : [] });
     } else if (block.type === "image") {
       if (!current) {
         current = { id: `section-${sections.length + 1}`, heading: "", blocks: [] };
@@ -68,7 +68,9 @@ function buildArticles() {
       const id = `${category}-${item.id}`;
       if (seenIds.has(id)) throw new Error(`Duplicate article ID: ${id}`);
       seenIds.add(id);
-      const publishedAt = parseDdMmYyyy(item.date).toISOString();
+      const publishedAt = item.publishedAt && Number.isFinite(Date.parse(item.publishedAt))
+        ? new Date(item.publishedAt).toISOString() : parseDdMmYyyy(item.date).toISOString();
+      const hasReview = item.editorialReviewRequired !== true && item.editorialReviewRequired !== "true" && ["verified", "corrected"].includes(item.editorialStatus) && Number.isFinite(Date.parse(item.reviewedAt)) && Boolean(item.reviewedBy?.trim());
       all.push({
         id,
         slug: item.slug,
@@ -83,6 +85,9 @@ function buildArticles() {
         eyebrow: item.eyebrow,
         keyTakeaways: item.keyTakeaways,
         quote: item.quote,
+        quoteAuthor: item.quoteAuthor,
+        quoteContext: item.quoteContext,
+        quoteSource: item.quoteSource,
         keywords: item.keywords,
         metaTitle: item.metaTitle,
         metaDescription: item.metaDescription,
@@ -90,8 +95,11 @@ function buildArticles() {
         updatedAt: item.updatedAt || publishedAt,
         whyItMatters: item.whyItMatters,
         whatToWatch: item.whatToWatch,
-        verificationNote: item.verificationNote,
-        editorialReviewRequired: Boolean(item.editorialReviewRequired),
+        verificationNote: hasReview ? (item.verificationNote || "Editorial review recorded.") : (item.verificationNote || "Editorial review pending."),
+        editorialStatus: hasReview ? item.editorialStatus : "pending",
+        reviewedAt: hasReview ? new Date(item.reviewedAt).toISOString() : null,
+        reviewedBy: hasReview ? item.reviewedBy : null,
+        editorialReviewRequired: !hasReview,
         sources: item.sources || [],
         sections: sectionsFromContent(item.content),
       });
@@ -142,31 +150,11 @@ export function formatDate(value) {
     month: "short",
     day: "numeric",
     year: "numeric",
+    timeZone: "UTC",
   }).format(new Date(value));
 }
 
-export function categoryLabel(value) {
-  if (value === "u.s") return "U.S.";
-  return value.charAt(0).toUpperCase() + value.slice(1);
-}
-
-// The "U.S." category is stored internally as "u.s" (it matches the source
-// JSON key), but "u.s" reads oddly as a URL segment (`/u.s`). These two
-// helpers translate between the internal category key and the clean slug
-// used in links, routes, and the sitemap — every other category is
-// unaffected and passes straight through.
-const CATEGORY_TO_URL_SLUG = { "u.s": "us" };
-const URL_SLUG_TO_CATEGORY = Object.fromEntries(
-  Object.entries(CATEGORY_TO_URL_SLUG).map(([category, slug]) => [slug, category]),
-);
-
-export function categoryUrlSlug(category) {
-  return CATEGORY_TO_URL_SLUG[category] || category;
-}
-
-export function categoryFromUrlSlug(slug) {
-  return URL_SLUG_TO_CATEGORY[slug] || slug;
-}
+export { categoryLabel, categoryUrlSlug, categoryFromUrlSlug } from "../lib/categories.js";
 
 export function timeAgo(value) {
   const days = Math.max(0, Math.round((Date.now() - new Date(value).getTime()) / 86400000));

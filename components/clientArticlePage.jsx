@@ -1,5 +1,6 @@
 "use client";
 
+import { serializeJsonLd } from "@/lib/json-ld";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { FiArrowUpRight, FiBookmark, FiFileText, FiLink, FiShare2 } from "react-icons/fi";
@@ -100,7 +101,7 @@ export default function ClientArticlePage({ canonicalUrl, jsonLd }) {
 
   return (
     <main id="main-content" className="bg-[#fbf9f4] pb-[56px] text-[#1e1b18]">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(jsonLd) }} />
 
       {/* Breadcrumb */}
       <nav className={`${SHELL} flex min-w-0 items-center gap-[8px] overflow-hidden py-[18px] text-[11px] text-[#837d76]`} aria-label="Breadcrumb">

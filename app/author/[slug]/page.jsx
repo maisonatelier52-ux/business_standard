@@ -1,8 +1,10 @@
+import { serializeJsonLd } from "@/lib/json-ld";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { Newsletter } from "@/components/Newsletter";
 import { AuthorArticles } from "@/components/AuthorArticles";
-import { articles, authors, getAuthor } from "@/data/news";
+import { authors, getAuthor } from "@/data/news";
+import { listingArticles as articles } from "@/data/featured";
 import { siteConfig } from "@/lib/site";
 import { getPage, pageUrl } from "@/lib/pagination";
 
@@ -83,7 +85,7 @@ export default async function AuthorPage({ params, searchParams }) {
 
   return (
     <main id="main-content" >
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(authorJsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(authorJsonLd) }} />
       <section className="relative bg-[linear-gradient(180deg,#f7f5f2_0%,#efece6_100%)] border-b border-[#e5e0d8] py-[56px] overflow-hidden">
         <div
           aria-hidden="true"

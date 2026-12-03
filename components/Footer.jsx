@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { categoryUrlSlug } from "@/data/news";
+import { categoryUrlSlug } from "@/lib/categories";
 import { navCategories, siteConfig, socialLinks } from "@/lib/site";
 import { SocialIcon } from "./SocialIcon";
 

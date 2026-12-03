@@ -7,7 +7,7 @@ import { registerHooks } from "node:module";
 import { articles, categories, getAuthor, categoryUrlSlug, getArticle, getCategoryArticles } from "../data/news.js";
 import { pillarArticles } from "../data/pillars.js";
 import { currencyOfTrustArticle } from "../data/clientArticles.js";
-import { bancoCaracasArticle, homeHero, homeSpotlight, homeLatest, getCategoryDisplayArticles } from "../data/featured.js";
+import { bancoCaracasArticle, featuredBankingStories, homeHero, homeSpotlight, homeLatest, homeMoreRecent, homeMoreStories, homeCategoryFeeds, listingArticles, getCategoryDisplayArticles } from "../data/featured.js";
 import { navCategories, siteConfig } from "../lib/site.js";
 import robots from "../app/robots.js";
 import { getPage, pageUrl } from "../lib/pagination.js";
@@ -44,10 +44,10 @@ test("publishes the requested categories in navigation order", () => {
   assert.deepEqual(categories, required);
   assert.deepEqual(navCategories.map((name) => name.toLowerCase()), required);
   assert.ok(articles.length >= required.length);
-  for (const category of required.filter(key => !["economy", "markets"].includes(key))) assert.ok(getCategoryArticles(category).length > 0, `${category} has no stories`);
+  for (const category of required) assert.ok(getCategoryArticles(category).length > 0, `${category} has no stories`);
 });
 
-test("category feeds contain only primary-category posts, including empty categories", () => {
+test("category feeds contain only primary-category posts, and correct canonical category URLs", () => {
   const urls = sitemap().map(entry => entry.url);
   for (const category of categories) {
     assert.ok(urls.includes(`${siteConfig.url}/${categoryUrlSlug(category)}`));
@@ -59,14 +59,22 @@ test("category feeds contain only primary-category posts, including empty catego
   }
 });
 
-test("home spotlight and Business hero preserve the requested banking story positions", () => {
+test("banking stories remain featured on home and appear once in the normal chronological Business archive", async () => {
   assert.ok(bancoCaracasArticle);
   assert.deepEqual(homeSpotlight.slice(0, 2), [bancoCaracasArticle, currencyOfTrustArticle]);
   const business = getCategoryDisplayArticles("business");
-  assert.deepEqual(business.slice(0, 2), [bancoCaracasArticle, currencyOfTrustArticle]);
+  assert.deepEqual(featuredBankingStories, [bancoCaracasArticle, currencyOfTrustArticle]);
+  assert.deepEqual(business, [...getCategoryArticles("business"), currencyOfTrustArticle].sort((a,b) => Date.parse(b.publishedAt)-Date.parse(a.publishedAt)));
+  assert.ok(business.slice(4).includes(currencyOfTrustArticle));
+  assert.ok(business.slice(4).includes(bancoCaracasArticle));
+  const categoryPage = await readFile(path.join(root,"app/[category]/page.jsx"),"utf8");
+  assert.doesNotMatch(categoryPage, /featured-banking-heading|Featured banking stories/);
+  assert.match(categoryPage, /All \{label\} posts/);
+  assert.equal(business[0].slug, "warren-buffett-death-berkshire-hathaway-future");
   assert.equal(new Set(business.map(a => a.id)).size, business.length);
   assert.deepEqual(new Set(business.filter(a => a.id !== currencyOfTrustArticle.id).map(a => a.id)), new Set(getCategoryArticles("business").map(a => a.id)));
-  const home = [...homeHero, ...homeSpotlight, ...homeLatest];
+  const home = [...homeHero, ...homeSpotlight];
+  assert.deepEqual(homeLatest, listingArticles.slice(0, 5));
   assert.equal(new Set(home.map(a => a.id)).size, home.length);
   assert.equal(homeSpotlight.length, 7);
   assert.equal(homeHero.length, 6);
@@ -251,8 +259,8 @@ test("only the three requested stories remain removed; all five restored stories
     assert.ok(getCategoryArticles(category).includes(article));
     assert.ok(getCategoryDisplayArticles(category).includes(article));
   }
-  assert.deepEqual(getCategoryArticles("economy"), []);
-  assert.deepEqual(getCategoryArticles("markets"), []);
+  assert.ok(getCategoryArticles("economy").length >= 4);
+  assert.ok(getCategoryArticles("markets").length >= 4);
 });
 
 test("no redirect points to a removed article or another unavailable sitemap URL", async () => {
@@ -263,4 +271,97 @@ test("no redirect points to a removed article or another unavailable sitemap URL
     assert.ok(sitemapUrls.has(siteConfig.url + redirect.destination));
   }
   assert.ok(redirects.some(redirect => redirect.source === "/business/canadian-boycott-of-u-s-goods-pressures-familiar-brands" && redirect.destination === "/business/canadian-boycott-us-goods-pressures-familiar-brands" && redirect.permanent === true));
+});
+
+
+test("QC: Buffett quotation provenance, editorial state and contextual links", async () => {
+  const { splitLinkedText } = await import("../lib/article-links.js");
+  const article = getArticle("business", "warren-buffett-death-berkshire-hathaway-future");
+  assert.equal(article.quoteAuthor, "Warren Buffett");
+  assert.equal(article.quoteContext, "Letter to shareholders, September 18, 2026");
+  assert.equal(article.quoteSource, "https://www.berkshirehathaway.com/news/sep1826.pdf");
+  assert.equal(article.editorialStatus, "pending");
+  assert.equal(article.reviewedAt, null);
+  assert.equal(article.reviewedBy, null);
+  assert.ok(article.sources.some(s => s.url === "https://www.berkshirehathaway.com/news/dec0126.pdf"));
+  assert.ok(article.sources.some(s => s.url.includes("sec.gov/Archives/")));
+  const paths = new Set(articles.map(a => `/${categoryUrlSlug(a.category)}/${a.slug}`));
+  const linked = article.sections.flatMap(s => s.blocks).find(b => b.links?.length);
+  assert.ok(linked);
+  assert.ok(linked.links.every(link => paths.has(link.href)));
+  const segments = splitLinkedText(linked.text, linked.links, paths);
+  assert.equal(segments.map(p => p.text).join(""), linked.text);
+  assert.equal(segments.filter(p => p.href).length, linked.links.length);
+  assert.deepEqual(splitLinkedText("test", [{text:"test",href:"javascript:alert(1)"}], paths), [{text:"test"}]);
+  const page = await readFile(path.join(root,"app/[category]/[slug]/page.jsx"),"utf8");
+  assert.match(page,/article\.quoteAuthor/);
+  assert.match(page,/article\.reviewedAt/);
+  assert.doesNotMatch(page,/Reviewed \{formatDate\(article\.updatedAt\)\}/);
+  assert.match(page,/isAccessibleForFree: true/);
+});
+
+test("QC: newest-first ordering, all nine December 2 articles in the single sitemap", async () => {
+  for (let i=1;i<articles.length;i++) assert.ok(Date.parse(articles[i-1].publishedAt) >= Date.parse(articles[i].publishedAt));
+  const todays = articles.filter(a => a.publishedAt.startsWith("2026-12-02"));
+  assert.equal(todays.length, 9);
+  const entries = sitemap();
+  assert.deepEqual(entries, sitemap());
+  for (const a of todays) {
+    assert.ok(entries.some(e => e.url === `${siteConfig.url}/${categoryUrlSlug(a.category)}/${a.slug}`));
+    assert.ok([...homeHero,...homeSpotlight,...homeLatest].includes(a));
+  }
+  assert.equal(robots().sitemap, `${siteConfig.url}/sitemap.xml`);
+  await assert.rejects(access(path.join(root, "app/news-sitemap.xml")));
+});
+
+test("QC: lazy search, safe JSON-LD and truthful clipboard/review labels", async () => {
+  const { serializeJsonLd } = await import("../lib/json-ld.js");
+  assert.equal(JSON.parse(serializeJsonLd({text:"</script>"})).text, "</script>");
+  assert.ok(!serializeJsonLd({text:"</script>"}).includes("<"));
+  const header = await readFile(path.join(root,"components/Header.jsx"),"utf8");
+  const layout = await readFile(path.join(root,"app/layout.jsx"),"utf8");
+  const share = await readFile(path.join(root,"components/ShareRow.jsx"),"utf8");
+  assert.doesNotMatch(header,/90 stories source-reviewed/);
+  assert.match(header,/fetch\("\/api\/search-index"/);
+  assert.doesNotMatch(layout,/searchItems=/);
+  assert.match(header,/useDialogFocus/);
+  assert.match(share,/Copy failed/);
+  await access(path.join(root,"app/api/search-index/route.js"));
+});
+
+
+test("QC: search endpoint returns the compact published index", async () => {
+  const { GET } = await import("../app/api/search-index/route.js");
+  const response = GET();
+  assert.equal(response.status, 200);
+  const index = await response.json();
+  assert.equal(index.length, listingArticles.length);
+  assert.ok(index.every((item, i) => item.slug === listingArticles[i].slug && item.category === listingArticles[i].category));
+  assert.ok(index.some(item => item.slug === currencyOfTrustArticle.slug));
+  assert.ok(index.every(item => Object.keys(item).sort().join(",") === "category,searchText,slug,summary,title"));
+});
+
+
+test("QC: secondary homepage lists never repeat any primary card or each other", () => {
+  const key = a => `${a.category}/${a.slug}`;
+  const primary = new Set([...homeHero, ...homeSpotlight, ...homeLatest, ...Object.values(homeCategoryFeeds).flat()].map(key));
+  const secondary = [...homeMoreRecent, ...homeMoreStories];
+  assert.equal(homeMoreRecent.length, 5);
+  assert.equal(homeMoreStories.length, 12);
+  assert.equal(new Set(secondary.map(key)).size, secondary.length);
+  assert.ok(secondary.every(a => !primary.has(key(a))));
+  assert.ok(Object.entries(homeCategoryFeeds).every(([category, feed]) => feed.every(a => a.category === category)));
+  for (const feed of [homeLatest, homeMoreRecent, homeMoreStories, ...Object.values(homeCategoryFeeds)]) {
+    assert.equal(new Set(feed.map(key)).size, feed.length);
+    assert.ok(feed.every((a,i) => !i || Date.parse(feed[i-1].publishedAt) >= Date.parse(a.publishedAt)));
+  }
+});
+
+test("QC: special feature remains linked in author and search archives and sitemap once", async () => {
+  const url = `${siteConfig.url}/business/${currencyOfTrustArticle.slug}`;
+  assert.equal(listingArticles.filter(a => a.slug === currencyOfTrustArticle.slug).length, 1);
+  assert.equal(sitemap().filter(e => e.url === url).length, 1);
+  const authorPage = await readFile(path.join(root,"app/author/[slug]/page.jsx"),"utf8");
+  assert.match(authorPage,/listingArticles as articles/);
+  assert.equal(getCategoryDisplayArticles("business").length, 15);
 });

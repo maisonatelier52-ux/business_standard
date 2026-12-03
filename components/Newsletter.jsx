@@ -65,7 +65,7 @@ export function Newsletter({ compact = false }) {
           Follow the blog by email
         </h2>
         <p className={`m-0 text-[#eadcdf] text-[13px] font-['Georgia','Times_New_Roman',serif] ${compact ? "leading-[1.5] mb-[18px]" : ""}`}>
-          Enter your email to subscribe to source-reviewed reporting and new story alerts.
+          Enter your email to receive news, analysis and new story alerts.
         </p>
       </div>
       <form
@@ -91,7 +91,7 @@ export function Newsletter({ compact = false }) {
         <button
           type="submit"
           disabled={submitting}
-          className={`border border-white bg-transparent text-white px-[20px] cursor-pointer hover:bg-gray-700 hover:text-black ${
+          className={`border border-white bg-transparent text-white px-[20px] cursor-pointer hover:bg-white hover:!text-[#71151f] ${
             compact ? "w-full h-[44px] mt-[8px]" : "h-[46px]"
           }`}
         >

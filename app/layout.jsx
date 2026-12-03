@@ -1,7 +1,7 @@
 import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
-import { articles } from "@/data/news";
+import { serializeJsonLd } from "@/lib/json-ld";
 import { siteConfig, socialLinks } from "@/lib/site";
 
 export const metadata = {
@@ -74,22 +74,14 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(siteJsonLd) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(siteJsonLd) }} />
         <a
           className="fixed left-[12px] -top-[60px] z-[999] bg-[#171515] text-white px-[18px] py-[12px] focus:top-[12px]"
           href="#main-content"
         >
           Skip to content
         </a>
-        <Header
-          searchItems={articles.map(({ title, summary, category, slug, keywords }) => ({
-            title,
-            summary,
-            category,
-            slug,
-            searchText: (Array.isArray(keywords) ? keywords : [keywords || ""]).join(" "),
-          }))}
-        />
+        <Header />
         {children}
         <Footer />
       </body>

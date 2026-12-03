@@ -1531,21 +1531,21 @@
     {
       "id": 15,
       "slug": "warren-buffett-death-berkshire-hathaway-future",
-      "metaTitle": "Warren Buffett Dies at 96: Berkshire Hathaway's Future",
-      "metaDescription": "Warren Buffett has died at 96. Explore Berkshire Hathaway's leadership transition, Greg Abel's strategy and what comes next for investors.",
+      "metaTitle": "Warren Buffett Dies at 96: Berkshire's Future",
+      "metaDescription": "Berkshire Hathaway announced Warren Buffett’s death at 96. Examine the leadership transition, quarterly results and capital allocation questions facing investors.",
       "title": "Warren Buffett Dies at 96: What Comes Next for Berkshire Hathaway?",
-      "excerpt": "Berkshire Hathaway confirmed that Warren Buffett died on December 1 at the age of 96. The succession was settled months ago, so the real questions are about the cash pile, the culture and the fortune he leaves behind.",
+      "excerpt": "Berkshire Hathaway announced Warren Buffett’s death on December 1 at age 96. With its leadership transition already in place, investors face questions about capital allocation, operating performance and long-term governance.",
       "category": "business",
       "categoryName": "Business",
       "eyebrow": "Corporate Leadership & Investment",
       "newsType": "breaking",
       "type": "normal",
       "date": "02/12/2026",
-      "readTime": "5 min read",
+      "readTime": "4 min read",
       "isPublished": "true",
       "authorSlug": "business-standard-editorial-desk",
       "image": "/images/illustrations/warren-buffett-death-berkshire-hathaway-future.webp",
-      "imageAlt": "Portrait-style illustration of Warren Buffett beside the Omaha skyline and the Berkshire Hathaway name",
+      "imageAlt": "Editorial illustration of Warren Buffett with financial charts, a bull statue and a city skyline",
       "keywords": [
         "Warren Buffett death",
         "Berkshire Hathaway after Warren Buffett",
@@ -1559,21 +1559,24 @@
         "Berkshire Hathaway stock"
       ],
       "keyTakeaways": [
-        "Berkshire Hathaway said Warren Buffett died peacefully on Tuesday, December 1, at the age of 96.",
-        "Greg Abel has been CEO since January 1, 2026, and Howard Buffett became chairman on September 18, so no leadership gap opens.",
-        "Buffett still owned about 12.9% of Berkshire, which made up almost all of a fortune Forbes valued at $157.5 billion.",
-        "Buffett announced in July that his remaining shares would go to four family foundations by December 31, 2034.",
-        "Berkshire's cash pile stood at $377.4 billion at the end of the third quarter, and how Abel deploys it is the biggest question for investors."
+        "Berkshire Hathaway announced Buffett’s death on December 1, 2026, at age 96.",
+        "Greg Abel took over as CEO in January 2026; Howard Buffett became chairman in September.",
+        "Third-quarter operating earnings were $12.705 billion, down about 5.8% year over year.",
+        "Berkshire repurchased approximately $9.6 billion of shares during the third quarter.",
+        "Associated Press reported cash reserves of $377.4 billion at the end of September."
       ],
       "quote": "Father Time always wins. He has, however, been generous with me.",
+      "quoteAuthor": "Warren Buffett",
+      "quoteContext": "Letter to shareholders, September 18, 2026",
+      "quoteSource": "https://www.berkshirehathaway.com/news/sep1826.pdf",
       "content": [
         {
           "type": "paragraph",
-          "text": "Warren Buffett, the man the financial world knew as the Oracle of Omaha, has died at 96. Berkshire Hathaway said he passed away peacefully on Tuesday, December 1. By the time the news broke, the company he spent six decades building was valued at roughly $1.2 trillion, a long way from the failing New England textile mill he first took over in 1965."
+          "text": "Berkshire Hathaway announced on December 1, 2026, that Warren Buffett, its chairman emeritus, had died at the age of 96. The company said his life would be commemorated at its next annual meeting. His death brings an extraordinary period in American corporate history to a close, but the operational transition at Berkshire was already underway before the announcement."
         },
         {
           "type": "paragraph",
-          "text": "Funeral arrangements had not been announced when the first reports were published. What matters for investors and employees right now is a simpler question: what does Berkshire look like without him?"
+          "text": "For shareholders, the distinction between the loss of a founder-like figure and a change in operational control matters. The immediate questions concern the continuing execution of Berkshire’s strategy rather than an emergency search for a successor."
         },
         {
           "type": "heading",
@@ -1581,75 +1584,61 @@
         },
         {
           "type": "paragraph",
-          "text": "Few corporate leaders get to exit a company this large on their own terms. Buffett did, mostly because he started the transition early and carried it out one piece at a time. In May 2025 he surprised shareholders by saying he would stop being CEO at the end of that year. Greg Abel, his long-time deputy, took the job on January 1, 2026."
+          "text": "Greg Abel assumed the chief executive role in January 2026. The company announced on September 18 that Howard Buffett, a director since 1993, would chair its board. Warren Buffett remained a director and chairman emeritus until his death. The September announcement and accompanying shareholder letter set out a separation between executive management and oversight of the company’s culture."
         },
         {
           "type": "paragraph",
-          "text": "The second step came on September 18, when Buffett gave up the chairman's seat he had held since 1970. His son Howard, who has sat on the board since 1993, replaced him, and Buffett became chairman emeritus. In his letter he said Abel runs the company while Howard protects its culture and values. Until then he had kept turning up at the Omaha office to look for deals and give advice."
-        },
-        {
-          "type": "paragraph",
-          "text": "That sequence is why the market is not bracing for chaos. Brian Jacobsen, chief economic strategist at Annex Wealth Management, said there will be time to grieve, but that for Berkshire as a business, the day itself changes very little."
+          "text": "That arrangement gives investors two distinct areas to evaluate: whether management can deploy capital effectively and whether the board maintains the governance principles associated with Berkshire. Continuity in appointments is not the same as a guarantee of future results."
         },
         {
           "type": "heading",
-          "text": "Warren Buffett's Investment Legacy and Berkshire's Growth"
+          "text": "Warren Buffett’s Investment Legacy and Berkshire’s Growth"
         },
         {
           "type": "paragraph",
-          "text": "Buffett was born in Omaha on August 30, 1930, in the middle of the Great Depression. He bought his first stock at 11, and in 1958 he bought the modest Omaha home he never left. Seven years later he took control of Berkshire, then a struggling textile company."
+          "text": "Buffett gained control of Berkshire in 1965 when it was a textile business. Over the following decades, it developed into a diversified group spanning insurance, rail transport, energy, manufacturing, services and retail. Reuters described the scale of its transformation in its December 1 obituary."
         },
         {
           "type": "paragraph",
-          "text": "Over his time in charge, Berkshire's shares compounded at roughly 20% a year, about double the pace of the S&P 500 with dividends, according to the company's own long-run comparisons. Much of the credit went to his partnership with Charlie Munger, who nudged him away from cheap, mediocre businesses and toward excellent ones bought at fair prices. Munger died in November 2023 at 99."
-        },
-        {
-          "type": "paragraph",
-          "text": "Berkshire grew into a collection of very ordinary, very profitable things: GEICO insurance, the BNSF railroad, utilities, manufacturers, and consumer names like Dairy Queen and See's Candy. His 2020 move into five big Japanese trading houses also helped draw global investors back into the Japanese market."
+          "text": "The range of businesses gives Berkshire multiple sources of income. It also means that evaluating the company requires looking beyond its stock portfolio: underwriting discipline, regulated utility investment and the operating efficiency of its railroad can each affect returns."
         },
         {
           "type": "heading",
-          "text": "Wall Street Reacts to Warren Buffett's Death"
+          "text": "Berkshire Hathaway’s Cash Reserve and the Test Ahead"
         },
         {
           "type": "paragraph",
-          "text": "Reaction came quickly. JPMorgan's Jamie Dimon described Buffett as the best of American capitalism, praising his discipline and integrity as much as his results. Former Apple chief Tim Cook said Buffett believed in Apple when others did not. Goldman Sachs chief David Solomon, whose bank got a lifeline from Berkshire during the 2008 crisis, recalled Buffett's line that kindness is costless but priceless."
+          "text": "Associated Press reported cash reserves of $377.4 billion at the end of September. Berkshire’s November 7 earnings release reported approximately $9.6 billion in third-quarter share repurchases. The two figures provide useful context for the scale of the allocation decisions confronting management, although the reported cash balance is not necessarily all available for acquisitions."
         },
         {
           "type": "paragraph",
-          "text": "Michael Burry, the investor who called the housing collapse, said he would never have done what he did without Buffett. Abel said history will see Buffett as the greatest investor ever, and added that those who knew him will remember a man who never stopped learning and teaching."
+          "text": "Editorial analysis: capital allocation should be evaluated against competing uses of funds, including insurance liquidity, investment in subsidiaries, acquisitions and repurchases. Changes in interest rates can influence the relative appeal of holding cash and other assets. For broader context, see our coverage of bond yields and borrowing costs.",
+          "links": [
+            {
+              "text": "bond yields and borrowing costs",
+              "href": "/finance/bond-yields-rise-and-put-new-pressure-on-borrowers"
+            }
+          ]
         },
         {
           "type": "heading",
-          "text": "Berkshire Hathaway's Cash Reserve and the Test Ahead"
+          "text": "What the Third-Quarter Results Reveal"
         },
         {
           "type": "paragraph",
-          "text": "The harder questions are about capital allocation. In its third-quarter results, Berkshire reported cash of $377.4 billion, according to the Associated Press, up from $365.5 billion at the end of June. Operating earnings for the quarter were about $12.7 billion, down nearly 6% from a year earlier, and the company repurchased $9.6 billion of its own shares in the period."
+          "text": "Berkshire’s November 7 release, filed with the SEC, reported operating earnings of $12.705 billion for the third quarter of 2026 compared with $13.485 billion a year earlier. The decrease was $780 million, or approximately 5.8%, calculated from the published figures."
         },
         {
           "type": "paragraph",
-          "text": "Analysts such as CFRA's Cathy Seifert have said Berkshire stock long carried a premium partly because Buffett was the one deciding where the money went, and that it would be naive to treat the change as business as usual. Abel has managed the non-insurance businesses since 2018 and is known as a hands-on operator. He has said he will keep the company's investing approach and its fortress balance sheet."
+          "text": "The same release reported net earnings of $22.112 billion and investment gains of $9.407 billion. The gap between net and operating earnings illustrates why investment-related fluctuations should be separated from underlying operations when comparing periods. Neither measure alone describes the entire company’s financial condition."
         },
         {
           "type": "paragraph",
-          "text": "Investors will be watching the pace of future share repurchases, potential acquisitions and changes to the investment portfolio under Abel's leadership. Reuters reported that the stock trailed the market after the May 2025 announcement but has outperformed the S&P 500 so far in 2026, so the first trading sessions after the news will be a useful read on investor confidence."
-        },
-        {
-          "type": "heading",
-          "text": "What Happens to Warren Buffett's Fortune?"
+          "text": "Insurance underwriting earnings fell from $2.369 billion to $1.352 billion, while BNSF earnings increased from $1.449 billion to $1.729 billion. Calculated from those amounts, the changes were about minus 42.9% and plus 19.3% respectively. The differing directions show why a conglomerate-wide earnings headline can conceal important developments within individual businesses."
         },
         {
           "type": "paragraph",
-          "text": "Buffett held about 12.9% of Berkshire when he died, which made up nearly all of a fortune Forbes put at $157.5 billion and ranked seventh in the world. It would have been bigger, but he has given away more than half of his Berkshire shares since 2006."
-        },
-        {
-          "type": "paragraph",
-          "text": "His giving to the Gates Foundation ended last year. In July 2026 he announced a plan to donate all of his remaining shares to four family foundations by December 31, 2034, and he put his children Susie, Howard and Peter in charge of distributing the rest. He has long said that the overwhelming majority of his estate is meant for philanthropy and that he wants it spent on present needs, not locked away in endowments."
-        },
-        {
-          "type": "paragraph",
-          "text": "Howard Buffett summed it up for the family: they lost a father, grandfather and great-grandfather, and Berkshire and the world lost someone who meant a great deal to a lot of people."
+          "text": "Editorial analysis: the improvement in some non-insurance activities does not automatically compensate for underwriting pressure. Investors should examine the full quarterly filing, including cash flows, liabilities and segment performance, before drawing conclusions from the summary release."
         },
         {
           "type": "heading",
@@ -1657,31 +1646,51 @@
         },
         {
           "type": "paragraph",
-          "text": "Berkshire will keep running because it was built to. The subsidiaries have their own managers, the leadership is in place, and the culture has been handed to a chairman who carries the family name. What cannot be handed over is Buffett's voice: the annual letters and the shareholder weekends in Omaha. For the market, the coming years will show how much of Berkshire's premium belonged to the company and how much belonged to the man."
+          "text": "The most useful indicators will be the pace and terms of new investments, whether management continues share repurchases, insurance profitability and the board’s communications about succession and governance. A subsequent share-price move, by itself, will not demonstrate that the transition has succeeded or failed."
+        },
+        {
+          "type": "paragraph",
+          "text": "Berkshire’s approach to reinvestment and its ability to earn satisfactory returns at its present size remain open questions. Future filings and management disclosures will provide stronger evidence than speculation about what Buffett might have done. This article is editorial analysis, not investment advice."
         }
       ],
-      "whyItMatters": "Buffett's death closes the career of one of the most influential investors in history and puts the first real test in front of a succession plan that took more than a year to carry out. How Greg Abel and Howard Buffett handle a cash reserve of several hundred billion dollars will shape one of America's biggest companies.",
-      "whatToWatch": "Berkshire share price reaction, funeral and memorial announcements, Greg Abel's capital allocation decisions, the pace of share repurchases, large acquisitions, and how the Buffett family foundations begin handling his remaining shares.",
+      "whyItMatters": "The death of Berkshire’s former chief executive and chairman emeritus places renewed attention on the succession plan and how the company balances liquidity, subsidiary investment and shareholder returns.",
+      "whatToWatch": "Future quarterly operating earnings, insurance underwriting, acquisition decisions, share repurchases, cash management and board communications.",
       "sources": [
         {
-          "name": "Reuters - Berkshire Hathaway says Warren Buffett has passed away",
-          "url": "https://www.reuters.com/business/retail-consumer/berkshire-hathaway-says-warren-buffett-has-passed-away-2026-12-01/",
-          "type": "Primary news report"
+          "name": "Berkshire Hathaway — Official death announcement, December 1, 2026",
+          "url": "https://www.berkshirehathaway.com/news/dec0126.pdf",
+          "type": "Primary company announcement"
         },
         {
-          "name": "Berkshire Hathaway - 2026 News Releases",
-          "url": "https://www.berkshirehathaway.com/news/2026news.html",
-          "type": "Company announcements"
+          "name": "Berkshire Hathaway — Chairman succession and shareholder letter, September 18, 2026",
+          "url": "https://www.berkshirehathaway.com/news/sep1826.pdf",
+          "type": "Primary company announcement and quotation"
         },
         {
-          "name": "Associated Press - Berkshire Hathaway buys back $9.6 billion of its own stock but its profits declined",
-          "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/11/07/berkshire-hathaway-buys-back-96-billion-of-its-own-stock-but-its-profits-declined",
-          "type": "Third-quarter results reporting"
+          "name": "SEC — Berkshire Hathaway third-quarter earnings release, November 7, 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452530/brka-ex99_1.htm",
+          "type": "Primary financial disclosure"
+        },
+        {
+          "name": "SEC — Berkshire Hathaway Form 10-Q, quarter ended September 30, 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm",
+          "type": "Primary quarterly filing"
+        },
+        {
+          "name": "Reuters — Warren Buffett obituary, December 1, 2026",
+          "url": "https://www.reuters.com/legal/transactional/warren-buffett-investing-titan-who-appealed-masses-dies-96-2026-12-01/",
+          "type": "Independent reporting"
+        },
+        {
+          "name": "Associated Press — Berkshire Hathaway third-quarter share repurchases and results",
+          "url": "https://apnews.com/article/815275690be3053d772802d97415ff26",
+          "type": "Independent financial reporting"
         }
       ],
-      "updatedAt": "2026-12-02T00:00:00.000Z",
-      "verificationNote": "Editorial review pending: verify the linked reports and any material claims before relying on or republishing this article.",
-      "editorialReviewRequired": true
+      "updatedAt": "2026-12-02T12:04:00.000Z",
+      "verificationNote": "Primary sources have been added for the death announcement, leadership transition and quarterly results. Final editorial approval and external originality checks remain pending.",
+      "editorialReviewRequired": true,
+      "editorialStatus": "pending"
     }
   ],
   "economy": [

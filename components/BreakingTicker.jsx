@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { categoryUrlSlug } from "@/data/news";
+import { categoryUrlSlug } from "@/lib/categories";
 
 export function BreakingTicker({ articles }) {
   const items = articles.slice(0, 5);

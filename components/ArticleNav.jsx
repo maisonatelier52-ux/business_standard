@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { categoryLabel, categoryUrlSlug } from "@/data/news";
+import { categoryLabel, categoryUrlSlug } from "@/lib/categories";
 import { SocialIcon } from "@/components/SocialIcon";
 
 const CATEGORY_LABEL =

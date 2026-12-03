@@ -93,6 +93,8 @@ export default async function CategoryPage({ params, searchParams }) {
         </div>
       </header>
 
+      {/* Chronological latest stories; the remaining posts follow in the same archive. */}
+      {heroArticle && <div className={`${SHELL} pt-[20px]`}><h2 className={`${SERIF} font-bold text-[18px]`}>Latest {label} news</h2></div>}
       {/* HERO ROW — shorter hero card + 3 horizontal cards (was 4) */}
       {heroArticle ? <section className={`${SHELL} grid grid-cols-[1.6fr_1fr] max-[780px]:grid-cols-1 gap-[28px] py-[34px] border-b border-[#ded8d1]`}>
         <div className="[&>article]:min-h-[400px] max-[780px]:[&>article]:min-h-[320px]">

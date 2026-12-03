@@ -3,15 +3,21 @@ import { pillarArticles } from "@/data/pillars";
 import { CURRENCY_OF_TRUST_CATEGORY, CURRENCY_OF_TRUST_SLUG, currencyOfTrustArticle } from "@/data/clientArticles";
 import { siteConfig } from "@/lib/site";
 
+const siteContentUpdatedAt = "2026-12-02"; // date of this editorial/navigation revision; update when static content changes
+function latestModification(items, fallback) {
+  const dates = items.map(item => Date.parse(item.updatedAt || item.publishedAt)).filter(Number.isFinite);
+  return new Date(Math.max(Date.parse(fallback), ...dates));
+}
+
 export default function sitemap() {
   const staticPages = [
-    { url: siteConfig.url, lastModified: new Date(), changeFrequency: "daily", priority: 1 },
-    { url: `${siteConfig.url}/about`, lastModified: new Date(), changeFrequency: "monthly", priority: 0.6 },
+    { url: siteConfig.url, lastModified: latestModification([...articles, currencyOfTrustArticle], siteContentUpdatedAt), changeFrequency: "daily", priority: 1 },
+    { url: `${siteConfig.url}/about`, lastModified: new Date(siteContentUpdatedAt), changeFrequency: "monthly", priority: 0.6 },
     ...["contact", "editorial-standards", "corrections", "privacy", "terms"].map((page) => ({ url: `${siteConfig.url}/${page}`, lastModified: new Date("2026-09-04"), changeFrequency: "yearly", priority: 0.4 })),
   ];
   const categoryPages = categories.map((category) => ({
     url: `${siteConfig.url}/${categoryUrlSlug(category)}`,
-    lastModified: new Date(),
+    lastModified: latestModification([...articles, currencyOfTrustArticle].filter(article => article.category === category), siteContentUpdatedAt),
     changeFrequency: "daily",
     priority: 0.8,
   }));
@@ -31,7 +37,7 @@ export default function sitemap() {
   ];
   const authorPages = authors.map((author) => ({
     url: `${siteConfig.url}/author/${author.slug}`,
-    lastModified: new Date(),
+    lastModified: latestModification([...articles, currencyOfTrustArticle].filter(article => article.authorSlug === author.slug), siteContentUpdatedAt),
     changeFrequency: "monthly",
     priority: 0.5,
   }));

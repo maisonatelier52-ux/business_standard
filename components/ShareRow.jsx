@@ -4,18 +4,18 @@ import { useState } from "react";
 import { SocialIcon } from "./SocialIcon";
 
 export function ShareRow({ title, url }) {
-  const [copied, setCopied] = useState(false);
+  const [copyStatus, setCopyStatus] = useState("");
   const encodedUrl = encodeURIComponent(url);
   const encodedTitle = encodeURIComponent(title);
 
   async function copyLink() {
     try {
       await navigator.clipboard.writeText(url);
+      setCopyStatus("Copied!");
     } catch {
-      // Clipboard API unavailable — silently ignore.
+      setCopyStatus("Copy failed. Copy the address from your browser.");
     }
-    setCopied(true);
-    window.setTimeout(() => setCopied(false), 1800);
+    window.setTimeout(() => setCopyStatus(""), 3000);
   }
 
   const btnClass =
@@ -39,14 +39,14 @@ export function ShareRow({ title, url }) {
         <SocialIcon name="whatsapp" size={15} />
       </a>
       <button type="button" className={btnClass} onClick={copyLink} aria-label="Copy article link">
-        <SocialIcon name={copied ? "check" : "link"} size={15} />
+        <SocialIcon name={copyStatus === "Copied!" ? "check" : "link"} size={15} />
       </button>
-      {copied && (
+      {copyStatus && (
         <span
-          className="absolute right-0 top-[calc(100%+6px)] bg-[#1a1a1a] text-white text-[11px] px-[10px] py-[5px] whitespace-nowrap"
+          className="absolute right-0 top-[calc(100%+6px)] bg-[#1a1a1a] text-white text-[11px] px-[10px] py-[5px] max-w-[min(260px,75vw)]"
           role="status"
         >
-          Copied!
+          {copyStatus}
         </span>
       )}
     </div>

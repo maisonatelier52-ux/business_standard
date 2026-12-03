@@ -4,19 +4,21 @@ import { useState } from "react";
 import { SocialIcon } from "./SocialIcon";
 
 export function ArticleShare({ title, url }) {
-  const [copied, setCopied] = useState(false);
+  const [copyStatus, setCopyStatus] = useState("");
   const encodedUrl = encodeURIComponent(url);
   const encodedTitle = encodeURIComponent(title);
 
   async function copyLink() {
-    await navigator.clipboard.writeText(url);
-    setCopied(true);
-    window.setTimeout(() => setCopied(false), 1800);
+    try { await navigator.clipboard.writeText(url); setCopyStatus("Copied"); }
+    catch { setCopyStatus("Copy failed"); }
+    window.setTimeout(() => setCopyStatus(""), 3000);
   }
 
   async function nativeShare() {
-    if (navigator.share) await navigator.share({ title, url });
-    else await copyLink();
+    try {
+      if (navigator.share) await navigator.share({ title, url });
+      else await copyLink();
+    } catch (error) { if (error.name !== "AbortError") setCopyStatus("Share failed"); }
   }
 
   const btnClass =
@@ -35,7 +37,7 @@ export function ArticleShare({ title, url }) {
         className="border border-[#7a1f2b] bg-transparent text-[#7a1f2b] text-[11px] font-bold uppercase tracking-[.08em] px-[12px] py-[8px] cursor-pointer hover:bg-[#7a1f2b] hover:text-white!"
         onClick={nativeShare}
       >
-        {copied ? "Copied" : "More"}
+        {copyStatus || "More"}
       </button>
     </div>
   );

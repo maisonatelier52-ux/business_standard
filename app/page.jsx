@@ -2,8 +2,8 @@ import Link from "next/link";
 import { BreakingTicker } from "@/components/BreakingTicker";
 import { Newsletter } from "@/components/Newsletter";
 import { StoryCard } from "@/components/StoryCard";
-import { articles, authors, categoryLabel, categoryUrlSlug, formatDate } from "@/data/news";
-import { homeArticles, homeHero as hero, homeSpotlight as spotlight, homeLatest as latest } from "@/data/featured";
+import { authors, categoryLabel, categoryUrlSlug, formatDate } from "@/data/news";
+import { listingArticles as articles, homeArticles, homeHero as hero, homeSpotlight as spotlight, homeLatest as latest, homeCategoryFeeds, homeMoreRecent, homeMoreStories as moreStories } from "@/data/featured";
 import { siteConfig } from "@/lib/site";
 
 const title = "Business, Finance & Economic News";
@@ -36,14 +36,13 @@ export const metadata = {
 
 const explainerCount = articles.filter(article => article.newsType === "explainer").length;
 // Keep the existing grids and cards; empty sections never borrow another category's stories.
-const getHomeCategoryArticles = (category) => homeArticles.filter((article) => article.category === category);
+const getHomeCategoryArticles = (category) => homeCategoryFeeds[category] || [];
 const sectionLeads = (keys) => keys.map((category) => ({ category, lead: getHomeCategoryArticles(category)[0] }));
 const splitLeads = sectionLeads(["business", "finance"]);
 const columnLeads = sectionLeads(["economy", "markets", "u.s"]);
-const technology = homeArticles.filter((article) => article.category === "technology").slice(0, 4);
-const investigationFeature = homeArticles.find((article) => article.category === "investigation");
-const moreStories = homeArticles.slice(28, 40);
-const worldStories = homeArticles.filter((article) => article.category === "world").slice(1, 4);
+const technology = homeCategoryFeeds.technology;
+const investigationFeature = homeCategoryFeeds.investigation[0];
+const worldStories = homeCategoryFeeds.world;
 
 const SHELL = "w-[min(1240px,calc(100%-40px))] max-[780px]:w-[min(100%-28px,1240px)] mx-auto";
 const SERIF = "font-['Georgia','Times_New_Roman',serif]";
@@ -98,7 +97,7 @@ export default function Home() {
   return (
     <main id="main-content">
       <div className={SHELL}>
-        <BreakingTicker articles={homeArticles.slice(0, 5)} />
+        <BreakingTicker articles={latest} />
       </div>
 
       <section className={`${SHELL} grid grid-cols-[minmax(0,1.6fr)_repeat(3,minmax(150px,.55fr))] max-[900px]:grid-cols-2 max-[640px]:grid-cols-1 gap-[1px] bg-[#d9d3ca] border border-[#d9d3ca] mt-[22px]`} aria-labelledby="news-standard">
@@ -130,7 +129,7 @@ export default function Home() {
           ))}
         </div>
         <div className="grid gap-[12px] max-[1100px]:grid-cols-2 max-[780px]:grid-cols-1">
-          {hero.slice(2).map((article) => <StoryCard key={article.id} article={article} variant="horizontal" />)}
+          {hero.slice(2).map((article) => <StoryCard key={article.id} article={article}  variant="homehorizontal" />)}
         </div>
       </section>
 
@@ -138,7 +137,7 @@ export default function Home() {
 
       <section className={`${SHELL} grid grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] max-[780px]:grid-cols-1 gap-[26px] py-[26px] border-b border-[#ded8d1]`} aria-labelledby="spotlight-heading">
         <h2 id="spotlight-heading" className="sr-only">Editor&apos;s spotlight</h2>
-        <StoryCard article={spotlight[0]} variant="overlay" />
+        {spotlight[0] && <StoryCard article={spotlight[0]} variant="overlay" />}
         <div className="grid grid-cols-3 max-[780px]:grid-cols-2 gap-[22px_18px] content-start">
           {spotlight.slice(1).map((article) => <StoryCard key={article.id} article={article} variant="mini" />)}
         </div>
@@ -149,7 +148,7 @@ export default function Home() {
       <section className={`${SHELL} grid grid-cols-[1.35fr_1fr_1fr_.9fr] max-[1100px]:grid-cols-2 max-[780px]:grid-cols-1 gap-[24px] py-[28px] border-b border-[#ded8d1]`}>
         {/* Latest posts */}
         <div>
-          <SectionHeading action={<Link href="/world">View all</Link>}>
+          <SectionHeading>
             <h2>Latest posts</h2>
           </SectionHeading>
 
@@ -180,20 +179,18 @@ export default function Home() {
           </SectionHeading>
 
           <TextList
-            items={homeArticles
-              .filter((article) => article.category === "politics")
-              .slice(1, 5)}
+            items={homeCategoryFeeds.politics}
           />
         </div>
 
-        {/* Popular posts - Sticky Sidebar */}
+        {/* More recent posts - Sticky Sidebar */}
         <div className="sticky top-[24px] self-start">
           <SectionHeading>
-            <h2>Popular posts</h2>
+            <h2>More news</h2>
           </SectionHeading>
 
           <div>
-            {homeArticles.slice(0, 5).map((article, index) => (
+            {homeMoreRecent.map((article, index) => (
               <Link
                 key={article.id}
                 href={`/${categoryUrlSlug(article.category)}/${article.slug}`}
@@ -355,20 +352,8 @@ export default function Home() {
               <h2>Investigation</h2>
             </SectionHeading>
 
-            <StoryCard
-              article={investigationFeature}
-              variant="lead"
-            />
-
-            <TextList
-              items={homeArticles
-                .filter(
-                  (article) =>
-                    article.category === "investigation" &&
-                    article.id !== investigationFeature.id
-                )
-                .slice(0, 4)}
-            />
+            {investigationFeature && <StoryCard article={investigationFeature} variant="lead" />}
+            <TextList items={homeCategoryFeeds.investigation.slice(1)} />
           </div>
         </section>
 
@@ -388,4 +373,3 @@ export default function Home() {
     </main>
   );
 }
-
