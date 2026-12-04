@@ -1846,7 +1846,7 @@
       "editorialReviewRequired": true,
       "editorialStatus": "pending"
     },
-    {
+     {
       "id": 17,
       "slug": "tesla-spacex-merger-talks-progress-no-agreement-shareholder-vote",
       "metaTitle": "Tesla SpaceX Merger Talks Progress, but No Deal Yet Set",
@@ -1995,10 +1995,15 @@
           "name": "Electrek - Tesla meeting puts SpaceX merger negotiator Denholm to a vote, December 2, 2026",
           "url": "https://electrek.co/2026/12/02/tesla-tsla-annual-meeting-denholm-iss-glass-lewis-spacex-merger/",
           "type": "Industry reporting"
+        },
+        {
+          "name": "Reuters via MarketScreener - Tesla, SpaceX yet to agree on mega merger, December 3, 2026",
+          "url": "https://www.marketscreener.com/news/tesla-spacex-yet-to-agree-on-mega-merger-ce7851ddd18bfe21",
+          "type": "Independent news report"
         }
       ],
-      "updatedAt": "2026-12-04T04:47:00.000Z",
-      "verificationNote": "Denholm's remarks are corroborated by Yahoo Finance and TechCrunch. The Christmas timeline is CNBC reporting as relayed by Yahoo Finance and is not confirmed by either company. The supplied Business Times link covers Wall Street trading and Nvidia, not these merger talks, so it is not cited. Article ID 17 was applied, although the instructions also mention ID 20. The image path and alt text describe a proposed concept illustration and must be matched to the final file. Editorial approval and external originality checks remain pending.",
+      "updatedAt": "2026-12-04T07:06:40.848Z",
+      "verificationNote": "Reporting by TechCrunch and Reuters confirms that Tesla Chair Robyn Denholm said the merger discussions were progressing at the December 3 annual shareholder meeting, without an agreement or assurance of a deal. The potential pre-Christmas timetable is attributed to CNBC reporting; neither company has confirmed that deadline. Deal terms, shareholder approvals and any applicable regulatory decisions remain unresolved. Final editorial review and originality checks remain pending.",
       "editorialReviewRequired": true,
       "editorialStatus": "pending"
     }
@@ -2697,7 +2702,7 @@
         "Federal Reserve rate decision"
       ],
       "keyTakeaways": [
-        "Initial jobless claims fell by 10,000 to a seasonally adjusted 181,000 in the week ended November 28, the lowest since May 1969.",
+        "Initial jobless claims fell by 10,000 to a seasonally adjusted 181,000 in the week ended November 28, from a revised 191,000 the previous week, the lowest reading since May 1969.",
         "The four-week moving average declined by 2,500 to 194,000.",
         "Continuing claims rose by 44,000 to 1.73 million in the week ended November 21.",
         "Economists cautioned that the Thanksgiving holiday may have exaggerated the weekly drop.",
@@ -2710,7 +2715,7 @@
       "content": [
         {
           "type": "paragraph",
-          "text": "US jobless claims fell to a level last recorded when Richard Nixon was in his first year as president. The Labor Department reported Thursday, December 3, that new applications for state unemployment benefits dropped by 10,000 to a seasonally adjusted 181,000 in the week ended November 28, the lowest reading since May 1969."
+          "text": "US jobless claims fell to a level last recorded when Richard Nixon was in his first year as president. The Labor Department reported Thursday, December 3, that new applications for state unemployment benefits dropped by 10,000 to a seasonally adjusted 181,000 in the week ended November 28, the lowest reading since May 1969. The prior week's initial claims were revised upward by 2,000, from 189,000 to 191,000."
         },
         {
           "type": "paragraph",
@@ -2817,8 +2822,8 @@
           "type": "Market and forecast context"
         }
       ],
-      "updatedAt": "2026-12-04T05:12:00.000Z",
-      "verificationNote": "Editorial review pending: the Labor Department PDF could not be opened during preparation, so figures were checked against Reuters (read through its Investing.com syndication), AP and Yahoo Finance and should be confirmed against the official release. The prior week is reported as revised to 191,000 by Yahoo Finance, while the AP account retrieved showed 189,000. Update the article once the November jobs report is released.",
+      "updatedAt": "2026-12-04T07:06:40.848Z",
+      "verificationNote": "The U.S. Department of Labor's December 3, 2026 weekly claims release confirms the seasonally adjusted figures: 181,000 initial claims, down 10,000 from the revised prior-week total of 191,000 (originally 189,000); a four-week average of 194,000; and 1,730,000 continuing claims, up 44,000. The release contains advance figures that may be revised. Holiday-related uncertainty and forecasts for employment and monetary policy are separate from the confirmed data. Final editorial review remains pending.",
       "editorialReviewRequired": true
     }
   ],
@@ -4968,9 +4973,9 @@
       "id": 6,
       "slug": "bitcoin-extends-decline-toward-51000-as-ai-encryption-fears-trigger-cryptocurrency-market-selloff",
       "metaTitle": "Bitcoin Price Crash Extends to Near $51,000 on AI Fears",
-      "metaDescription": "Bitcoin extended its slide to $51,835 as NSA and tech firms' encryption warnings fueled AI fears, rattling crypto markets ahead of Friday's US jobs report.",
+      "metaDescription": "Bitcoin fell to $51,551 in Reuters' 06:00 UTC update on December 4 as encryption concerns and rate-hike expectations weighed on crypto markets.",
       "title": "Bitcoin Price Crash Extends Toward $51,000 as AI Encryption Fears Rattle Crypto Markets Ahead of US Jobs Data",
-      "excerpt": "Bitcoin fell another 3.5% to $51,835 on Friday, extending an overnight drop of about 9% to a two-year low. The sell-off followed calls from the NSA and major tech firms for stronger cryptography, while rate-hike bets and a looming US jobs report weigh on risk assets.",
+      "excerpt": "Bitcoin traded near $51,551 in Reuters' 06:00 UTC update on December 4, down 3.7% after a roughly 9% overnight fall. An earlier report put it at $51,835. Encryption concerns and expectations of higher U.S. interest rates weighed on digital assets.",
       "category": "markets",
       "categoryName": "Markets",
       "eyebrow": "Cryptocurrency Markets",
@@ -4995,7 +5000,7 @@
         "US nonfarm payrolls November"
       ],
       "keyTakeaways": [
-        "Bitcoin fell 3.5% to $51,835 in Friday's Asian session, extending an overnight plunge of about 9% to its lowest level in two years, according to Reuters.",
+        "Reuters' December 4 market report put Bitcoin at $51,835 (down 3.5%) in its 03:09 UTC version and $51,551 (down 3.7%) in its 06:00 UTC update. The figures are reported intraday snapshots, not live prices.",
         "The drop followed calls from the US National Security Agency and a group of technology companies for stronger cryptography, which stoked fears about AI and encryption-dependent digital assets.",
         "US agencies reportedly said AI code-breaking poses no immediate and widespread threat, and Coinbase said recent AI research is not an immediate danger to Bitcoin or Ethereum.",
         "Futures show a quarter-point Fed rate hike as essentially locked in for the December 8-9 meeting, with about a 10% chance of a half-point move.",
@@ -5003,12 +5008,12 @@
       ],
       "quote": "how fragile confidence in the AI trade remains",
       "quoteAuthor": "Charu Chanana, chief investment strategist, Saxo",
-      "quoteContext": "Reuters Global Markets report on Friday's market reversal, December 4, 2026",
-      "quoteSource": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+      "quoteContext": "Reuters Global Markets report, December 4, 2026, updated at 06:00 UTC; remarks on the equity-market reversal",
+      "quoteSource": "https://www.aol.com/articles/asian-shares-rise-tech-rally-021848000.html",
       "content": [
         {
           "type": "paragraph",
-          "text": "Bitcoin slid another 3.5% to $51,835 during Friday's Asian session, deepening an overnight drop of roughly 9% that left the largest cryptocurrency at its lowest level in two years, according to Reuters. The sell-off came after the US National Security Agency and a group of technology companies urged stronger cryptography, reviving a long-running question: could advances in artificial intelligence one day weaken the math that protects digital assets?"
+          "text": "Bitcoin continued falling during Asian trading on December 4, extending a decline of about 9% overnight and trading around a two-year low. Reuters' report updated at 03:09 UTC put the price at $51,835, down 3.5%; its 06:00 UTC update reported $51,551, down 3.7%. A push for stronger cryptographic safeguards by U.S. security authorities and technology firms contributed to investor concerns about digital assets."
         },
         {
           "type": "heading",
@@ -5028,7 +5033,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Prices vary by exchange and time of day, and outlets have cited different intraday lows, so the figures should be read as approximations. Reuters put bitcoin at $51,835 on Friday. Crypto Valley Journal reported that the coin opened November 3 at $76,709. By that measure, bitcoin has lost about 32% in a month, a calculation based on those two reported prices."
+          "text": "Intraday cryptocurrency quotations can differ across exchanges and reporting times. The Bitcoin price was $51,551 in the Reuters report updated at 06:00 UTC on December 4. Crypto Valley Journal reported a November 3 opening price of $76,709; comparing those two reported figures implies a decline of about 33%, rather than a precise exchange-specific monthly return. The Reuters timestamps identify report updates, not exact trade execution times."
         },
         {
           "type": "paragraph",
@@ -5040,11 +5045,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Crypto was not the only market under strain. Asian equities whipsawed on Friday after a technology-led rebound lost momentum. Nasdaq futures were down 1.4% and S&P 500 futures were off 0.7%. MSCI's broadest index of Asia-Pacific shares outside Japan fell 0.5% after touching a three-week high, and Japan's Nikkei slipped 0.6%."
+          "text": "The weakness also extended to equities. In its 06:00 UTC market update, Reuters reported declines of 2.3% in Nasdaq futures, 1.2% in S&P 500 futures, 2% in MSCI's broad Asia-Pacific index excluding Japan, and 2.7% in Japan's Nikkei. These figures describe the market at the time of that report."
         },
         {
           "type": "paragraph",
-          "text": "Reuters said the turn followed a Wall Street Journal report that OpenAI has fallen behind internal fourth-quarter revenue targets. Saxo's Charu Chanana said the miss appeared to trigger the downturn, but the speed of the reversal showed how fragile confidence in the AI trade remains. Her comments concerned equities, not crypto, though both markets have leaned on the same appetite for risk. Nvidia dipped 0.8% overnight while rival AMD rose 7%."
+          "text": "Reuters said the turn followed a Wall Street Journal report that OpenAI has fallen behind internal fourth-quarter revenue targets. Saxo's Charu Chanana said the miss appeared to trigger the downturn, but the speed of the reversal showed how fragile confidence in the AI trade remains. Her comments concerned equities, not crypto, though both markets have leaned on the same appetite for risk. Nvidia fell 0.8% overnight."
         },
         {
           "type": "heading",
@@ -5060,7 +5065,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Other markets reflected the same tone. The US dollar index rose 0.1% to 105.11, its highest since March 2025, and is up 1.1% for the week. The two-year Treasury yield stood near 4.86%, up 16 basis points on the week. Brent crude fell 0.5% to $92.47 a barrel, and West Texas Intermediate lost 0.6% to $83.85."
+          "text": "The same 06:00 UTC Reuters update placed the dollar index at 105.08, about 1% higher over the week. The two-year U.S. Treasury yield was 4.8525%, with a 15-basis-point weekly increase. Brent crude was down 1% to $91.95 per barrel, and U.S. West Texas Intermediate futures were down 1.1% to $83.47."
         },
         {
           "type": "paragraph",
@@ -5097,10 +5102,15 @@
           "name": "Crypto Valley Journal - NSA guidance deepens concern over quantum risk for Bitcoin",
           "url": "https://cryptovalleyjournal.com/hot-topics/news/nsa-guidance-deepens-concern-over-quantum-risk-for-bitcoin/",
           "type": "Crypto market analysis"
+        },
+        {
+          "name": "Reuters via AOL - Global markets report, December 4, 2026 (updated 06:00 UTC)",
+          "url": "https://www.aol.com/articles/asian-shares-rise-tech-rally-021848000.html",
+          "type": "Timestamped market reporting"
         }
       ],
-      "updatedAt": "2026-12-04T00:00:00.000Z",
-      "verificationNote": "Editorial review pending: the core market figures come from Reuters' December 4, 2026 report. The November 3 price comparison relies on a single secondary outlet. Cryptocurrency prices change rapidly, so verify current levels against a live data source before relying on or republishing this article.",
+      "updatedAt": "2026-12-04T07:06:40.848Z",
+      "verificationNote": "The December 4 Reuters market report carried two observed versions: $51,835 in the 03:09 UTC update and $51,551 in the 06:00 UTC update. The later version is used for the updated price and related market snapshots. The timestamps are those of the news report, not exchange tick times. The November 3 comparison remains based on Crypto Valley Journal's reported price. All figures are historical snapshots, not live quotes. Final editorial review remains pending.",
       "editorialReviewRequired": true
     }
   ],
@@ -8447,6 +8457,9 @@
         "Critics, including Rep. Jared Huffman, warn that the law rolls back environmental protections and could limit communities' ability to oppose projects."
       ],
       "quote": "Maybe the word bipartisan is the most important thing.",
+      "quoteAuthor": "Donald Trump",
+      "quoteContext": "Remarks at the energy permitting reform bill signing ceremony, December 3, 2026, as reported by the Associated Press",
+      "quoteSource": "https://www.local10.com/business/2026/12/03/trump-will-sign-a-bill-to-speed-up-permitting-for-energy-projects-promising-15t-in-investment/",
       "content": [
         {
           "type": "heading",
@@ -8547,10 +8560,16 @@
           "url": "https://www.naco.org/news/us-congress-passes-comprehensive-permitting-reform-bill-key-county-wins",
           "type": "Legislative analysis",
           "date": "02/12/2026"
+        },
+        {
+          "name": "Associated Press via Local 10 - Trump signs energy permitting reform bill, December 3, 2026",
+          "url": "https://www.local10.com/business/2026/12/03/trump-will-sign-a-bill-to-speed-up-permitting-for-energy-projects-promising-15t-in-investment/",
+          "type": "Independent news report / quotation source",
+          "date": "03/12/2026"
         }
       ],
-      "updatedAt": "2026-12-04T00:00:00.000Z",
-      "verificationNote": "Prepared December 4, 2026 using White House, AP, CBS News and NACo materials. The signing date (December 3) and House vote (249-176) are consistent across sources; reported Senate vote counts differ, so none is stated. The $1.5 trillion investment and half-point growth figures are administration projections, not confirmed outcomes, and the China nuclear comparison is Trump's claim. This is an independent editorial synthesis, not original reporting."
+      "updatedAt": "2026-12-04T07:06:40.848Z",
+      "verificationNote": "The signing announcement is sourced to the White House, with legislative context from AP, CBS News and NACo. Trump's quotation about bipartisan support was corroborated in AP reporting. Published Senate vote counts differ, so no Senate tally is stated. The $1.5 trillion investment and half-point growth figures are administration projections, not confirmed outcomes. The China nuclear comparison is attributed to Trump. Final editorial review remains pending."
     }
   ],
   "u.s": [
