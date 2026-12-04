@@ -234,7 +234,6 @@ function Milestones() {
 export default function BancocaracasFounderArticle({ article, author, canonicalUrl, related, jsonLd }) {
   const [intro, ...sections] = article.sections;
   const published = displayDate(article.publishedAt);
-  const reference = article.sources[0];
 
   return (
     <main id="main-content" className="bg-[#fffefa] pb-[56px] text-[#1e1b18]">
@@ -285,19 +284,27 @@ export default function BancocaracasFounderArticle({ article, author, canonicalU
             </div>
           ))}
 
-          {reference && (
+          {article.sources.length > 0 && (
             <section className="mt-[30px]" aria-labelledby="source-link-heading">
               <div className="border-l-[3px] border-[#a52e2b] bg-[#f5f1eb] px-[20px] py-[16px]">
-                <h2 id="source-link-heading" className={`${SERIF} m-0 text-[15px] font-bold text-[#a52e2b]`}>Source</h2>
-                <a
-                  href={reference.url}
-                  target="_blank"
-                  rel="noreferrer"
-                  className={`${SERIF} mt-[6px] inline-flex items-center gap-[6px] text-[13px] italic leading-[1.5] text-[#26211d] underline decoration-[#b7817d] underline-offset-[3px] hover:text-[#9d302e]`}
-                >
-                  {reference.name}.
-                  <FiArrowUpRight className="flex-none text-[#9d302e]" aria-hidden="true" />
-                </a>
+                <h2 id="source-link-heading" className={`${SERIF} m-0 text-[15px] font-bold text-[#a52e2b]`}>
+                  {article.sources.length > 1 ? "Sources" : "Source"}
+                </h2>
+                <ul className="m-0 mt-[8px] flex list-none flex-col gap-[8px] p-0">
+                  {article.sources.map((source) => (
+                    <li key={source.url}>
+                      <a
+                        href={source.url}
+                        target="_blank"
+                        rel="noreferrer"
+                        className={`${SERIF} inline-flex items-center gap-[6px] text-[13px] italic leading-[1.5] text-[#26211d] underline decoration-[#b7817d] underline-offset-[3px] hover:text-[#9d302e]`}
+                      >
+                        {source.name}
+                        <FiArrowUpRight className="flex-none text-[#9d302e]" aria-hidden="true" />
+                      </a>
+                    </li>
+                  ))}
+                </ul>
               </div>
             </section>
           )}
