@@ -56,7 +56,7 @@ export function Footer() {
       </div>
       <div className="w-[min(1240px,calc(100%-40px))] max-[780px]:w-[min(100%-28px,1240px)] mx-auto flex max-[780px]:flex-col justify-between gap-[20px] py-[18px] border-t border-white/12 text-[#8f9aa1] text-[12px]">
         <span>© 2026 {siteConfig.name}. All rights reserved.</span>
-        <span>BusinessStandard.org · Every story shows its sources and review date.</span>
+        <span>BusinessStandard.org · Every story shows its sources and editorial review status.</span>
       </div>
     </footer>
   );
