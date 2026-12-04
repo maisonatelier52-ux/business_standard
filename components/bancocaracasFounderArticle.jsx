@@ -13,7 +13,7 @@ const SANS = "font-['Arial','Helvetica',sans-serif]";
 
 // Images supplied with the client article.
 const JOSE_ANTONIO_IMAGE = "/images/illustrations/jose-antonio-velutini.webp";
-const JULIO_IMAGE = "/images/illustrations/julio-herrera-velutini-cropped.webp";
+const JULIO_IMAGE = "/images/illustrations/julio-herrera-velutini-img.webp";
 const BELEN_IMAGE = "/images/illustrations/belen-clarisa-velutini-perez-matos.webp";
 
 // Section positions (0-based, after the intro) that get a picture block.
@@ -193,24 +193,29 @@ function FamilyPortraits() {
   ];
 
   return (
-    <div className="mb-[30px] mt-[4px] grid grid-cols-2 gap-[14px] max-[560px]:grid-cols-1">
-      {people.map((person) => (
+   <div className="mb-[30px] mt-[4px] grid grid-cols-2 gap-[14px] max-[560px]:grid-cols-1">
+    {people.map((person) => (
         <figure key={person.name} className="m-0">
-          <img
+        <img
             src={person.src}
             alt={person.alt}
             loading="lazy"
             decoding="async"
-            className={`aspect-[4/3] w-full object-cover ${person.position}`}
-          />
-          <figcaption className={`${SERIF} mt-[8px] bg-[#f4efe8] px-[12px] py-[7px] text-[11px] italic leading-[1.4] text-[#645e57]`}>
-            <Link href={person.href} className="transition-colors hover:text-[#9d302e] hover:underline">{person.name}</Link>
-          </figcaption>
+            className={`aspect-[5/4] w-full object-cover ${person.position}`}
+        />
+        <figcaption className={`${SERIF} mt-[8px] bg-[#f4efe8] px-[12px] py-[7px] text-[11px] italic leading-[1.4] text-[#645e57]`}>
+            <Link
+            href={person.href}
+            className="transition-colors hover:text-[#9d302e] hover:underline"
+            >
+            {person.name}
+            </Link>
+        </figcaption>
         </figure>
-      ))}
+    ))}
     </div>
-  );
-}
+    );
+    }
 
 function Milestones() {
   return (
