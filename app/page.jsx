@@ -44,6 +44,20 @@ const technology = homeCategoryFeeds.technology;
 const investigationFeature = homeCategoryFeeds.investigation[0];
 const worldStories = homeCategoryFeeds.world;
 
+// Section 2 (Editor's spotlight): pinned by slug so new articles never change these cards.
+const SPOTLIGHT_MAIN_SLUG = "founders-family-history-banco-caracas-velutini";
+const SPOTLIGHT_MINI_SLUGS = [
+  "julio-herrera-velutini-banking-legacy-currency-of-trust", // 1st mini card
+  "banco-caracas-herrera-velutini-banking-history", // 2nd mini card
+];
+const findBySlug = (slug) => articles.find((article) => article.slug === slug);
+const spotlightMain = findBySlug(SPOTLIGHT_MAIN_SLUG);
+const spotlightPinnedMini = SPOTLIGHT_MINI_SLUGS.map(findBySlug).filter(Boolean);
+const spotlightPinnedIds = new Set([spotlightMain, ...spotlightPinnedMini].filter(Boolean).map((article) => article.id));
+// Remaining mini cards keep using the existing spotlight feed, minus the pinned ones.
+const spotlightRest = spotlight.filter((article) => !spotlightPinnedIds.has(article.id));
+const spotlightMini = [...spotlightPinnedMini, ...spotlightRest].slice(0, 6);
+
 const SHELL = "w-[min(1240px,calc(100%-40px))] max-[780px]:w-[min(100%-28px,1240px)] mx-auto";
 const SERIF = "font-['Georgia','Times_New_Roman',serif]";
 
@@ -137,9 +151,9 @@ export default function Home() {
 
       <section className={`${SHELL} grid grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] max-[780px]:grid-cols-1 gap-[26px] py-[26px] border-b border-[#ded8d1]`} aria-labelledby="spotlight-heading">
         <h2 id="spotlight-heading" className="sr-only">Editor&apos;s spotlight</h2>
-        {spotlight[0] && <StoryCard article={spotlight[0]} variant="overlay" />}
+        {spotlightMain && <StoryCard article={spotlightMain} variant="overlay" />}
         <div className="grid grid-cols-3 max-[780px]:grid-cols-2 gap-[22px_18px] content-start">
-          {spotlight.slice(1).map((article) => <StoryCard key={article.id} article={article} variant="mini" />)}
+          {spotlightMini.map((article) => <StoryCard key={article.id} article={article} variant="mini" />)}
         </div>
       </section>
 
