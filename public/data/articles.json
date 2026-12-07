@@ -2126,6 +2126,146 @@
       ],
       "updatedAt": "2026-12-04T00:00:00.000Z",
       "verificationNote": "The article text is reproduced from the supplied client copy; the reference document is the History of Banco Caracas, 1890–2002 PDF."
+    },
+    {
+      "id": 19,
+      "slug": "lg-energy-solution-cyberattack-halts-global-battery-production",
+      "metaTitle": "LG Energy Solution Cyberattack Halts Battery Production",
+      "metaDescription": "LG Energy Solution suspended production at all factories worldwide after a cyberattack. Here’s what is known about customers, supply risks and the restart.",
+      "title": "LG Energy Solution Cyberattack Halts Battery Production Worldwide, Putting U.S. Automaker Supply in Focus",
+      "excerpt": "The South Korean battery maker took systems offline and paused every factory after detecting an intrusion on December 6. No restart date has been announced.",
+      "category": "business",
+      "eyebrow": "Manufacturing & Supply Chain",
+      "newsType": "news",
+      "type": "normal",
+      "date": "07/12/2026",
+      "readTime": "4 min read",
+      "isPublished": "true",
+      "authorSlug": "business-standard-editorial-desk",
+      "image": "/images/illustrations/lg-energy-solution-cyberattack-global-battery-production-halt-hero-image.webp",
+      "imageAlt": "Illustration of trade show visitors gathered around a battery technology display beneath an illuminated LG Energy Solution sign",
+      "keywords": [
+        "LG Energy Solution cyberattack",
+        "LG Energy Solution production halt",
+        "LG Energy Solution global shutdown",
+        "battery maker cyberattack",
+        "LG CNS cyber intrusion",
+        "Tesla General Motors battery supply",
+        "EV battery supply chain",
+        "Ochang plant suspension",
+        "manufacturing cybersecurity",
+        "LG Energy Solution"
+      ],
+      "keyTakeaways": [
+        "LG Energy Solution paused production at all factories worldwide after detecting an external cyberattack early on Sunday, December 6.",
+        "The company supplies automakers including Tesla and General Motors and has not announced a restart date.",
+        "The cause, the type of attack and any data exposure have not been publicly confirmed."
+      ],
+      "quote": "LG Energy Solution has told investors it will restart production in phases, but it has not set a date.",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "LG Energy Solution, South Korea’s largest battery maker, has stopped production at every factory it operates after detecting a cyberattack on its computer systems. The company disclosed the shutdown in a regulatory filing on Monday, December 7, saying it took systems offline in the early hours of Sunday to keep the intrusion from spreading. It has not said when production lines will restart, a gap that matters to the automakers that depend on its battery cells."
+        },
+        {
+          "type": "heading",
+          "text": "What the company has disclosed so far"
+        },
+        {
+          "type": "paragraph",
+          "text": "In its filing, as reported by The Associated Press, LG Energy Solution described the incident as an “external cyberattack” and said it proactively took systems offline across its global operations. The pause covers its two plants in Ochang, in central South Korea, along with sites in the United States, China, Poland and other countries. The company did not say which facilities were directly affected by the intrusion and which were stopped as a precaution."
+        },
+        {
+          "type": "paragraph",
+          "text": "In a separate statement, the company said it had reported the incident to the relevant authorities and was investigating the circumstances and the extent of the impact. It added that safeguards had been deployed across all departments, that round-the-clock emergency response operations were under way, and that it planned to resume production in phases after safety checks at each facility."
+        },
+        {
+          "type": "paragraph",
+          "text": "Korean business outlet MoneyToday reported that the company notified the Korea Internet & Security Agency and that the intrusion is suspected to involve ransomware. LG Energy Solution has not publicly confirmed the type of attack, and it has not said what information, if any, was exposed."
+        },
+        {
+          "type": "heading",
+          "text": "How much of the business is affected"
+        },
+        {
+          "type": "paragraph",
+          "text": "LG Energy Solution reported revenue of 23.6 trillion won, about $17.9 billion, last year. The Associated Press reported that the facilities affected by the cyberattack accounted for nearly a third of that total."
+        },
+        {
+          "type": "paragraph",
+          "text": "The company has since cautioned that the figure is based on the revenue of its South Korean entity, including production and sales from the Ochang plants, according to a report by ANI citing The Korea Herald. It does not represent revenue from all of its global production facilities. The distinction suggests the percentage is best read as a rough indication of scale rather than a measure of lost output."
+        },
+        {
+          "type": "paragraph",
+          "text": "Investors reacted quickly. Bloomberg reported that the company’s shares fell as much as 5.5% in Seoul trading on Monday."
+        },
+        {
+          "type": "heading",
+          "text": "Why U.S. automakers are watching closely"
+        },
+        {
+          "type": "paragraph",
+          "text": "LG Energy Solution supplies major automakers, including Tesla and General Motors, and operates manufacturing facilities in the United States. Because the suspension applies to all factories worldwide, its American operations are within the scope of the pause."
+        },
+        {
+          "type": "paragraph",
+          "text": "Battery cells are typically the most expensive component of an electric vehicle, and carmakers usually qualify suppliers over long periods. That makes a sudden stoppage at a large cell producer difficult to offset quickly through other vendors. Neither Tesla nor General Motors had commented in the reports reviewed for this article, and it is not confirmed whether any customer deliveries have been affected."
+        },
+        {
+          "type": "paragraph",
+          "text": "The company said it would make every effort to limit the impact on customers and business partners. How well it does so will depend largely on how long the restart takes and whether inventory held along the supply chain can bridge the gap."
+        },
+        {
+          "type": "heading",
+          "text": "LG CNS and the wider LG Group"
+        },
+        {
+          "type": "paragraph",
+          "text": "LG CNS, which handles information-technology operations for the LG Group of companies, said it detected a suspected cyber intrusion into cloud-based computer systems used by some LG affiliates. It shut down the affected systems immediately and temporarily suspended employees’ access to them."
+        },
+        {
+          "type": "paragraph",
+          "text": "LG CNS said no leaks of personal information or customer data had been confirmed. It did not say which affiliates were involved, and it has not been confirmed publicly that the LG CNS intrusion and the LG Energy Solution incident are the same event. MoneyToday also reported that the company is examining whether an earlier incident on November 27 is connected, though no link has been established."
+        },
+        {
+          "type": "heading",
+          "text": "What comes next for the restart"
+        },
+        {
+          "type": "paragraph",
+          "text": "The company says it will restart plants in stages once each site passes safety inspections, and that it will announce a specific schedule when one is finalized. Until then, no timeline has been confirmed."
+        },
+        {
+          "type": "paragraph",
+          "text": "A stoppage spanning every plant is a significant event for any manufacturer. It puts attention on how closely corporate computer networks are linked to production systems, and on how quickly a company can isolate one from the other. The answers will emerge as the company completes its investigation and as regulators review the report it has filed."
+        },
+        {
+          "type": "paragraph",
+          "text": "For now, the most important unknowns are the nature of the attack, whether any data was taken, the date production resumes and whether automakers report any disruption to their own schedules. Each of those points is still unconfirmed."
+        }
+      ],
+      "whyItMatters": "A company that supplies batteries to Tesla and General Motors has paused every factory, and its restart date is unknown, which puts pressure on the EV supply chain.",
+      "whatToWatch": "Watch for a confirmed restart schedule, details on the type of attack and any data exposure, and any comment from affected automakers or regulators.",
+      "sources": [
+        {
+          "name": "South Korean battery maker LG Energy Solution shuts down global production following a cyberattack (The Associated Press)",
+          "url": "https://apnews.com/article/korea-lg-battery-cyberattack-hack-ec86433b2652a0286e93b670fc0fda2b"
+        },
+        {
+          "name": "LG Energy Halts Global Production After Cyberattack; Shares Drop (Bloomberg)",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/lg-energy-halts-all-global-output-after-cyberattack-shares-drop"
+        },
+        {
+          "name": "LG Energy Solution halts global operations after cyberattack, gradually resumes production (MoneyToday)",
+          "url": "https://www.mt.co.kr/en/industry/2026/12/07/2026120710123680631"
+        },
+        {
+          "name": "LG Energy Solution suspends global production after cyberattack, assesses business impact (ANI via The Tribune)",
+          "url": "https://tribuneindia.com/news/business/lg-energy-solution-suspends-global-production-after-cyberattack-assesses-business-impact"
+        }
+      ],
+      "updatedAt": "2026-12-07T00:00:00.000Z",
+      "verificationNote": "Facts were cross-checked on December 7, 2026 against Associated Press and Bloomberg reporting and Korean business coverage. The company’s regulatory filing was not reviewed directly. The attack type, cause and any data exposure are unconfirmed."
     }
   ],
   "economy": [
@@ -2944,6 +3084,161 @@
       ],
       "updatedAt": "2026-12-04T07:06:40.848Z",
       "verificationNote": "The U.S. Department of Labor's December 3, 2026 weekly claims release confirms the seasonally adjusted figures: 181,000 initial claims, down 10,000 from the revised prior-week total of 191,000 (originally 189,000); a four-week average of 194,000; and 1,730,000 continuing claims, up 44,000. The release contains advance figures that may be revised. Holiday-related uncertainty and forecasts for employment and monetary policy are separate from the confirmed data. Final editorial review remains pending.",
+      "editorialReviewRequired": true
+    },
+    {
+      "id": 7,
+      "slug": "us-november-jobs-report-6000-jobs-lost-unemployment-falls-to-4-percent",
+      "metaTitle": "US November Jobs Report: Payrolls Fall 6,000, Rate 4.0%",
+      "metaDescription": "The US November jobs report shows employers cut 6,000 jobs while unemployment fell to 4%. See wage growth, revisions and what it means for Fed rate policy.",
+      "title": "US November Jobs Report: Employers Cut 6,000 Jobs, Yet Unemployment Falls to 4% as the Labor Force Shrinks",
+      "excerpt": "Payrolls unexpectedly fell by 6,000 in November and earlier months were revised down by 78,000, but unemployment dropped to 4% as 178,000 people left the labor force. Wage growth slowed to 3%.",
+      "category": "economy",
+      "categoryName": "Economy",
+      "eyebrow": "US Labor Market & Employment",
+      "newsType": "news",
+      "type": "normal",
+      "date": "07/12/2026",
+      "readTime": "5 min read",
+      "isPublished": "true",
+      "authorSlug": "business-standard-editorial-desk",
+      "image": "/images/illustrations/us-november-jobs-report-6000-jobs-lost-unemployment-falls-to-4-percent.webp",
+      "imageAlt": "Illustration of a person holding a yellow folder with a job fair program and a flyer that reads “Help Wanted.”",
+      "keywords": [
+        "US November jobs report 2026",
+        "US jobs report",
+        "nonfarm payrolls November",
+        "US unemployment rate 4%",
+        "US wage growth slows",
+        "jobs report revisions",
+        "Federal Reserve rate hike",
+        "US labor market",
+        "break-even job growth",
+        "Bureau of Labor Statistics"
+      ],
+      "keyTakeaways": [
+        "US employers cut 6,000 jobs in November, well short of the roughly 90,000 gain economists expected.",
+        "Revisions lowered September and October payrolls by a combined 78,000 jobs.",
+        "The unemployment rate fell to 4%, the lowest since January 2025, as 178,000 people left the workforce.",
+        "Hourly wages rose 3% from a year earlier, the smallest gain in almost six years.",
+        "The Federal Reserve is widely expected to raise interest rates by a quarter point next week."
+      ],
+      "quote": "The labor market is not the risk. Inflation is the risk.",
+      "quoteAuthor": "Olu Sonola, head of U.S. economic research, Fitch Ratings",
+      "quoteContext": "Comment on the November jobs report and the Federal Reserve's expected rate increase, as reported by the Associated Press, December 4, 2026",
+      "quoteSource": "https://apnews.com/article/jobs-unemployment-artificial-intelligence-trump-inflation-960e9cbeb042b9d0ef9607ade6684ae9",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "American employers cut 6,000 jobs in November, a surprise reversal for a labor market that had been rebuilding after a weak 2025. The Labor Department reported Friday, December 4, that nonfarm payrolls declined for the month, while revisions took another 78,000 jobs off the September and October totals. Economists had forecast a gain of about 90,000. Even so, the unemployment rate slipped to 4%, its lowest level since January 2025."
+        },
+        {
+          "type": "heading",
+          "text": "A weak payroll count and a lower jobless rate"
+        },
+        {
+          "type": "paragraph",
+          "text": "The two headline numbers point in opposite directions because they come from different surveys. Payroll totals are drawn from a survey of employers, while the unemployment rate comes from a separate survey of households. In November, the household survey showed 178,000 people dropping out of the labor force. Fewer people looking for work meant fewer people counted as unemployed, even as employers added no net positions."
+        },
+        {
+          "type": "paragraph",
+          "text": "Fox Business reported that private employers added 6,000 jobs, so the monthly decline came from the public sector, where government agencies cut about 12,000 positions. The revisions lowered September to a gain of 3,000 from 60,000 and October to 144,000 from 165,000, according to the same report."
+        },
+        {
+          "type": "heading",
+          "text": "Where jobs were lost and gained"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hotels, restaurants and bars shed more than 26,000 jobs, according to the Associated Press, and transportation and warehousing firms cut nearly 13,000. The gains were concentrated in goods-producing industries. Factories added 13,000 jobs and construction companies 8,000, a pattern AP linked to the boom in spending on artificial intelligence infrastructure."
+        },
+        {
+          "type": "paragraph",
+          "text": "The mix suggests the slowdown was uneven rather than broad. Consumer-facing service businesses pulled back at the same time that industrial hiring held up."
+        },
+        {
+          "type": "heading",
+          "text": "Why the break-even rate has dropped"
+        },
+        {
+          "type": "paragraph",
+          "text": "Economists say the usual yardstick for a good jobs report has changed. An immigration crackdown and the steady retirement of baby boomers mean fewer people are competing for work. As a result, the economy needs far fewer new jobs each month to hold unemployment steady. Some economists, AP reported, believe the break-even pace may now be close to zero net new jobs a month."
+        },
+        {
+          "type": "paragraph",
+          "text": "Fortune, citing Capital Economics, reported that the labor force shrank by 178,000 in November, more than offsetting a 22,000 gain in household employment. That arithmetic explains how unemployment can fall in a month when payrolls do not rise."
+        },
+        {
+          "type": "paragraph",
+          "text": "Analysts also urged caution about reading too much into a single month. Olu Sonola of Fitch Ratings said the low jobless rate shows the labor market remains fundamentally solid. Christopher Rupkey of fwdbonds called payrolls one of the most volatile economic indicators, capable of upending market expectations in an instant."
+        },
+        {
+          "type": "heading",
+          "text": "Wage growth hits its slowest pace in nearly six years"
+        },
+        {
+          "type": "paragraph",
+          "text": "Average hourly earnings rose 3% from November 2025, the smallest annual increase in almost six years, AP reported. The slowdown matters because many households are still stretched by the cost of living. AP noted that voter frustration over prices was a factor in the Republican losses in the November 3 midterm elections, when Democrats won back full control of Congress."
+        },
+        {
+          "type": "heading",
+          "text": "What the report means for the Federal Reserve and markets"
+        },
+        {
+          "type": "paragraph",
+          "text": "The report is the last major economic data release before the Federal Reserve meets next week. Policymakers are widely expected to raise their benchmark rate by a quarter point, to about 4.1%. Inflation remains above the Fed’s 2% target and has been worsening even as gasoline prices retreat, according to AP."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sonola said the jobs numbers are unlikely to derail the increase, describing it as locked in. Markets did register a modest shift: the yield on the 10-year Treasury note slipped to 5.04% from 5.07% as traders reduced the odds of a larger move. Lower borrowing costs helped lift homebuilder shares."
+        },
+        {
+          "type": "heading",
+          "text": "Hiring remains well below recent years"
+        },
+        {
+          "type": "paragraph",
+          "text": "The economy has added an average of about 70,000 jobs a month this year, according to AP. That is a sharp improvement from the 9,700 monthly average in 2025, when uncertainty over trade policy discouraged hiring. It is still far below the 166,000 monthly pace of 2023 and 2024, and the 491,000 a month recorded during the 2021 and 2022 rebound from the pandemic."
+        },
+        {
+          "type": "paragraph",
+          "text": "Higher borrowing costs and new technology could weigh on hiring further. Samuel Tombs of Pantheon Macroeconomics expects monthly job growth to slow to about 50,000 in the first half of 2027, citing higher interest rates and companies’ growing use of AI. At Bartesian, a Chicago maker of home cocktail machines, founder Ryan Close told AP that AI tools have let the company run with fewer senior executives, who now make up 10% of staff, down from 50% five years ago. He said no layoffs are planned."
+        },
+        {
+          "type": "heading",
+          "text": "The next data points to watch"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Fed’s decision next week will show how policymakers weigh sticky inflation against a labor market that has lost momentum. Weekly jobless claims, which fell to 181,000 earlier this week but were distorted by the Thanksgiving holiday, will offer a cleaner read in coming reports. The monthly employment report for December is expected in early January, and economists will be watching whether the November revisions and the shrinking labor force continue."
+        }
+      ],
+      "whyItMatters": "The November report shows hiring has stalled even as unemployment falls, because a shrinking labor force is masking weak job creation. Slower wage growth and heavy revisions complicate the outlook for workers, the Federal Reserve and borrowing costs.",
+      "whatToWatch": "The Federal Reserve’s rate decision next week, upcoming weekly jobless claims, further revisions to October and November payrolls, wage growth, and the December jobs report in early January.",
+      "sources": [
+        {
+          "name": "US Bureau of Labor Statistics - The Employment Situation, November 2026",
+          "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+          "type": "Primary data source"
+        },
+        {
+          "name": "Associated Press - US loses 6,000 jobs but unemployment falls as retirements, immigration crackdown reshape job market",
+          "url": "https://apnews.com/article/jobs-unemployment-artificial-intelligence-trump-inflation-960e9cbeb042b9d0ef9607ade6684ae9",
+          "type": "Economic reporting"
+        },
+        {
+          "name": "Fox Business - US economy unexpectedly shed 6,000 jobs in November",
+          "url": "https://www.foxbusiness.com/economy/us-jobs-report-november-2026",
+          "type": "Payroll revisions and consensus forecast"
+        },
+        {
+          "name": "Fortune - The economy lost 6,000 jobs, and unemployment fell anyway, as the US labor market needs fewer new jobs to stand still",
+          "url": "https://fortune.com/2026/12/04/jobs-report-new-zero-breakeven-payrolls-unemployment-labor-force/",
+          "type": "Labor force analysis"
+        }
+      ],
+      "updatedAt": "2026-12-07T05:00:00.000Z",
+      "verificationNote": "The figures were cross-checked on December 7, 2026 against Associated Press, Fox Business and Fortune reporting, which agree on the 6,000-job decline, the 4% unemployment rate and the 78,000 downward revision. The BLS release itself was not opened directly. Consensus forecasts differ by source (about 86,000 to 90,000). The Fed outlook and the 2027 job-growth projection are forecasts, not confirmed data. Final editorial review remains pending.",
       "editorialReviewRequired": true
     }
   ],
@@ -4421,6 +4716,139 @@
       ],
       "updatedAt": "2026-12-04T05:24:00.000Z",
       "verificationNote": "Prepared December 4, 2026. Freddie Mac rates were checked against its December 3 release; mortgage application figures come from HousingWire's reporting of Mortgage Bankers Association data. Payment figures are BusinessStandard.org calculations for principal and interest on a hypothetical $400,000 loan. This is an independent editorial synthesis, not original reporting or financial advice."
+    },
+    {
+      "id": 16,
+      "slug": "federal-reserve-december-2026-interest-rate-decision-hike-expected-trump-cut-demand",
+      "metaTitle": "Fed December 2026 Interest Rate Decision: Hike Expected",
+      "metaDescription": "The Fed is expected to raise rates a quarter point on December 9 as Trump demands cuts. See what inflation, markets and borrowing costs mean for Americans.",
+      "title": "Federal Reserve December 2026 Interest Rate Decision: Fed Expected to Raise Rates Even as Trump Demands a ‘Giant’ Cut",
+      "excerpt": "President Trump renewed his call for lower rates on December 6, but markets expect the Fed to raise its benchmark rate by a quarter point to 4.00%–4.25% on Wednesday, December 9. Inflation is the central concern.",
+      "category": "finance",
+      "eyebrow": "Federal Reserve & Interest Rates",
+      "newsType": "news",
+      "type": "normal",
+      "date": "07/12/2026",
+      "readTime": "5 min read",
+      "isPublished": "true",
+      "authorSlug": "business-culture-editor",
+      "image": "/images/illustrations/federal-reserve-december-2026-interest-rate-decision-hike-expected-trump-cut-demand.webp",
+      "imageAlt": "Illustration of Donald Trump wearing a navy suit and red tie as he speaks into microphones against a dark blue background.",
+      "keywords": [
+        "Federal Reserve December 2026 interest rate decision",
+        "Fed rate hike December",
+        "Fed interest rate decision",
+        "Trump Federal Reserve rate cut",
+        "Kevin Warsh Fed chair",
+        "Fed rate hike expectations",
+        "US inflation core PCE",
+        "mortgage rates and the Fed",
+        "federal funds rate 4.00% to 4.25%",
+        "FOMC meeting December 9"
+      ],
+      "keyTakeaways": [
+        "The Federal Reserve is widely expected to raise its benchmark rate by a quarter point to a range of 4.00%–4.25% when it announces its decision on Wednesday, December 9.",
+        "President Trump demanded a “giant” rate cut in a social media post on Sunday, December 6.",
+        "Core inflation, as measured by the Fed’s preferred gauge, reached 3.3% in October, its fastest pace in three years.",
+        "A hike would be the second this year; the Fed held rates at its June and July meetings under Chair Kevin Warsh.",
+        "The rate hike is a forecast, not an announced decision."
+      ],
+      "quote": "Inflation is too high.",
+      "quoteAuthor": "Kevin Warsh, Chair, Federal Reserve",
+      "quoteContext": "Remarks at the Fed’s October 29, 2026 news conference, as cited by the Associated Press",
+      "quoteSource": "https://apnews.com/article/trump-inflation-interest-rates-federal-reserve-29ea3eae4c0dab38b104037000be9990",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "The White House and the Federal Reserve are heading for another public disagreement over interest rates. President Donald Trump wrote in an all-caps social media post on Sunday, December 6, that U.S. rates are “far too high,” and called for a “giant” cut. Investors and most economists expect the opposite. The Fed is widely forecast to raise its benchmark rate by 25 basis points, to a range of 4.00%–4.25%, when it announces its decision on Wednesday, December 9. No decision has been announced, and the outcome remains a forecast."
+        },
+        {
+          "type": "heading",
+          "text": "What the Fed is expected to do this week"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fed policymakers meet December 8 and 9, and the statement is due at 2 p.m. Eastern on Wednesday, followed by a news conference with Chair Kevin Warsh. The Associated Press reported that futures prices point to a hike as a near-certainty. It would be the central bank’s second increase this year. The Washington Post reported that the Fed left rates unchanged at Warsh’s first two meetings, in June and July, and raised them in September."
+        },
+        {
+          "type": "paragraph",
+          "text": "Not everyone on the committee is thought to favor the same pace. Governor Christopher Waller said in a November 18 CNBC interview that he was very concerned about inflation and suggested a larger half-point increase, according to reports. Most forecasters still expect a quarter-point move."
+        },
+        {
+          "type": "heading",
+          "text": "Why inflation is driving the debate"
+        },
+        {
+          "type": "paragraph",
+          "text": "Trump has argued there is no real inflation, a claim the AP fact check found inconsistent with the data. Excluding food and energy, prices rose 3.3% in October from a year earlier by the Fed’s preferred gauge. That was up from 3.1% in September and the fastest pace in three years. Inflation has been above the Fed’s 2% target for almost six years, though it remains well below the 7% peak reached in June 2022."
+        },
+        {
+          "type": "paragraph",
+          "text": "Warsh, whom Trump selected to lead the Fed, said at his October 29 news conference that inflation is too high. Economic growth gives policymakers room to act. The economy expanded at a 4.3% annual rate in the July–September quarter, and AP reported that heavy investment in AI data centers has helped lift both growth and prices for chips, computing equipment, copper wiring and other materials."
+        },
+        {
+          "type": "paragraph",
+          "text": "Friday’s jobs report added a wrinkle. Employers cut 6,000 jobs in November, but the unemployment rate fell to 4%. Fitch Ratings’ Olu Sonola told AP the labor market is not the risk and that inflation is."
+        },
+        {
+          "type": "heading",
+          "text": "The president’s case for lower rates"
+        },
+        {
+          "type": "paragraph",
+          "text": "Trump has said a strong economy should come with cheap borrowing, and that rates paid by the government are too high. The national debt recently topped $40 trillion, and AP reported that federal interest costs passed $1 trillion this year for the first time. He has also said Warsh told him in a phone call last week that the economy was performing strongly, while acknowledging the chair would likely still say rates must rise."
+        },
+        {
+          "type": "paragraph",
+          "text": "Few economists back the argument that cutting rates would help the government’s finances. They warn it could worsen inflation. Some believe the Fed could hold rates steady rather than raise them if gasoline prices keep falling and the AI investment boom cools, though AP reported that investors see a hike this week as nearly certain and that most economists expect one or two more increases next year."
+        },
+        {
+          "type": "heading",
+          "text": "What a rate decision does and does not control"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Fed sets a short-term policy rate, which feeds into credit cards, auto loans and business borrowing. It does not set mortgage rates directly. Those follow Treasury yields and market expectations for growth and inflation. Freddie Mac reported on December 3 that the average 30-year fixed mortgage rate was 7.21%, compared with 6.19% a year earlier."
+        },
+        {
+          "type": "paragraph",
+          "text": "AP noted that after the Fed cut rates three times at the end of 2024, mortgage rates rose instead. The episode shows that a move by the central bank does not guarantee a matching move in longer-term loans. Heavy borrowing by companies building AI infrastructure and by the federal government also adds to demand for credit and pushes rates higher."
+        },
+        {
+          "type": "heading",
+          "text": "What to watch after Wednesday’s announcement"
+        },
+        {
+          "type": "paragraph",
+          "text": "Attention will turn to the committee’s statement and to Warsh’s comments on how many more increases may be needed. Further guidance on 2027, any dissents, and Trump’s reaction will show whether the dispute over policy continues. The next scheduled meeting is in January."
+        }
+      ],
+      "whyItMatters": "The Fed’s decision shapes borrowing costs for credit cards, auto loans and businesses, and it will test the central bank’s independence as the president pushes for lower rates while inflation stays above target.",
+      "whatToWatch": "The Fed’s December 9 decision and statement, Chair Warsh’s news conference, any dissenting votes, guidance on 2027 rate moves, Treasury yields, mortgage rates and the next inflation reports.",
+      "sources": [
+        {
+          "name": "Associated Press - FACT FOCUS: Trump claims there ‘is no real inflation,’ demands Fed cut rates, December 7, 2026",
+          "url": "https://apnews.com/article/trump-inflation-interest-rates-federal-reserve-29ea3eae4c0dab38b104037000be9990",
+          "type": "Economic reporting"
+        },
+        {
+          "name": "The Washington Post - Trump lashes out at Federal Reserve over interest rate hike expected this week, December 6, 2026",
+          "url": "https://www.washingtonpost.com/business/2026/12/06/fed-expected-raise-rates-again-putting-warsh-odds-with-trump/",
+          "type": "Political and policy context"
+        },
+        {
+          "name": "Al Jazeera - Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting, December 6, 2026",
+          "url": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting",
+          "type": "Meeting schedule and market expectations"
+        },
+        {
+          "name": "Federal Reserve - Board of Governors news and events, December 2026",
+          "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+          "type": "Primary regulatory source"
+        }
+      ],
+      "updatedAt": "2026-12-07T05:15:00.000Z",
+      "verificationNote": "Prepared December 7, 2026. The December 6 Trump post, the December 9 decision date, the near-certain market expectation of a quarter-point hike and the October core inflation reading of 3.3% were cross-checked against Associated Press, Washington Post and Al Jazeera reporting. The target range of 4.00%–4.25% comes from media reports of market expectations. The Federal Reserve calendar page was not opened directly. The rate increase is a forecast, not an announced decision. Mortgage rate and jobs figures are cited from earlier BusinessStandard.org coverage of Freddie Mac and Labor Department releases. This is an independent editorial synthesis, not original reporting or financial advice."
     }
   ],
   "markets": [
@@ -5226,6 +5654,149 @@
       ],
       "updatedAt": "2026-12-04T07:06:40.848Z",
       "verificationNote": "The December 4 Reuters market report carried two observed versions: $51,835 in the 03:09 UTC update and $51,551 in the 06:00 UTC update. The later version is used for the updated price and related market snapshots. The timestamps are those of the news report, not exchange tick times. The November 3 comparison remains based on Crypto Valley Journal's reported price. All figures are historical snapshots, not live quotes. Final editorial review remains pending.",
+      "editorialReviewRequired": true
+    },
+    {
+      "id": 7,
+      "slug": "us-stock-market-23-hour-trading-nasdaq-nyse-arca-overnight-session-launch",
+      "metaTitle": "US Stock Market 23-Hour Trading Now Open on Wall Street",
+      "metaDescription": "Nasdaq and NYSE Arca launched 23-hour weekday trading on December 6. See how the schedule works, who can trade overnight and why liquidity concerns remain.",
+      "title": "US Stock Market 23-Hour Trading Begins as Nasdaq and NYSE Arca Open Overnight Sessions",
+      "excerpt": "Nasdaq and NYSE Arca began trading U.S. equities 23 hours a day, five days a week, on Sunday night. The regular 9:30 a.m. session is unchanged, but analysts question whether overnight liquidity will follow.",
+      "category": "markets",
+      "categoryName": "Markets",
+      "eyebrow": "US Stock Exchanges",
+      "newsType": "news",
+      "type": "normal",
+      "date": "07/12/2026",
+      "readTime": "5 min read",
+      "isPublished": "true",
+      "authorSlug": "business-standard-editorial-desk",
+      "image": "/images/illustrations/us-stock-market-23-hour-trading-nasdaq-nyse-arca-overnight-session-launch.webp",
+      "imageAlt": "Illustration of attendees applauding around a blue podium beneath a backdrop reading “23/5 trading happens here.”",
+      "keywords": [
+        "US stock market 23-hour trading",
+        "23/5 trading",
+        "Nasdaq overnight trading",
+        "NYSE Arca overnight session",
+        "extended hours stock trading",
+        "overnight trading liquidity",
+        "Wall Street trading hours",
+        "SEC approves 23/5 trading",
+        "trade US stocks from Asia",
+        "Hong Kong Exchange extended trading hours"
+      ],
+      "keyTakeaways": [
+        "Nasdaq and NYSE Arca began trading U.S. equities 23 hours a day, five days a week, at 9 p.m. ET on Sunday, December 6.",
+        "A one-hour maintenance pause runs from 8 p.m. to 9 p.m. ET, Monday through Thursday, and regular trading hours of 9:30 a.m. to 4 p.m. ET are unchanged.",
+        "Overnight trading previously accounted for only about 0.9% of average daily volume, and analysts expect thinner liquidity and wider spreads.",
+        "Only members of Nasdaq or NYSE Arca can trade directly overnight, so retail investors must go through a member broker.",
+        "Asian exchanges, including Hong Kong and Japan, are examining longer trading hours in response."
+      ],
+      "quote": "We think 23/5 is one step that helps further that trend and keeps that growth going.",
+      "quoteAuthor": "Kevin Tyrrell, chief product officer, New York Stock Exchange",
+      "quoteContext": "Remarks at a bell-ringing ceremony in Hong Kong on December 7, 2026, as reported by Reuters",
+      "quoteSource": "https://www.reuters.com/business/us-stocks-step-toward-era-endless-trade-2026-12-06/",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Wall Street’s trading day just got a lot longer. Nasdaq and NYSE Arca began trading U.S. stocks 23 hours a day, five days a week, at 9 p.m. Eastern time on Sunday, December 6. For traders in Asia, the opening came at 10 a.m. Monday in Hong Kong, in the middle of their working day. Exchanges say the aim is to let investors react faster to news that breaks outside U.S. hours, though many market participants doubt that large investors will rush in."
+        },
+        {
+          "type": "heading",
+          "text": "How the new trading schedule works"
+        },
+        {
+          "type": "paragraph",
+          "text": "The new structure adds an overnight session from 9 p.m. to 4 a.m. ET, according to Nasdaq and law firm Morgan Lewis. Pre-market, regular and after-hours sessions follow as before, and trading pauses from 8 p.m. to 9 p.m. ET, Monday through Thursday, for maintenance. The week runs from Sunday at 9 p.m. until 8 p.m. on Friday."
+        },
+        {
+          "type": "paragraph",
+          "text": "Reuters described the change as an expansion from 16 hours a day, which included pre-market and after-hours sessions. The core session from 9:30 a.m. to 4 p.m. ET is unchanged."
+        },
+        {
+          "type": "paragraph",
+          "text": "Overnight orders must be routed through U.S. broker-dealers that are members of Nasdaq or NYSE Arca. Retail investors and other firms therefore need to use a member firm to get access, Morgan Lewis noted."
+        },
+        {
+          "type": "heading",
+          "text": "Which exchanges are participating"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Securities and Exchange Commission approved Nasdaq’s proposal on April 10, 2026. NYSE Arca filed its own rule change in May. Sidley Austin reported that the SEC has also approved 23/5 rules for Cboe EDGX, MEMX and 24X, conditioned on the readiness of the consolidated market data feeds."
+        },
+        {
+          "type": "paragraph",
+          "text": "The New York Stock Exchange itself is not extending its hours. Its listed stocks can still trade overnight on NYSE Arca and other venues, however, because exchanges may offer unlisted trading in stocks without the issuer’s consent. That means a company does not have to opt in to see its shares trade at night."
+        },
+        {
+          "type": "heading",
+          "text": "Why overnight liquidity is the open question"
+        },
+        {
+          "type": "paragraph",
+          "text": "Overnight trading is not new. Until now it took place mostly on off-exchange venues and alternative trading systems, while regulated exchanges used the quiet hours for settlement and technology upgrades. Reuters reported that about 0.9% of average daily volume previously traded overnight, though the size of those orders has been growing."
+        },
+        {
+          "type": "paragraph",
+          "text": "Analysts expect the new session to be thinner than the regular day. ClearStreet analyst Owen Lau said low liquidity could produce wider spreads and big price moves on small volumes, according to CNBC. Wider spreads raise the cost of trading, which is why investors are advised to use limit orders in thin markets."
+        },
+        {
+          "type": "paragraph",
+          "text": "Reuters also reported that executives at a major U.S. asset manager are waiting to see whether volumes justify the added spending, given competing demands from technology upgrades and cybersecurity. Early moves on Monday were modest: S&P 500 e-mini futures were down 0.3%, and Nvidia shares fell 1% after the company said it would delay a quarterly filing."
+        },
+        {
+          "type": "heading",
+          "text": "Retail demand and the global competition"
+        },
+        {
+          "type": "paragraph",
+          "text": "Daniel Tse of Futu Securities told Reuters that more clients are building 24-hour global portfolios. His firm mainly serves retail and high-net-worth investors. He expects some brokers and banks that stayed out of the over-the-counter market to join as hours lengthen."
+        },
+        {
+          "type": "paragraph",
+          "text": "David Friedland of Interactive Brokers in Hong Kong said the change will push exchanges to compete globally, not just locally. Asian companies such as SK Hynix and Alibaba have U.S. listings or depositary receipts, so overnight prices in New York could affect demand for their home-market shares and open arbitrage opportunities."
+        },
+        {
+          "type": "paragraph",
+          "text": "Asian exchanges are responding. The Hong Kong Stock Exchange said a recent discussion paper on longer trading hours was part of efforts to improve accessibility, liquidity and competitiveness. Japan Exchange Group is exploring extended hours, Reuters said, while Singapore Exchange has listed depositary receipts tracking U.S. companies but has struggled to attract liquidity."
+        },
+        {
+          "type": "heading",
+          "text": "What to watch in the coming weeks"
+        },
+        {
+          "type": "paragraph",
+          "text": "The key measure will be how much volume migrates to the overnight session and whether spreads narrow as more brokers connect. Investors will also look for any stress in the market data feeds or in price discovery at the open. Whether large institutions join, and whether Asian exchanges lengthen their own days, will determine if 23/5 becomes standard practice or stays a niche for active traders. This article summarizes market reporting and is not investment advice."
+        }
+      ],
+      "whyItMatters": "Longer exchange hours change when and how investors can react to global news and put pressure on exchanges in other regions. They also test whether overnight trading can reach enough liquidity to be reliable for ordinary investors.",
+      "whatToWatch": "Overnight trading volumes and bid-ask spreads, additional brokers connecting to the overnight session, responses from the Hong Kong and Japanese exchanges, and any SEC or exchange guidance on the new schedule.",
+      "sources": [
+        {
+          "name": "Reuters - US stocks begin 23-hour trading in new era for Wall Street, December 7, 2026",
+          "url": "https://www.reuters.com/business/us-stocks-step-toward-era-endless-trade-2026-12-06/",
+          "type": "Primary news report"
+        },
+        {
+          "name": "CNBC - U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market, December 6, 2026",
+          "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+          "type": "Market reporting"
+        },
+        {
+          "name": "Morgan Lewis - NYSE Arca and Nasdaq to Launch 23-Hour Trading Sessions, December 2026",
+          "url": "https://www.morganlewis.com/pubs/2026/12/nyse-arca-and-nasdaq-to-launch-23-hour-trading-sessions",
+          "type": "Legal and regulatory analysis"
+        },
+        {
+          "name": "Sidley Austin - 23/5 Trading Begins December 6: A Reminder for Nasdaq- and NYSE-Listed Companies, December 2026",
+          "url": "https://www.sidley.com/en/insights/newsupdates/2026/12/235-trading-begins-december-6-a-reminder-for-nasdaq-and-new-york-stock-exchangelisted-companies",
+          "type": "Regulatory and schedule detail"
+        }
+      ],
+      "updatedAt": "2026-12-07T05:30:00.000Z",
+      "verificationNote": "Prepared December 7, 2026. The December 6 launch, the 9 p.m.–8 p.m. ET weekly schedule and the 8 p.m.–9 p.m. maintenance pause were cross-checked against CNBC, Morgan Lewis and Sidley Austin. The SEC approval date for Nasdaq comes from Morgan Lewis. The 0.9% overnight volume figure, the market reaction and the quotations come from the Reuters article text supplied to the editor; the Reuters page itself was not opened directly. SEC and exchange rule filings were not reviewed directly. Market moves are intraday snapshots. This is an independent editorial synthesis, not original reporting or investment advice. Final editorial review remains pending.",
       "editorialReviewRequired": true
     }
   ],
@@ -6847,6 +7418,144 @@
       ],
       "updatedAt": "2026-12-04T00:00:00.000Z",
       "verificationNote": "Prepared December 4, 2026 using the European Commission's press release, AP reporting, a Commission answer to the European Parliament and independent coverage. The findings are preliminary and no penalty has been imposed. Meta's figures on removed accounts and ads come from the company and were not independently verified. The $12 billion ceiling is an editorial calculation (6% of revenue above $200 billion), not a Commission figure. This is an independent editorial synthesis, not original reporting."
+    },
+    {
+      "id": 15,
+      "slug": "cognizant-tyro-agentic-ai-partnership-merchant-data-platform-australia",
+      "metaTitle": "Cognizant Tyro Agentic AI Partnership Targets Merchants",
+      "metaDescription": "Cognizant and Tyro announced a three-year deal to unify merchant data and deploy agentic AI for 77,800 merchants in Australia. Here's what the plan covers.",
+      "title": "Cognizant and Tyro Announce Three-Year Agentic AI Partnership to Unify Data for More Than 77,800 Australian Merchants",
+      "excerpt": "Cognizant will help Australian payments provider Tyro consolidate merchant data on a cloud platform and build agentic AI tools for onboarding, churn prediction and faster service. The companies did not disclose the contract value.",
+      "category": "technology",
+      "eyebrow": "Enterprise AI & Fintech",
+      "newsType": "news",
+      "type": "normal",
+      "date": "07/12/2026",
+      "readTime": "4 min read",
+      "isPublished": "true",
+      "authorSlug": "technology-science-editor",
+      "image": "/images/illustrations/cognizant-tyro-agentic-ai-partnership-merchant-data-platform-australia.webp",
+      "imageAlt": "Illustration of Tyro’s Nigel Lee and Cognizant’s Carla Ramchand standing beneath a round gold Tyro sign.",
+      "keywords": [
+        "Cognizant Tyro agentic AI partnership",
+        "Cognizant Tyro",
+        "Tyro Payments",
+        "agentic AI payments",
+        "unified merchant data platform",
+        "Australian fintech AI",
+        "churn prediction merchants",
+        "next-best-action recommendations",
+        "cloud-native data platform",
+        "Cognizant AI Builder"
+      ],
+      "keyTakeaways": [
+        "Cognizant announced a three-year engagement with Australian payments provider Tyro on December 6, 2026, with the news release dated December 7 in Sydney.",
+        "The work centers on a single cloud-native data platform and an integrated CRM platform, intended to give Tyro a unified view of each merchant.",
+        "Planned agentic AI capabilities include churn prediction and next-best-action recommendations, along with assisted servicing tools for Tyro staff.",
+        "Tyro serves more than 77,800 merchants across Australia; the stated aims are faster onboarding, more relevant offers and quicker issue resolution.",
+        "The companies did not disclose the contract value, and the merchant benefits are described as objectives, not results."
+      ],
+      "quote": "",
+      "content": [
+        {
+          "type": "heading",
+          "text": "A three-year push to turn payments data into action"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cognizant, the Nasdaq-listed technology services company, has signed a three-year engagement with Tyro, an Australian fintech and payments provider, to bring the company’s merchant data onto a single cloud platform and build agentic AI tools on top of it. The companies announced the deal on December 6, 2026, according to Cognizant’s release, which carried a Sydney dateline of December 7. Neither company disclosed what the contract is worth."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tyro says it supports more than 77,800 merchants across Australia, spanning hospitality, retail, services and health providers. The partnership is meant to help it respond to those businesses faster and with more context than it can today."
+        },
+        {
+          "type": "heading",
+          "text": "What Cognizant is building for Tyro"
+        },
+        {
+          "type": "paragraph",
+          "text": "According to the release, Cognizant is working with Tyro on a scalable, cloud-native data infrastructure, with a customer relationship management (CRM) platform acting as the layer through which the company engages merchants. The solution is expected to merge Tyro’s multiple data sources into one centralized system, producing single-view merchant profiles and governed data pipelines."
+        },
+        {
+          "type": "paragraph",
+          "text": "That foundation is intended to support agentic AI, a term for software that can carry out tasks and recommend actions rather than only answer questions. The planned uses include churn prediction, which flags merchants who may leave, and next-best-action recommendations. Assisted servicing tools would give Tyro’s staff relevant background while they resolve a merchant’s request."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cognizant said early work has already shown how agentic-supported tools can help Tyro’s teams anticipate merchant needs and respond faster. The release describes the larger capabilities as groundwork being laid, and one summary of the announcement noted that the merchant benefits are stated as objectives, not delivered outcomes."
+        },
+        {
+          "type": "heading",
+          "text": "Why data is now a differentiator in Australian payments"
+        },
+        {
+          "type": "paragraph",
+          "text": "The announcement frames Australia’s payments market as mature and highly digital, a setting in which processing a transaction no longer sets one provider apart from another. In that view, the differentiator is how well a company uses the data it already holds to reduce complexity for merchants and improve efficiency."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tyro was founded in 2003 and says it offers in-store, online and on-the-go payment tools, with more than 580 point-of-sale and property-management system integrations. It also provides integrated banking, lending and accounting products. A business with that many product lines and integrations tends to accumulate data in separate systems, which is the problem a unified platform is designed to address."
+        },
+        {
+          "type": "heading",
+          "text": "What each company said"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tyro Chief Executive Nigel Lee said the partnership will help the company “accelerate the uplift of our data and AI capabilities,” giving staff foundations to bring more proactive solutions to merchants faster."
+        },
+        {
+          "type": "paragraph",
+          "text": "Carla Ramchand, Cognizant’s managing director for Australia and New Zealand, said data has mostly told businesses what already happened. She said the opportunity with Tyro is to shift toward what happens next, such as spotting a merchant who may need help or acting on a trend the merchant has not yet seen. Cognizant describes itself as an “AI Builder” that builds full-stack AI systems for enterprise clients."
+        },
+        {
+          "type": "heading",
+          "text": "Governance in a regulated business"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tyro is a regulated financial services business, and the release says the AI capabilities are to be embedded with the security and governance that status requires. That qualifier is significant. Tools that recommend actions or trigger alerts need controls around the data they use, how decisions are reviewed and who can see merchant information. The release does not detail those controls."
+        },
+        {
+          "type": "paragraph",
+          "text": "Editorial analysis: the deal is another sign that large services firms are pursuing agentic AI work in specific industries, and that payments providers see customer data as a competitive asset. Its value to Tyro will depend on delivery over the three-year term, which the public announcement does not break into phases."
+        },
+        {
+          "type": "heading",
+          "text": "What to watch next"
+        },
+        {
+          "type": "paragraph",
+          "text": "Neither company has published a contract value, implementation milestones or a completion date beyond the three-year term. Further updates from Tyro or Cognizant on which agentic features go live first, and whether merchants see faster onboarding or support, would show how far the plan has progressed. This article is based on company announcements and secondary reporting and is not investment advice."
+        }
+      ],
+      "whyItMatters": "Payments providers increasingly compete on service and data rather than transaction processing alone. The Tyro engagement shows how a regulated fintech plans to use unified data and agentic AI to serve tens of thousands of small and mid-sized businesses.",
+      "whatToWatch": "Details on contract value and project phases, the first agentic AI features to go live at Tyro, any measurable improvements in merchant onboarding and support times, and further agentic AI contracts announced by Cognizant.",
+      "sources": [
+        {
+          "name": "Cognizant - Tyro Selects Cognizant to Unify Data Platform and Deploy Agentic AI to Transform the Merchant Experience, December 2026",
+          "url": "https://news.cognizant.com/2026-12-06-Tyro-Selects-Cognizant-to-Unify-Data-Platform-and-Deploy-Agentic-AI-to-Transform-the-Merchant-Experience",
+          "type": "Primary company announcement"
+        },
+        {
+          "name": "PR Newswire Asia-Pacific - Tyro Selects Cognizant to Unify Data Platform and Deploy Agentic AI, Sydney, December 7, 2026",
+          "url": "https://en.prnasia.com/releases/apac/tyro-selects-cognizant-to-unify-data-platform-and-deploy-agentic-ai-to-transform-the-merchant-experience-559405.shtml",
+          "type": "Press release distribution"
+        },
+        {
+          "name": "Financial News - Cognizant signs three-year Tyro deal to unify merchant data with AI",
+          "url": "https://www.financial-news.co.uk/cognizant-signs-three-year-tyro-deal-to-unify-merchant-data-with-ai/",
+          "type": "Independent reporting"
+        },
+        {
+          "name": "Securities.io - Tyro Taps Cognizant for Three-Year Merchant Data and AI Program",
+          "url": "https://www.securities.io/tyro-taps-cognizant-for-three-year-merchant-data-and-ai-program/",
+          "type": "Independent reporting"
+        }
+      ],
+      "updatedAt": "2026-12-07T05:40:00.000Z",
+      "verificationNote": "Prepared December 7, 2026. The three-year term, the platform scope, the 77,800-merchant figure and the executive quotations come from Cognizant’s news release, which was confirmed through its PR Newswire Asia-Pacific distribution and several independent summaries. The announcement is dated December 6 by Cognizant and December 7 in the Sydney dateline. The cloud platform, CRM layer and agentic AI capabilities are described by the companies as work in progress; merchant benefits are stated objectives, not verified results. The contract value was not disclosed. This is an independent editorial synthesis of company announcements, not original reporting or investment advice."
     }
   ],
   "politics": [
@@ -8685,6 +9394,159 @@
       ],
       "updatedAt": "2026-12-04T07:06:40.848Z",
       "verificationNote": "The signing announcement is sourced to the White House, with legislative context from AP, CBS News and NACo. Trump's quotation about bipartisan support was corroborated in AP reporting. Published Senate vote counts differ, so no Senate tally is stated. The $1.5 trillion investment and half-point growth figures are administration projections, not confirmed outcomes. The China nuclear comparison is attributed to Trump. Final editorial review remains pending."
+    },
+    {
+      "id": 16,
+      "slug": "chuck-schumer-retirement-2028-senate-democrats-agenda-majority-leader",
+      "metaTitle": "Chuck Schumer Retirement 2028: Senate Leader Won't Run.",
+      "metaDescription": "Chuck Schumer says he won't seek reelection in 2028 and will lead the Senate majority starting in January. See his plans, the reaction and what comes next.",
+      "title": "Chuck Schumer Retirement 2028: Senate Democratic Leader Will Not Seek Reelection as He Prepares to Take Over a 56-Seat Majority",
+      "excerpt": "Sen. Chuck Schumer announced on December 6 that he will not run for reelection in 2028. He is set to become majority leader in January, with plans that include a higher minimum wage, health care funding and AI guardrails.",
+      "category": "politics",
+      "eyebrow": "US Congress",
+      "newsType": "news",
+      "type": "normal",
+      "date": "07/12/2026",
+      "readTime": "5 min read",
+      "isPublished": "true",
+      "authorSlug": "public-life-editor",
+      "image": "/images/illustrations/chuck-schumer-retirement-2028-senate-democrats-agenda-majority-leader.webp",
+      "imageAlt": "Illustration of Chuck Schumer at a lectern bearing the U.S. Senate seal, with the U.S., New York State, and New York City flags behind him.",
+      "keywords": [
+        "Chuck Schumer retirement 2028",
+        "Schumer will not seek reelection",
+        "Senate majority leader Schumer",
+        "Senate Democrats agenda",
+        "New York Senate seat 2028",
+        "Alexandria Ocasio-Cortez Senate run",
+        "Brian Schatz Senate whip",
+        "Senate Democrats 56-44 majority",
+        "Schumer minimum wage AI guardrails",
+        "Democratic leadership succession"
+      ],
+      "keyTakeaways": [
+        "Sen. Chuck Schumer of New York announced on Sunday, December 6, 2026, that he will not run for reelection in 2028.",
+        "He is scheduled to become Senate majority leader in January 2027, leading a Democratic majority of 56 to 44 after the November 3 midterm elections.",
+        "Schumer said his priorities include raising the federal minimum wage, reversing cuts to health insurance subsidies and Medicaid, setting AI guardrails, lowering fuel prices and ending the Iran war.",
+        "Rep. Alexandria Ocasio-Cortez has hinted at a possible run for the seat, and Sens. Elizabeth Warren and Chris Van Hollen expressed support for the idea.",
+        "A Republican National Committee spokesperson criticized Schumer’s agenda, and President Trump has warned he will veto bills he dislikes."
+      ],
+      "quote": "I pass the baton to an exciting new generation of leaders.",
+      "quoteAuthor": "Chuck Schumer",
+      "quoteContext": "Remarks at a news conference at the World Trade Center in New York, December 6, 2026, as reported by The Hill",
+      "quoteSource": "https://thehill.com/homenews/administration/6261777-live-updates-schumer-wont-seek-2028-reelection-government-funding-deadline-looms/",
+      "content": [
+        {
+          "type": "heading",
+          "text": "A retirement announced days after a leadership vote"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chuck Schumer will not seek a sixth term in the Senate. The New York Democrat announced on Sunday, December 6, that he will not run for reelection in 2028, ending a career in Congress that spans nearly five decades. The decision came only days after Senate Democrats chose him to lead them again, which means he will serve as majority leader for the next two years before leaving office."
+        },
+        {
+          "type": "paragraph",
+          "text": "News of the decision was first reported by The New York Times, according to NPR. Schumer, 76, then spoke in person at a news conference at the World Trade Center in Manhattan."
+        },
+        {
+          "type": "heading",
+          "text": "What Schumer said and why now"
+        },
+        {
+          "type": "paragraph",
+          "text": "In a social media post, Schumer wrote that his party can “defeat Trumpism” after its midterm gains and that it is the right time to pass the baton to the best generation of new Democratic leaders in half a century, Reuters reported. At the news conference he said he wanted to put an end to speculation about his future so that he could concentrate on legislative work, according to The Hill."
+        },
+        {
+          "type": "paragraph",
+          "text": "The timing followed a contested leadership election. Schumer defeated a challenge from Sen. Chris Van Hollen of Maryland, who is seen as more progressive, in a vote of Senate Democrats on December 1. CNBC noted that Schumer had faced weak polling in New York, and Reuters reported that some Democrats had called for generational change and that the party’s progressive wing has grown more influential."
+        },
+        {
+          "type": "heading",
+          "text": "The majority he will lead"
+        },
+        {
+          "type": "paragraph",
+          "text": "Democrats won control of the Senate in the November 3 midterm elections, picking up nine seats, according to The Hill. Schumer will take over as majority leader in January with a 56-44 majority. He held the post from 2021 to 2025, when the chamber was split 50-50 and Vice President Kamala Harris cast tie-breaking votes."
+        },
+        {
+          "type": "paragraph",
+          "text": "A larger majority gives Democrats more room, but not unlimited power. Reuters reported that President Donald Trump has already said he will not hesitate to veto bills he dislikes, so legislation that reaches his desk will face a high bar."
+        },
+        {
+          "type": "heading",
+          "text": "Schumer’s legislative priorities for the next two years"
+        },
+        {
+          "type": "paragraph",
+          "text": "Speaking at the World Trade Center, Schumer described what he called a possible “Rooseveltian era” and set out near-term goals. They include raising the federal minimum wage, reversing Republican-backed cuts to health insurance subsidies and Medicaid funding, and winning “serious guardrails around AI.” He also named lowering fuel prices and ending the Iran war."
+        },
+        {
+          "type": "paragraph",
+          "text": "He also pointed to longer-term goals, such as a major overhaul of the tax code, which he said could help Democrats win the White House in 2028. Whether any of these measures pass will depend on negotiations with Republicans and on the president’s response, and none has yet been introduced as legislation in the new Congress."
+        },
+        {
+          "type": "heading",
+          "text": "Who could follow him"
+        },
+        {
+          "type": "paragraph",
+          "text": "The announcement opens a rare contest for a Senate seat in New York. CNBC reported that the open primary is expected to weigh on Rep. Alexandria Ocasio-Cortez’s decisions about her future. Ocasio-Cortez, 37, has hinted at a possible run, and Sens. Elizabeth Warren and Chris Van Hollen voiced support for that prospect on NBC’s “Meet the Press,” Reuters reported. She has not announced a campaign."
+        },
+        {
+          "type": "paragraph",
+          "text": "Within the Senate, Sen. Brian Schatz of Hawaii will succeed the retiring Dick Durbin as the Democratic whip in January. Reuters said that places Schatz in a strong position to lead the party in 2029, though more senior or more progressive challengers could emerge."
+        },
+        {
+          "type": "heading",
+          "text": "Republican criticism and political context"
+        },
+        {
+          "type": "paragraph",
+          "text": "Republican National Committee press secretary Natalie Baldassarre criticized Schumer after the announcement, saying he is now free to pursue what she called the socialists’ agenda of higher taxes, open borders and bankrupting working families. Democrats dispute that characterization, and Schumer has framed his agenda around lowering costs and expanding health care."
+        },
+        {
+          "type": "paragraph",
+          "text": "Reuters also reported that Schumer’s standing with the party’s left wing eroded after the Gaza war that began in October 2023. A longtime supporter of Israel, he said in a 2024 Senate speech that he no longer backed Prime Minister Benjamin Netanyahu."
+        },
+        {
+          "type": "heading",
+          "text": "What to watch next"
+        },
+        {
+          "type": "paragraph",
+          "text": "The immediate questions are which of Schumer’s priorities reach the Senate floor when the new Congress convenes in January, and how Republicans and the White House respond. Further out, observers will watch whether Ocasio-Cortez or others enter the 2028 New York race and how the party handles its next leadership transition. This article summarizes public reporting and is not legal or political advice."
+        }
+      ],
+      "whyItMatters": "Schumer’s decision sets a date for the end of the long tenure of the top Senate Democrat, while he leads the party’s largest majority in years. It also starts the clock on a succession fight in both New York and Senate leadership, which will shape how Democrats approach economic policy and the 2028 election.",
+      "whatToWatch": "The January swearing-in and Schumer’s first moves as majority leader, action on the minimum wage, health care funding and AI legislation, any presidential vetoes, and whether Ocasio-Cortez or other candidates announce a run for his New York seat.",
+      "sources": [
+        {
+          "name": "Reuters - Senator Chuck Schumer to retire in 2028, December 6, 2026",
+          "url": "https://www.reuters.com/world/us/senator-chuck-schumer-retire-2028-nyt-reports-2026-12-06",
+          "type": "Independent news report",
+          "date": "06/12/2026"
+        },
+        {
+          "name": "NPR - Democratic leader Chuck Schumer to retire at the end of 2028",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028",
+          "type": "Independent news report",
+          "date": "06/12/2026"
+        },
+        {
+          "name": "CNBC - Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
+          "url": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
+          "type": "Independent news report",
+          "date": "06/12/2026"
+        },
+        {
+          "name": "The Hill - Live updates: Schumer won't seek 2028 reelection; Government funding deadline looms",
+          "url": "https://thehill.com/homenews/administration/6261777-live-updates-schumer-wont-seek-2028-reelection-government-funding-deadline-looms/",
+          "type": "Independent news report / quotation source",
+          "date": "06/12/2026"
+        }
+      ],
+      "updatedAt": "2026-12-07T05:50:00.000Z",
+      "verificationNote": "Prepared December 7, 2026. The December 6 announcement, the planned 2028 retirement and the leadership vote were cross-checked against NPR, CNBC, The Hill and the Reuters text supplied to the editor. The Reuters page itself was not opened directly. The 56-44 majority and the quotations on policy goals come from the Reuters text; the nine-seat gain and the “pass the baton” quotation come from The Hill. The leadership vote date of December 1 is consistent across reports. The supplied summary mentioned tariffs as a priority, but the Reuters text does not, so tariffs are omitted. Positions attributed to the Republican National Committee and to Democrats are statements of opinion. This is an independent editorial synthesis, not original reporting."
     }
   ],
   "u.s": [
@@ -10526,6 +11388,143 @@
       ],
       "updatedAt": "2026-12-04T00:00:00.000Z",
       "verificationNote": "Prepared December 4, 2026 using CBS News, Newsweek, Daily Princetonian and Princeton Alumni Weekly reporting. The Thursday, December 3 order, the November 19 arrest and the conditions on future detention are consistent across sources. The judge's reasoning is taken from press reports, and the written order was not available on the public docket for review; confirm it on PACER before relying on that detail. Xie's background comes from her attorney and DHS, who differ on her status. Her physical release was unconfirmed by her lawyers as of Thursday evening. This is an independent editorial synthesis, not original reporting."
+    },
+    {
+      "id": 16,
+      "slug": "arkansas-december-2026-ef3-tornado-siloam-springs-state-of-emergency",
+      "metaTitle": "Arkansas Tornado December 2026: EF3 Hits Siloam Springs",
+      "metaDescription": "An EF3 tornado damaged more than 200 buildings in Siloam Springs, Arkansas, injuring dozens. See what officials say and what the state of emergency means.",
+      "title": "Arkansas Tornado December 2026: EF3 Twister Damages More Than 200 Buildings in Siloam Springs, Prompting State of Emergency",
+      "excerpt": "A tornado that the National Weather Service preliminarily rated EF3 struck Siloam Springs, Arkansas, just after midnight on December 6. Dozens were injured, no deaths were reported, and Gov. Sarah Huckabee Sanders declared a state of emergency.",
+      "category": "u.s",
+      "eyebrow": "U.S.",
+      "newsType": "news",
+      "type": "normal",
+      "date": "07/12/2026",
+      "readTime": "5 min read",
+      "isPublished": "true",
+      "authorSlug": "public-life-editor",
+      "image": "/images/illustrations/arkansas-december-2026-ef3-tornado-siloam-springs-state-of-emergency.webp",
+      "imageAlt": "Illustration of an adult and child walking toward a storm-damaged brick building with exposed roof beams and debris scattered outside.",
+      "keywords": [
+        "Arkansas tornado December 2026",
+        "Siloam Springs tornado",
+        "EF3 tornado Arkansas",
+        "Arkansas state of emergency",
+        "Sarah Huckabee Sanders tornado",
+        "National Weather Service tornado survey",
+        "tornado outbreak South",
+        "Siloam Springs tornado damage",
+        "tornado injuries Arkansas",
+        "December tornado outbreak"
+      ],
+      "keyTakeaways": [
+        "A tornado struck Siloam Springs, Arkansas, at about 12:26 a.m. on Sunday, December 6, 2026, damaging or destroying more than 200 buildings.",
+        "The National Weather Service said the damage was consistent with an EF3 tornado; the rating is preliminary and a final survey is expected.",
+        "Early police counts put injuries at 25 to 30, and later reports said at least 36 people were injured. No deaths had been reported.",
+        "Gov. Sarah Huckabee Sanders declared a state of emergency to speed state resources to the area.",
+        "The tornado was part of a wider storm system that produced twisters and power outages in several states across the South."
+      ],
+      "content": [
+        {
+          "type": "heading",
+          "text": "A midnight tornado on the Oklahoma line"
+        },
+        {
+          "type": "paragraph",
+          "text": "A powerful tornado hit Siloam Springs, Arkansas, shortly after midnight on Sunday, December 6, damaging or destroying more than 200 buildings and injuring dozens of people. The National Weather Service said later in the day that the damage was consistent with an EF3 tornado. Officials had not reported any deaths. Gov. Sarah Huckabee Sanders declared a state of emergency to speed help to the city, which has fewer than 25,000 residents and sits next to the Oklahoma border."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Associated Press reported that the tornado was radar-confirmed and struck at about 12:26 a.m. The storm began on the Oklahoma side and crossed into Arkansas, according to the weather service and Fox Weather. Siloam Springs Fire Chief Jordan Jackson said the storm formed almost directly over the state line and gave little warning, so crews set off the city’s sirens manually."
+        },
+        {
+          "type": "heading",
+          "text": "How bad the damage and injuries are"
+        },
+        {
+          "type": "paragraph",
+          "text": "Counts changed through the day. Siloam Springs police Lt. DeAndra Bartley said between 25 and 30 people were taken for treatment, with an unknown number treated at the scene. By Sunday evening, reports citing CNN and the fire chief put the figure at at least 36 injured, with most injuries possibly serious but not critical. No deaths had been confirmed."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bartley said 10 single-family homes, seven businesses and 35 multifamily residences were destroyed. Local station 5NEWS reported that police and fire officials counted more than 200 damaged buildings, including homes, businesses and schools. Gas leaks and power outages were reported, and the Arkansas Department of Transportation closed all lanes of Highway 412 between Highway 59 and the Oklahoma line, 5NEWS said. The Siloam Springs School District canceled classes through Wednesday."
+        },
+        {
+          "type": "heading",
+          "text": "What an EF3 rating means"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Enhanced Fujita scale ranks tornadoes by the damage they cause. According to the AP, an EF3 tornado has estimated winds of 136 to 165 mph and can destroy or severely damage even well-built structures. The weather service’s Tulsa office conducted the initial survey. The rating is preliminary, and weather service crews were still working to determine the tornado’s width and path length, the AP and other outlets reported."
+        },
+        {
+          "type": "heading",
+          "text": "Residents and officials respond"
+        },
+        {
+          "type": "paragraph",
+          "text": "Resident Denise Flores-Wendt told the AP she woke around midnight to wind hitting her home with relentless force. After the storm passed, she said, a duplex at the end of her street was gone and several houses had lost their roofs. Two of her neighbors were hospitalized."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mayor Judy Nation called it a very hard day for the city, noting that families lost homes and businesses were damaged. She also said the community was fortunate not to have lost anyone. Police opened a reunification center at a local church."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sanders said there is significant damage to businesses and homes and that the state would direct all necessary resources to help the city recover. In a post on X, she said the declaration gives the state additional resources. Seven Arkansas counties reported storm damage to the state emergency management agency, state police told CNN."
+        },
+        {
+          "type": "heading",
+          "text": "A wider storm system across the South"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Siloam Springs tornado was one part of a large storm system moving across the Plains and the South. The AP reported tornadoes in Alabama, Louisiana, Texas and Mississippi, along with large hail in Oklahoma City. By Sunday evening, tornado watches and warnings covered parts of Georgia, Alabama, Louisiana, Mississippi and Tennessee, and more than 38,000 homes and businesses across several southern states had lost power, according to poweroutage.us."
+        },
+        {
+          "type": "paragraph",
+          "text": "Parts of the region were already recovering. Tornadoes touched down on Friday in Alabama and Georgia. Tornadoes are more common in spring, but strong storms can and do occur in the South during winter months."
+        },
+        {
+          "type": "heading",
+          "text": "What a state of emergency does and what comes next"
+        },
+        {
+          "type": "paragraph",
+          "text": "Editorial analysis: a governor’s emergency declaration typically frees up state personnel, equipment and funding and can ease access to other assistance. It does not by itself provide federal disaster aid, which requires a separate request and approval. No such request had been reported in the sources reviewed for this article."
+        },
+        {
+          "type": "paragraph",
+          "text": "The next developments to watch are the weather service’s final survey of the tornado’s strength and track, the official injury and damage counts, the reopening of schools and roads, and any request for federal assistance. This article summarizes public reporting and is not safety or insurance advice."
+        }
+      ],
+      "whyItMatters": "A strong tornado hit a small city, displacing families and closing businesses and schools just as another round of severe weather moved through the South. The state of emergency and the final damage assessment will shape how quickly residents and local businesses can rebuild.",
+      "whatToWatch": "The National Weather Service’s final EF rating and path survey, updated injury and damage totals, school and road reopenings, any federal disaster assistance request, and further severe weather across the South.",
+      "sources": [
+        {
+          "name": "Associated Press - Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South",
+          "url": "https://apnews.com/article/tornado-mississippi-storm-0d84d99bf1c8619888bd9695e3ac00b2",
+          "type": "News reporting"
+        },
+        {
+          "name": "5NEWS - Tornado in Siloam Springs causes 'significant' damage, live updates",
+          "url": "https://www.5newsonline.com/article/weather/weather-impact/damage-outages-tornado-siloam-springs/527-16aea34a-1417-4f78-ab6e-5b72e8aaa6a0",
+          "type": "Local news reporting"
+        },
+        {
+          "name": "The Weather Channel - Nighttime tornado decimates Arkansas town, trapping residents in rubble, December 6, 2026",
+          "url": "https://weather.com/2026/12/06/news/weather/severe-storms-tornado-impacts-siloam-springs-arkansas",
+          "type": "Weather reporting"
+        },
+        {
+          "name": "The Tribune (ANI, citing CNN) - EF-3 tornado leaves dozens injured in US' Arkansas, governor declares state of emergency",
+          "url": "https://www.tribuneindia.com/news/arkansas-storm/ef-3-tornado-leaves-dozens-injured-in-us-arkansas-governor-declares-state-of-emergency",
+          "type": "News reporting"
+        }
+      ],
+      "updatedAt": "2026-12-07T06:10:00.000Z",
+      "verificationNote": "Prepared December 7, 2026 using AP reporting supplied to the editor, plus 5NEWS, The Weather Channel and an ANI report citing CNN. The December 6 timing, the preliminary EF3 rating, the state of emergency and the absence of reported deaths are consistent across sources. Injury counts differ by time and source (25 to 30 early, at least 36 later) and are stated as such. The 200-building figure combines damaged and destroyed buildings. The EF rating is preliminary pending a final National Weather Service survey, which was not available. The National Weather Service product link supplied with the original brief was not used because it did not match this event. The AP page itself was not opened directly. This is an independent editorial synthesis, not original reporting."
     }
   ],
   "world": [
@@ -12037,6 +13036,151 @@
       ],
       "updatedAt": "2026-12-04T00:00:00.000Z",
       "verificationNote": "Prepared December 4, 2026 using Associated Press, Al Jazeera, Tasnim and Express Tribune reporting. Summit dates (December 3-4) and the Friday leaders' session are consistent across sources. Economic figures and projections, including the mid-December oil revenue estimate and the 10% smuggling estimate, come from AP-cited experts, not official data. Tasnim is Iranian state-linked media and is used only for the summit's stated agenda. The summit's outcomes were not yet known at the time of writing. This is an independent editorial synthesis, not original reporting."
+    },
+    {
+      "id": 14,
+      "slug": "us-south-africa-g20-summit-2026-florida-exclusion-ramaphosa-barred",
+      "metaTitle": "US South Africa G20 Summit 2026: Ramaphosa Is Shut Out.",
+      "metaDescription": "The Trump administration barred South Africa's president from next week's G20 summit in Florida. See the dispute, the US sanctions and Pretoria's response.",
+      "title": "US Bars South Africa From G20 Summit 2026 in Florida as Trade and Diplomatic Dispute Deepens",
+      "excerpt": "The Trump administration has barred President Cyril Ramaphosa and other South African officials from next week's G20 summit in Florida. Pretoria says it remains a full member and rejects the allegations behind the dispute.",
+      "category": "world",
+      "eyebrow": "World",
+      "newsType": "news",
+      "type": "normal",
+      "date": "07/12/2026",
+      "readTime": "5 min read",
+      "isPublished": "true",
+      "authorSlug": "security-diplomacy-editor",
+      "image": "/images/illustrations/us-south-africa-g20-summit-2026-florida-exclusion-ramaphosa-barred.webp",
+      "imageAlt": "Illustration of Cyril Ramaphosa and Donald Trump seated beside a fireplace as Trump holds up a printed page.",
+      "keywords": [
+        "US South Africa G20 summit 2026",
+        "South Africa barred from G20",
+        "Ramaphosa G20 Florida",
+        "G20 summit Doral",
+        "US South Africa relations",
+        "Trump South Africa dispute",
+        "South Africa HIV funding cut",
+        "US South Africa trade preferences",
+        "G20 membership South Africa",
+        "South Africa land expropriation law"
+      ],
+      "keyTakeaways": [
+        "The Trump administration has barred South African President Cyril Ramaphosa and other government officials from next week's G20 summit in Florida, according to the Associated Press.",
+        "The summit will be held at President Trump's golf club in Doral, near Miami; Trump announced in November 2025 that South Africa would not be invited.",
+        "The dispute stems from U.S. allegations about treatment of South Africa's white minority, which South Africa rejects and experts have called baseless.",
+        "The U.S. has also phased out HIV treatment funding, suspended South Africa's trade-program membership and expelled its ambassador.",
+        "South Africa says it remains a full G20 member and will attend the next summit in the United Kingdom."
+      ],
+      "content": [
+        {
+          "type": "heading",
+          "text": "An empty seat at the G20 table"
+        },
+        {
+          "type": "paragraph",
+          "text": "South Africa will not be at next week's Group of 20 leaders' summit in Florida. The Trump administration has barred President Cyril Ramaphosa and other government officials from attending, the Associated Press reported on December 7, leaving the meeting without the only African country that the AP counts among its members. The summit is being held at Trump's golf club in Doral, near Miami."
+        },
+        {
+          "type": "paragraph",
+          "text": "The move caps a falling-out that the AP says has pushed relations between Washington and Africa's biggest economy to their lowest point since the end of apartheid more than 30 years ago. South Africa insists its seat is not the host's to take away."
+        },
+        {
+          "type": "heading",
+          "text": "How the exclusion came about"
+        },
+        {
+          "type": "paragraph",
+          "text": "The immediate cause traces back to the 2025 G20 summit in Johannesburg, the first held in Africa. The United States boycotted that meeting, with Trump citing South Africa's failure to address alleged discrimination against its white minority. Washington then proposed sending a lower-level embassy official to a ceremony in which the outgoing host hands the G20 presidency to the next one."
+        },
+        {
+          "type": "paragraph",
+          "text": "South Africa refused to have Ramaphosa hand over to what it called a junior official, citing a breach of protocol, and held the handover later at a government building. In a November 2025 social media post, Trump said South Africa would not be invited to the 2026 summit and would lose payments and subsidies, adding that the country was not worthy of membership anywhere, as PBS reported."
+        },
+        {
+          "type": "heading",
+          "text": "The allegations at the center of the dispute"
+        },
+        {
+          "type": "paragraph",
+          "text": "Trump issued an executive order early in his second term accusing the South African government of discriminating against white people, seizing land and encouraging violence against them. The U.S. has also repeated a claim that a genocide is under way against white farmers. The AP called that claim baseless, and experts say violent robberies on farms are a small share of South Africa’s crime problem and affect Black farmers and workers too."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trump has pointed to a South African law that allows expropriation of unused land without compensation in rare cases after compensation efforts fail. According to the AP, the law makes no mention of race and has not been used to take any land. It is being challenged in a South African court."
+        },
+        {
+          "type": "paragraph",
+          "text": "Washington has also objected to South Africa’s case at the International Court of Justice accusing Israel of genocide in Gaza, which Israel denies. Trump has said the case shows South Africa takes aggressive positions toward the United States and its allies, and he has accused Pretoria of backing Hamas and developing close ties with Iran, according to the AP."
+        },
+        {
+          "type": "heading",
+          "text": "What the U.S. has done beyond the invitation"
+        },
+        {
+          "type": "paragraph",
+          "text": "The exclusion follows a series of concrete steps. The AP reported that the U.S. is phasing out more than two decades of funding for South Africa’s HIV treatment program, described as the world’s largest, by early next year. In November it announced the suspension of South Africa’s membership in the top U.S.-Africa free-trade program."
+        },
+        {
+          "type": "paragraph",
+          "text": "South Africa’s ambassador to Washington was expelled last year, and the State Department announced travel bans on any officials involved in what it describes as discrimination against whites and other minorities, although no specific cases have been announced. Trump has also used the refugee program’s 17,500 places this fiscal year to prioritize white South Africans while suspending relocations from most other countries."
+        },
+        {
+          "type": "heading",
+          "text": "Pretoria’s position"
+        },
+        {
+          "type": "paragraph",
+          "text": "South Africa says it is a member of the G20 in its own right, a stance President Ramaphosa set out in November 2025 when he called Trump’s plan regrettable and rooted in misinformation. The government attributes the U.S. criticism to misinformation spread by fringe South African groups that represent white interests, some of which have been given airtime by U.S. conservative commentators."
+        },
+        {
+          "type": "paragraph",
+          "text": "The government has itself faced domestic criticism, including over its failure to provide more protection for farming communities of all races. Pretoria says it will attend the next G20 summit, which is to be held in the United Kingdom. The White House pointed the AP to Trump’s earlier comments on the matter."
+        },
+        {
+          "type": "heading",
+          "text": "What it means for the G20 and for trade"
+        },
+        {
+          "type": "paragraph",
+          "text": "Editorial analysis: the G20 operates by consensus and has no mechanism in its rules for a host to remove a member, so the exclusion is a diplomatic decision, not a change in membership. It does raise questions about how the forum functions when a host treats a summit as a bilateral prerogative. For businesses, the suspension of trade preferences and the end of health funding are likely to matter more in practice than a single missed meeting."
+        },
+        {
+          "type": "heading",
+          "text": "What to watch next"
+        },
+        {
+          "type": "paragraph",
+          "text": "Attention now turns to how other G20 members respond, whether any raise South Africa’s absence at the summit, and whether the U.S. takes further trade or travel measures. Pretoria’s planned participation in the next summit in the United Kingdom will show whether the dispute spreads into the wider group. This article summarizes public reporting."
+        }
+      ],
+      "whyItMatters": "The G20 is the main forum where major economies coordinate on trade and finance, and excluding a member by host decision is highly unusual. The dispute also affects U.S. trade preferences, health aid and diplomatic ties with Africa’s largest economy.",
+      "whatToWatch": "Reactions from other G20 members, any further U.S. trade, aid or travel measures against South Africa, the outcome of South Africa’s court challenge to its land expropriation law, and South Africa’s participation in the next G20 summit in the United Kingdom.",
+      "sources": [
+        {
+          "name": "Associated Press - Why the Trump administration has barred South Africa from the G20 summit in Florida, December 2026",
+          "url": "https://apnews.com/article/south-africa-g20-trump-united-states-53506d08b9c0f1f7cb14b89489b1de43",
+          "type": "Independent source"
+        },
+        {
+          "name": "The Tribune (AP syndication) - Why Trump administration has barred South Africa from G20 summit in Florida",
+          "url": "https://www.tribuneindia.com/news/world/why-trump-administration-has-barred-south-africa-from-g20-summit-in-florida",
+          "type": "Independent source"
+        },
+        {
+          "name": "PBS NewsHour - Trump says he's barring South Africa from participating in next year's G20 summit, November 2025",
+          "url": "https://www.pbs.org/newshour/politics/trump-says-hes-barring-south-africa-from-participating-in-next-years-g20-summit",
+          "type": "Background reporting"
+        },
+        {
+          "name": "allAfrica (South African government statement) - President notes US counterpart's attempt to ban SA from G20, November 27, 2025",
+          "url": "https://allafrica.com/stories/202511270095.html",
+          "type": "Government statement via news distributor"
+        }
+      ],
+      "updatedAt": "2026-12-07T06:25:00.000Z",
+      "verificationNote": "Prepared December 7, 2026 using Associated Press reporting (including syndicated copies), PBS NewsHour and a South African government statement carried by allAfrica. The exclusion, the Doral venue and South Africa's position are consistent across sources. The summit date is described only as 'next week' because it was not confirmed in the sources reviewed. The U.S. allegations are attributed to the Trump administration, and the AP's description of them as baseless is attributed to the AP. The trade program is not named in the AP text, so it is described generically. The Washington Post link supplied with the original brief was not opened. This is an independent editorial synthesis, not original reporting."
     }
   ],
   "investigation": [
@@ -13363,6 +14507,147 @@
       ],
       "updatedAt": "2026-12-03T00:00:00.000Z",
       "verificationNote": "Based on the Justice Department announcement and independent news reports. The allegations are unproven, an indictment is not evidence of guilt, and the defendant is presumed innocent."
+    },
+    {
+      "id": 13,
+      "slug": "us-labor-department-h-1b-perm-visa-fraud-audit-inspector-general",
+      "metaTitle": "US H-1B Visa Fraud Investigation 2026: DOL Audit Begins",
+      "metaDescription": "The Labor Department's inspector general began an audit of the H-1B and PERM programs to test whether U.S. workers compete fairly. See what we know so far.",
+      "title": "US H-1B Visa Fraud Investigation 2026: Labor Department Inspector General Opens Audit of H-1B and PERM Programs",
+      "excerpt": "The Labor Department's Office of Inspector General announced an audit of the H-1B and PERM programs on December 4, examining whether American workers can compete fairly for jobs certified for foreign workers. It builds on an investigation opened in July. No wrongdoing has been proven.",
+      "category": "investigation",
+      "eyebrow": "Investigation",
+      "newsType": "news",
+      "type": "normal",
+      "date": "07/12/2026",
+      "readTime": "5 min read",
+      "isPublished": true,
+      "authorSlug": "sources-standards-editor",
+      "image": "/images/illustrations/us-labor-department-h-1b-perm-visa-fraud-audit-inspector-general.webp",
+      "imageAlt": "Illustration of a U.S. passport, dollar bills, and a label reading H-1B Visa above the New York City skyline, with an American flag in the background.",
+      "keywords": [
+        "US H-1B visa fraud investigation 2026",
+        "H-1B PERM audit",
+        "Labor Department inspector general audit",
+        "PERM labor certification",
+        "H-1B visa fraud",
+        "DOL OIG audit",
+        "Anthony D'Esposito inspector general",
+        "foreign labor visa audit",
+        "H-1B employer compliance",
+        "Indian nationals H-1B"
+      ],
+      "keyTakeaways": [
+        "The Labor Department's Office of Inspector General announced on December 4, 2026, that it has launched an audit of the H-1B and PERM programs.",
+        "The audit will examine whether U.S. workers have been able to compete fairly for PERM job vacancies the department certified for foreign workers holding H-1B visas.",
+        "The office says the audit supports an investigation into H-1B and PERM visa fraud that it opened in July 2026.",
+        "An audit is a review of processes and records; it is not a finding that any employer or worker broke the law."
+      ],
+      "quote": "An audit examines how a program works; it does not by itself show that anyone broke the law.",
+      "content": [
+        {
+          "type": "heading",
+          "text": "A new audit joins a months-old investigation"
+        },
+        {
+          "type": "paragraph",
+          "text": "The U.S. Department of Labor's Office of Inspector General (OIG) has opened an audit of two of the main routes by which American employers hire foreign professionals: the H-1B visa program and the Permanent Labor Certification, or PERM, process. The office announced the audit on Friday, December 4, saying it will look at whether U.S. workers have been able to compete fairly for jobs that employers sought to fill with foreign workers."
+        },
+        {
+          "type": "paragraph",
+          "text": "The announcement ties the audit to an investigation the office launched in July 2026 into H-1B and PERM visa fraud. Inspector General Anthony P. D'Esposito said the audit will fuel those ongoing investigations. No employer has been publicly accused of wrongdoing as part of this announcement."
+        },
+        {
+          "type": "heading",
+          "text": "What the audit will examine"
+        },
+        {
+          "type": "paragraph",
+          "text": "According to a summary of the announcement, the audit will evaluate the H-1B and PERM programs within the Employment and Training Administration's Office of Foreign Labor Certification. Its focus is whether U.S. workers had a fair chance at PERM vacancies that the department certified for foreign workers who hold H-1B visas."
+        },
+        {
+          "type": "paragraph",
+          "text": "D'Esposito said the work will look at who is applying, who is receiving visas and who is gaming the system. Particle News reported that auditors will review documents and records and also assess how the department coordinates with other agencies, and that the audit will complement investigative work that includes subpoenas and search warrants. That additional detail comes from secondary reporting and was not independently confirmed."
+        },
+        {
+          "type": "heading",
+          "text": "How H-1B and PERM fit together"
+        },
+        {
+          "type": "paragraph",
+          "text": "The two programs are related but distinct. The H-1B is a temporary work visa that lets U.S. employers hire foreign workers in specialized occupations. PERM is the mandatory labor certification employers generally must complete before sponsoring a foreign national for an employment-based green card."
+        },
+        {
+          "type": "paragraph",
+          "text": "To qualify for PERM, companies must show that qualified U.S. workers are not available for the position and that hiring the foreign worker will not harm the wages or working conditions of Americans in similar roles. That recruitment step is where the audit is expected to concentrate, according to Education Bytes."
+        },
+        {
+          "type": "heading",
+          "text": "The inspector general's message"
+        },
+        {
+          "type": "paragraph",
+          "text": "D'Esposito framed the effort in strong terms. In a statement, he said skilled Americans have for too long been put last and that the audit will expose every part of the process where foreign labor has been given an unfair advantage. He added that those responsible will face justice and that the days of rubber-stamping certifications that displace U.S. workers are over."
+        },
+        {
+          "type": "paragraph",
+          "text": "He also linked the effort to the Trump administration's fraud crackdown, saying the OIG is using both investigators and auditors in a whole-of-agency approach, alongside the White House Task Force to Eliminate Fraud. These are the inspector general's characterizations. The audit itself has not yet produced findings."
+        },
+        {
+          "type": "heading",
+          "text": "Background: a long-running concern about foreign labor programs"
+        },
+        {
+          "type": "paragraph",
+          "text": "Scrutiny of these programs is not new. A September 2020 OIG report said prior investigations had shown that foreign labor programs are susceptible to fraud and abuse, and it recommended that the department improve how it debars violators and select applications for audit using risk-based methods. D'Esposito, who was confirmed by the Senate in December 2025 and sworn in on January 5, 2026, now leads an office that has made the issue a priority."
+        },
+        {
+          "type": "heading",
+          "text": "Why Indian nationals and employers are watching"
+        },
+        {
+          "type": "paragraph",
+          "text": "PTI and other outlets noted that Indian nationals are among the largest beneficiaries of the H-1B program, so any tightening of oversight could add uncertainty for workers and the companies that sponsor them. Employers that use the programs, as well as the immigration lawyers who advise them, may face more questions about how they advertise jobs and document recruitment."
+        },
+        {
+          "type": "paragraph",
+          "text": "Editorial analysis: an audit can take a long time and its results often come as a public report with recommendations to the agency, not as charges against individual employers. Criminal cases, if any, would come from the separate investigation. Readers should avoid assuming that the audit means widespread fraud has been found."
+        },
+        {
+          "type": "heading",
+          "text": "What to watch next"
+        },
+        {
+          "type": "paragraph",
+          "text": "The sources reviewed did not give a timeline for the audit or say how many employers or applications it will cover. Watch for a published audit report, any enforcement actions arising from the July investigation, and further changes to PERM procedures. Particle News reported that the audit runs in parallel with a proposed Labor Department PERM rule published in November, which has not been independently confirmed for this article. This article summarizes public reporting."
+        }
+      ],
+      "whyItMatters": "The H-1B and PERM programs affect hiring decisions at thousands of U.S. employers and the immigration paths of many foreign professionals. An audit by the Labor Department's watchdog signals closer review of how employers recruit and certify jobs, which could change compliance expectations.",
+      "whatToWatch": "A published OIG audit report and its scope, enforcement actions linked to the July investigation, any proposed or final changes to PERM rules, and responses from employers and immigration groups.",
+      "sources": [
+        {
+          "name": "Deccan Herald - US launches 'aggressive foreign labour visa fraud audit' of H-1B, PERM programmes",
+          "url": "https://www.deccanherald.com/world/us/us-launches-aggressive-foreign-labour-visa-fraud-audit-of-h-1b-perm-programmes-4243672",
+          "type": "Independent news report"
+        },
+        {
+          "name": "Outlook India (PTI) - US Launches H-1B And PERM Audit Amid Fraud Probe; Indian Nationals In Focus",
+          "url": "https://www.outlookindia.com/national/us-launches-h-1b-and-perm-audit-amid-fraud-probe-indian-nationals-in-focus",
+          "type": "Independent news report"
+        },
+        {
+          "name": "Education Bytes - US Launches H-1B, PERM Audit To Examine Impact On American Workers",
+          "url": "https://educationbytes.in/us-launches-h-1b-perm-audit-to-examine-impact-on-american-workers/",
+          "type": "Independent news report"
+        },
+        {
+          "name": "U.S. Department of Labor Office of Inspector General - Biography of Inspector General Anthony D'Esposito",
+          "url": "https://www.oig.dol.gov/igbio.htm",
+          "type": "Official source"
+        }
+      ],
+      "updatedAt": "2026-12-07T06:40:00.000Z",
+      "verificationNote": "Prepared December 7, 2026. The December 4 announcement, the audit's focus and the inspector general's statements were cross-checked across Deccan Herald, PTI via Outlook India and Education Bytes. The OIG press release itself was not opened directly. The inspector general's tenure dates come from the OIG website. The 2020 OIG report is cited from the OIG's published summary. Details on subpoenas, search warrants and a proposed PERM rule come from Particle News and are not independently confirmed. An audit is not a finding of fraud, and no employer has been publicly accused. This is an independent editorial synthesis, not original reporting."
     }
   ]
 }
