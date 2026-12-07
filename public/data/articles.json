@@ -2127,7 +2127,7 @@
       "updatedAt": "2026-12-04T00:00:00.000Z",
       "verificationNote": "The article text is reproduced from the supplied client copy; the reference document is the History of Banco Caracas, 1890–2002 PDF."
     },
-    {
+     {
       "id": 19,
       "slug": "lg-energy-solution-cyberattack-halts-global-battery-production",
       "metaTitle": "LG Energy Solution Cyberattack Halts Battery Production",
@@ -2161,7 +2161,6 @@
         "The company supplies automakers including Tesla and General Motors and has not announced a restart date.",
         "The cause, the type of attack and any data exposure have not been publicly confirmed."
       ],
-      "quote": "LG Energy Solution has told investors it will restart production in phases, but it has not set a date.",
       "content": [
         {
           "type": "paragraph",
@@ -2189,11 +2188,11 @@
         },
         {
           "type": "paragraph",
-          "text": "LG Energy Solution reported revenue of 23.6 trillion won, about $17.9 billion, last year. The Associated Press reported that the facilities affected by the cyberattack accounted for nearly a third of that total."
+          "text": "The filing was reported as showing 23.67 trillion won in consolidated revenue for 2025. Its production-suspension revenue figure was about 7.66 trillion won, equivalent to 32.4% of that consolidated total, according to reporting by The Korea Herald."
         },
         {
           "type": "paragraph",
-          "text": "The company has since cautioned that the figure is based on the revenue of its South Korean entity, including production and sales from the Ochang plants, according to a report by ANI citing The Korea Herald. It does not represent revenue from all of its global production facilities. The distinction suggests the percentage is best read as a rough indication of scale rather than a measure of lost output."
+          "text": "That figure reflects the South Korean legal entity, including production and sales from the Ochang plants. It does not measure revenue from every suspended factory worldwide or establish the amount of lost revenue. The company was still assessing the financial impact as of December 7."
         },
         {
           "type": "paragraph",
@@ -2233,7 +2232,7 @@
         },
         {
           "type": "paragraph",
-          "text": "The company says it will restart plants in stages once each site passes safety inspections, and that it will announce a specific schedule when one is finalized. Until then, no timeline has been confirmed."
+          "text": "According to the December 7 regulatory disclosure, as reproduced from DART and reported by Korean news outlets, LG Energy Solution plans to restart operations in stages after security verification and facility safety checks. It had not set a restart date at the time of the disclosure."
         },
         {
           "type": "paragraph",
@@ -2247,6 +2246,26 @@
       "whyItMatters": "A company that supplies batteries to Tesla and General Motors has paused every factory, and its restart date is unknown, which puts pressure on the EV supply chain.",
       "whatToWatch": "Watch for a confirmed restart schedule, details on the type of attack and any data exposure, and any comment from affected automakers or regulators.",
       "sources": [
+        {
+          "name": "LG Energy Solution - Production suspension disclosure, December 7, 2026 (DART receipt 20261207800244; original link identified, direct access not verified)",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800244",
+          "type": "Primary filing link — direct access pending"
+        },
+        {
+          "name": "LG Energy Solution - December 7 production suspension disclosure reproduced from DART (AWAKEPLUS)",
+          "url": "https://www.awakeplus.co.kr/data/view/20261207800244",
+          "type": "Reproduced regulatory filing"
+        },
+        {
+          "name": "Reuters via Moneycontrol - LG Energy Solution shuts all plants globally after cyberattack, December 7, 2026",
+          "url": "https://www.moneycontrol.com/news/business/tesla-hyundai-battery-supplier-lg-energy-solution-shuts-all-plants-globally-after-cyberattack-14097347.html",
+          "type": "Independent news report (Reuters syndication)"
+        },
+        {
+          "name": "The Korea Herald - LG Energy Solution suspends global production following cyberattack, December 7, 2026",
+          "url": "https://m.koreaherald.com/article/10961127",
+          "type": "Reporting on regulatory disclosure"
+        },
         {
           "name": "South Korean battery maker LG Energy Solution shuts down global production following a cyberattack (The Associated Press)",
           "url": "https://apnews.com/article/korea-lg-battery-cyberattack-hack-ec86433b2652a0286e93b670fc0fda2b"
@@ -2264,8 +2283,9 @@
           "url": "https://tribuneindia.com/news/business/lg-energy-solution-suspends-global-production-after-cyberattack-assesses-business-impact"
         }
       ],
-      "updatedAt": "2026-12-07T00:00:00.000Z",
-      "verificationNote": "Facts were cross-checked on December 7, 2026 against Associated Press and Bloomberg reporting and Korean business coverage. The company’s regulatory filing was not reviewed directly. The attack type, cause and any data exposure are unconfirmed."
+      "updatedAt": "2026-12-07T07:34:47Z",
+      "verificationNote": "The December 7 production suspension disclosure (DART receipt 20261207800244) was identified and its details checked against a reproduced filing, Reuters reporting carried by Moneycontrol, and The Korea Herald. The original DART page could not be retrieved directly. The company had not set a restart date. The 32.4% revenue figure relates to its South Korean entity, not its entire global production network or confirmed losses. The attack method, cause, data exposure and customer disruption remain unconfirmed. Final editorial review remains pending.",
+      "editorialReviewRequired": true
     }
   ],
   "economy": [
@@ -3092,7 +3112,7 @@
       "metaTitle": "US November Jobs Report: Payrolls Fall 6,000, Rate 4.0%",
       "metaDescription": "The US November jobs report shows employers cut 6,000 jobs while unemployment fell to 4%. See wage growth, revisions and what it means for Fed rate policy.",
       "title": "US November Jobs Report: Employers Cut 6,000 Jobs, Yet Unemployment Falls to 4% as the Labor Force Shrinks",
-      "excerpt": "Payrolls unexpectedly fell by 6,000 in November and earlier months were revised down by 78,000, but unemployment dropped to 4% as 178,000 people left the labor force. Wage growth slowed to 3%.",
+      "excerpt": "Payrolls unexpectedly fell by 6,000 in November and earlier months were revised down by 78,000, but unemployment dropped to 4% as the labor force contracted by a net 178,000. Wage growth slowed to 3%.",
       "category": "economy",
       "categoryName": "Economy",
       "eyebrow": "US Labor Market & Employment",
@@ -3119,9 +3139,9 @@
       "keyTakeaways": [
         "US employers cut 6,000 jobs in November, well short of the roughly 90,000 gain economists expected.",
         "Revisions lowered September and October payrolls by a combined 78,000 jobs.",
-        "The unemployment rate fell to 4%, the lowest since January 2025, as 178,000 people left the workforce.",
+        "The unemployment rate was 4.0%, down from 4.1% in October, while the labor force contracted by a net 178,000. The BLS described the monthly rate change as small.",
         "Hourly wages rose 3% from a year earlier, the smallest gain in almost six years.",
-        "The Federal Reserve is widely expected to raise interest rates by a quarter point next week."
+        "Ahead of the December 8–9 Federal Reserve meeting, forecasters widely expect a quarter-point rate increase on December 9; the outcome is not yet known."
       ],
       "quote": "The labor market is not the risk. Inflation is the risk.",
       "quoteAuthor": "Olu Sonola, head of U.S. economic research, Fitch Ratings",
@@ -3138,11 +3158,11 @@
         },
         {
           "type": "paragraph",
-          "text": "The two headline numbers point in opposite directions because they come from different surveys. Payroll totals are drawn from a survey of employers, while the unemployment rate comes from a separate survey of households. In November, the household survey showed 178,000 people dropping out of the labor force. Fewer people looking for work meant fewer people counted as unemployed, even as employers added no net positions."
+          "text": "The headline measures come from different surveys: employers report payroll jobs, while households supply the employment and unemployment estimates. The BLS household data show a net labor force decrease of 178,000, a gain of 22,000 in household employment and a decrease of 200,000 in unemployment. The jobless rate edged from 4.1% in October to 4.0% in November; the BLS described the monthly change as small."
         },
         {
           "type": "paragraph",
-          "text": "Fox Business reported that private employers added 6,000 jobs, so the monthly decline came from the public sector, where government agencies cut about 12,000 positions. The revisions lowered September to a gain of 3,000 from 60,000 and October to 144,000 from 165,000, according to the same report."
+          "text": "The BLS revised September payroll growth from 60,000 to 3,000 and October growth from 165,000 to 144,000. Together, the revisions reduced previously reported gains by 78,000. Fox Business reported that private payrolls increased by 6,000 while government payrolls fell by about 12,000 in November."
         },
         {
           "type": "heading",
@@ -3166,7 +3186,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Fortune, citing Capital Economics, reported that the labor force shrank by 178,000 in November, more than offsetting a 22,000 gain in household employment. That arithmetic explains how unemployment can fall in a month when payrolls do not rise."
+          "text": "Fortune, citing Capital Economics, highlighted the decline in the labor force. The BLS household summary table independently confirms the net decrease of 178,000 and the increase of 22,000 in household employment. These estimates help explain why the unemployment rate can edge lower even as the separate payroll survey reports a small decline."
         },
         {
           "type": "paragraph",
@@ -3186,7 +3206,7 @@
         },
         {
           "type": "paragraph",
-          "text": "The report is the last major economic data release before the Federal Reserve meets next week. Policymakers are widely expected to raise their benchmark rate by a quarter point, to about 4.1%. Inflation remains above the Fed’s 2% target and has been worsening even as gasoline prices retreat, according to AP."
+          "text": "The jobs report is a major economic release ahead of the Federal Reserve’s December 8–9 meeting. The Fed’s official calendar schedules the decision for December 9 at 2 p.m. ET. Forecasters widely expect a quarter-point rate increase, to a target range of 4.00%–4.25%. Inflation remains above the Fed’s 2% target and has been worsening even as gasoline prices retreat, according to AP. The decision has not yet been announced."
         },
         {
           "type": "paragraph",
@@ -3210,15 +3230,30 @@
         },
         {
           "type": "paragraph",
-          "text": "The Fed’s decision next week will show how policymakers weigh sticky inflation against a labor market that has lost momentum. Weekly jobless claims, which fell to 181,000 earlier this week but were distorted by the Thanksgiving holiday, will offer a cleaner read in coming reports. The monthly employment report for December is expected in early January, and economists will be watching whether the November revisions and the shrinking labor force continue."
+          "text": "The Federal Reserve’s December 9 decision will show how policymakers weigh persistent inflation against a labor market that has lost momentum. The Labor Department’s December 3 release put initial jobless claims at 181,000 for the week ending November 28; Thanksgiving can complicate the interpretation of weekly claims. The next monthly employment report, covering December, is scheduled for January 8, 2027, at 8:30 a.m. ET, according to the BLS."
         }
       ],
       "whyItMatters": "The November report shows hiring has stalled even as unemployment falls, because a shrinking labor force is masking weak job creation. Slower wage growth and heavy revisions complicate the outlook for workers, the Federal Reserve and borrowing costs.",
-      "whatToWatch": "The Federal Reserve’s rate decision next week, upcoming weekly jobless claims, further revisions to October and November payrolls, wage growth, and the December jobs report in early January.",
+      "whatToWatch": "The Federal Reserve’s December 9 rate decision, upcoming weekly jobless claims, further payroll revisions, wage growth, and the December employment report scheduled for January 8, 2027.",
       "sources": [
         {
-          "name": "US Bureau of Labor Statistics - The Employment Situation, November 2026",
-          "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+          "name": "U.S. Bureau of Labor Statistics - The Employment Situation, November 2026, released December 4 (archived release USDL-26-1747)",
+          "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+          "type": "Primary data source"
+        },
+        {
+          "name": "Federal Reserve - FOMC meeting calendar",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+          "type": "Official meeting schedule"
+        },
+        {
+          "name": "Federal Reserve - December 2026 calendar and release times",
+          "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+          "type": "Official release schedule"
+        },
+        {
+          "name": "U.S. Department of Labor - Unemployment insurance weekly claims, December 3, 2026",
+          "url": "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261749.pdf",
           "type": "Primary data source"
         },
         {
@@ -3237,8 +3272,8 @@
           "type": "Labor force analysis"
         }
       ],
-      "updatedAt": "2026-12-07T05:00:00.000Z",
-      "verificationNote": "The figures were cross-checked on December 7, 2026 against Associated Press, Fox Business and Fortune reporting, which agree on the 6,000-job decline, the 4% unemployment rate and the 78,000 downward revision. The BLS release itself was not opened directly. Consensus forecasts differ by source (about 86,000 to 90,000). The Fed outlook and the 2027 job-growth projection are forecasts, not confirmed data. Final editorial review remains pending.",
+      "updatedAt": "2026-12-07T07:34:47Z",
+      "verificationNote": "The original BLS release dated December 4, 2026 (USDL-26-1747) was checked on December 7. It reports a 6,000 decline in November payrolls, a 4.0% unemployment rate, 3.0% year-over-year hourly earnings growth, and combined downward revisions of 78,000 to September and October payrolls. Revised gains were 3,000 and 144,000, respectively. Household data show a net 178,000 labor force decrease. The December 3 Labor Department claims release and the Fed’s official December 8–9 meeting schedule were also checked. Forecasts and other secondary-source claims remain subject to review. Final editorial review remains pending.",
       "editorialReviewRequired": true
     }
   ],
@@ -4717,7 +4752,7 @@
       "updatedAt": "2026-12-04T05:24:00.000Z",
       "verificationNote": "Prepared December 4, 2026. Freddie Mac rates were checked against its December 3 release; mortgage application figures come from HousingWire's reporting of Mortgage Bankers Association data. Payment figures are BusinessStandard.org calculations for principal and interest on a hypothetical $400,000 loan. This is an independent editorial synthesis, not original reporting or financial advice."
     },
-    {
+     {
       "id": 16,
       "slug": "federal-reserve-december-2026-interest-rate-decision-hike-expected-trump-cut-demand",
       "metaTitle": "Fed December 2026 Interest Rate Decision: Hike Expected",
@@ -4768,7 +4803,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Fed policymakers meet December 8 and 9, and the statement is due at 2 p.m. Eastern on Wednesday, followed by a news conference with Chair Kevin Warsh. The Associated Press reported that futures prices point to a hike as a near-certainty. It would be the central bank’s second increase this year. The Washington Post reported that the Fed left rates unchanged at Warsh’s first two meetings, in June and July, and raised them in September."
+          "text": "The Federal Open Market Committee is scheduled to meet December 8–9, 2026. The Federal Reserve’s official December calendar lists the policy announcement for December 9 at 2:00 p.m. ET and the press conference for 2:30 p.m. ET. Associated Press reporting describes a rate increase as strongly expected in futures markets. It would be the central bank’s second increase this year. The Washington Post reported that the Fed left rates unchanged at Warsh’s first two meetings, in June and July, and raised them in September. These expectations do not establish the actual outcome."
         },
         {
           "type": "paragraph",
@@ -4827,6 +4862,16 @@
       "whatToWatch": "The Fed’s December 9 decision and statement, Chair Warsh’s news conference, any dissenting votes, guidance on 2027 rate moves, Treasury yields, mortgage rates and the next inflation reports.",
       "sources": [
         {
+          "name": "Federal Reserve - FOMC meeting calendars and information",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+          "type": "Official meeting schedule"
+        },
+        {
+          "name": "Federal Reserve - December 2026 calendar, statement and press conference times",
+          "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+          "type": "Official release schedule"
+        },
+        {
           "name": "Associated Press - FACT FOCUS: Trump claims there ‘is no real inflation,’ demands Fed cut rates, December 7, 2026",
           "url": "https://apnews.com/article/trump-inflation-interest-rates-federal-reserve-29ea3eae4c0dab38b104037000be9990",
           "type": "Economic reporting"
@@ -4840,15 +4885,11 @@
           "name": "Al Jazeera - Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting, December 6, 2026",
           "url": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting",
           "type": "Meeting schedule and market expectations"
-        },
-        {
-          "name": "Federal Reserve - Board of Governors news and events, December 2026",
-          "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
-          "type": "Primary regulatory source"
         }
       ],
-      "updatedAt": "2026-12-07T05:15:00.000Z",
-      "verificationNote": "Prepared December 7, 2026. The December 6 Trump post, the December 9 decision date, the near-certain market expectation of a quarter-point hike and the October core inflation reading of 3.3% were cross-checked against Associated Press, Washington Post and Al Jazeera reporting. The target range of 4.00%–4.25% comes from media reports of market expectations. The Federal Reserve calendar page was not opened directly. The rate increase is a forecast, not an announced decision. Mortgage rate and jobs figures are cited from earlier BusinessStandard.org coverage of Freddie Mac and Labor Department releases. This is an independent editorial synthesis, not original reporting or financial advice."
+      "updatedAt": "2026-12-07T07:34:47Z",
+      "verificationNote": "The Federal Reserve’s official FOMC calendar and December 2026 events calendar were checked on December 7. They confirm the December 8–9 meeting, the December 9 policy announcement at 2:00 p.m. ET and the press conference at 2:30 p.m. ET. The expected quarter-point increase to 4.00%–4.25% is a forecast based on reporting and market expectations, not a decision already taken. Other economic and market claims require final editorial review. This is an editorial synthesis, not original reporting or financial advice.",
+      "editorialReviewRequired": true
     }
   ],
   "markets": [
@@ -5688,7 +5729,7 @@
       ],
       "keyTakeaways": [
         "Nasdaq and NYSE Arca began trading U.S. equities 23 hours a day, five days a week, at 9 p.m. ET on Sunday, December 6.",
-        "A one-hour maintenance pause runs from 8 p.m. to 9 p.m. ET, Monday through Thursday, and regular trading hours of 9:30 a.m. to 4 p.m. ET are unchanged.",
+        "Nasdaq’s new overnight hours are 9 p.m.–3:55 a.m. ET; NYSE Arca’s regulatory memo specifies 9 p.m.–4 a.m. ET. Regular trading remains 9:30 a.m.–4 p.m. ET, and the main daily maintenance pause is 8 p.m.–9 p.m. ET.",
         "Overnight trading previously accounted for only about 0.9% of average daily volume, and analysts expect thinner liquidity and wider spreads.",
         "Only members of Nasdaq or NYSE Arca can trade directly overnight, so retail investors must go through a member broker.",
         "Asian exchanges, including Hong Kong and Japan, are examining longer trading hours in response."
@@ -5708,7 +5749,7 @@
         },
         {
           "type": "paragraph",
-          "text": "The new structure adds an overnight session from 9 p.m. to 4 a.m. ET, according to Nasdaq and law firm Morgan Lewis. Pre-market, regular and after-hours sessions follow as before, and trading pauses from 8 p.m. to 9 p.m. ET, Monday through Thursday, for maintenance. The week runs from Sunday at 9 p.m. until 8 p.m. on Friday."
+          "text": "Nasdaq’s December 2026 issuer FAQ specifies an overnight session from 9:00 p.m. to 3:55 a.m. ET, with the existing pre-market session starting at 4:00 a.m. ET. NYSE Arca’s November 10 regulatory memo (RM-26-08), by contrast, sets its overnight session from 9:00 p.m. to 4:00 a.m. ET. The five-minute difference matters when describing the exchange schedules; 23/5 is the broad service window, not a guarantee of uninterrupted trading at every venue. The regular session remains 9:30 a.m.–4:00 p.m. ET. The main daily maintenance pause runs from 8:00 p.m. to 9:00 p.m. ET, Monday through Thursday, with the trading week generally spanning Sunday evening to Friday evening, subject to holidays and exchange rules."
         },
         {
           "type": "paragraph",
@@ -5775,6 +5816,16 @@
       "whatToWatch": "Overnight trading volumes and bid-ask spreads, additional brokers connecting to the overnight session, responses from the Hong Kong and Japanese exchanges, and any SEC or exchange guidance on the new schedule.",
       "sources": [
         {
+          "name": "Nasdaq - 23/5 Trading: Frequently Asked Questions for Issuers, December 2026",
+          "url": "https://www.nasdaq.com/docs/nasdaq-global-trading-hours-faqs-for-issuers",
+          "type": "Official exchange guidance"
+        },
+        {
+          "name": "NYSE Regulation - NYSE Arca RM-26-08: Extended Hours Trading for Equities, November 10, 2026",
+          "url": "https://www.nyse.com/publicdocs/nyse/markets/nyse-arca/rule-interpretations/2026/Extended_Hours_Trading_(Arca_Equities)_(11.10.2026).pdf",
+          "type": "Official exchange regulatory memo"
+        },
+        {
           "name": "Reuters - US stocks begin 23-hour trading in new era for Wall Street, December 7, 2026",
           "url": "https://www.reuters.com/business/us-stocks-step-toward-era-endless-trade-2026-12-06/",
           "type": "Primary news report"
@@ -5795,8 +5846,8 @@
           "type": "Regulatory and schedule detail"
         }
       ],
-      "updatedAt": "2026-12-07T05:30:00.000Z",
-      "verificationNote": "Prepared December 7, 2026. The December 6 launch, the 9 p.m.–8 p.m. ET weekly schedule and the 8 p.m.–9 p.m. maintenance pause were cross-checked against CNBC, Morgan Lewis and Sidley Austin. The SEC approval date for Nasdaq comes from Morgan Lewis. The 0.9% overnight volume figure, the market reaction and the quotations come from the Reuters article text supplied to the editor; the Reuters page itself was not opened directly. SEC and exchange rule filings were not reviewed directly. Market moves are intraday snapshots. This is an independent editorial synthesis, not original reporting or investment advice. Final editorial review remains pending.",
+      "updatedAt": "2026-12-07T07:34:47Z",
+      "verificationNote": "Nasdaq’s December 2026 issuer FAQ and NYSE Arca regulatory memo RM-26-08 were reviewed directly on December 7. Nasdaq specifies 9:00 p.m.–3:55 a.m. ET for its new overnight hours, while NYSE Arca’s rule memo sets 9:00 p.m.–4:00 a.m. ET. The regular session and main maintenance pause are unchanged. SEC approval details and market reaction figures rely on the cited secondary reports and have not all been independently verified. Intraday prices and volumes are time-sensitive. Final editorial review remains pending.",
       "editorialReviewRequired": true
     }
   ],
@@ -13070,7 +13121,7 @@
         "The Trump administration has barred South African President Cyril Ramaphosa and other government officials from next week's G20 summit in Florida, according to the Associated Press.",
         "The summit will be held at President Trump's golf club in Doral, near Miami; Trump announced in November 2025 that South Africa would not be invited.",
         "The dispute stems from U.S. allegations about treatment of South Africa's white minority, which South Africa rejects and experts have called baseless.",
-        "The U.S. has also phased out HIV treatment funding, suspended South Africa's trade-program membership and expelled its ambassador.",
+        "According to the Associated Press, the U.S. is phasing out funding for South Africa's HIV treatment program, with the process expected to conclude in early 2027. Washington has also announced the suspension of South Africa's trade-program membership and expelled its ambassador.",
         "South Africa says it remains a full G20 member and will attend the next summit in the United Kingdom."
       ],
       "content": [
@@ -13120,7 +13171,7 @@
         },
         {
           "type": "paragraph",
-          "text": "The exclusion follows a series of concrete steps. The AP reported that the U.S. is phasing out more than two decades of funding for South Africa’s HIV treatment program, described as the world’s largest, by early next year. In November it announced the suspension of South Africa’s membership in the top U.S.-Africa free-trade program."
+          "text": "The exclusion follows wider policy measures. Associated Press reporting on December 7 says the United States is winding down its longstanding support for South Africa’s HIV treatment program, with completion expected in early 2027. It also reports that Washington announced the suspension of South Africa’s membership in a major U.S.–Africa trade program in November 2026."
         },
         {
           "type": "paragraph",
@@ -13155,13 +13206,18 @@
           "text": "Attention now turns to how other G20 members respond, whether any raise South Africa’s absence at the summit, and whether the U.S. takes further trade or travel measures. Pretoria’s planned participation in the next summit in the United Kingdom will show whether the dispute spreads into the wider group. This article summarizes public reporting."
         }
       ],
-      "whyItMatters": "The G20 is the main forum where major economies coordinate on trade and finance, and excluding a member by host decision is highly unusual. The dispute also affects U.S. trade preferences, health aid and diplomatic ties with Africa’s largest economy.",
+      "whyItMatters": "The G20 is the main forum where major economies coordinate on trade and finance, and excluding a member by host decision is highly unusual. The dispute also affects U.S. trade preferences, the ongoing phase-out of health aid and diplomatic ties with Africa’s largest economy.",
       "whatToWatch": "Reactions from other G20 members, any further U.S. trade, aid or travel measures against South Africa, the outcome of South Africa’s court challenge to its land expropriation law, and South Africa’s participation in the next G20 summit in the United Kingdom.",
       "sources": [
         {
           "name": "Associated Press - Why the Trump administration has barred South Africa from the G20 summit in Florida, December 2026",
-          "url": "https://apnews.com/article/south-africa-g20-trump-united-states-53506d08b9c0f1f7cb14b89489b1de43",
+          "url": "https://apnews.com/article/53506d08b9c0f1f7cb14b89489b1de43",
           "type": "Independent source"
+        },
+        {
+          "name": "Associated Press via The Week - Why Trump administration has barred South Africa from G20 summit in Florida, December 7, 2026",
+          "url": "https://www.theweek.in/wire-updates/international/2026/12/07/why-trump-administration-has-barred-south-africa-from-g20-summit-in-florida.amp.html",
+          "type": "Syndicated Associated Press reporting"
         },
         {
           "name": "The Tribune (AP syndication) - Why Trump administration has barred South Africa from G20 summit in Florida",
@@ -13179,8 +13235,9 @@
           "type": "Government statement via news distributor"
         }
       ],
-      "updatedAt": "2026-12-07T06:25:00.000Z",
-      "verificationNote": "Prepared December 7, 2026 using Associated Press reporting (including syndicated copies), PBS NewsHour and a South African government statement carried by allAfrica. The exclusion, the Doral venue and South Africa's position are consistent across sources. The summit date is described only as 'next week' because it was not confirmed in the sources reviewed. The U.S. allegations are attributed to the Trump administration, and the AP's description of them as baseless is attributed to the AP. The trade program is not named in the AP text, so it is described generically. The Washington Post link supplied with the original brief was not opened. This is an independent editorial synthesis, not original reporting."
+      "updatedAt": "2026-12-07T07:34:47Z",
+      "verificationNote": "The December 7 Associated Press report, including its syndicated text, describes the U.S. HIV treatment funding withdrawal as an ongoing phase-out expected to conclude in early 2027, not a completed withdrawal. The article distinguishes U.S. allegations from South Africa’s response and independent assessments. The trade program is described generically because the cited AP text does not name it. The remaining claims and precise summit schedule require final editorial review.",
+      "editorialReviewRequired": true
     }
   ],
   "investigation": [
@@ -14543,7 +14600,6 @@
         "The office says the audit supports an investigation into H-1B and PERM visa fraud that it opened in July 2026.",
         "An audit is a review of processes and records; it is not a finding that any employer or worker broke the law."
       ],
-      "quote": "An audit examines how a program works; it does not by itself show that anyone broke the law.",
       "content": [
         {
           "type": "heading",
@@ -14555,7 +14611,7 @@
         },
         {
           "type": "paragraph",
-          "text": "The announcement ties the audit to an investigation the office launched in July 2026 into H-1B and PERM visa fraud. Inspector General Anthony P. D'Esposito said the audit will fuel those ongoing investigations. No employer has been publicly accused of wrongdoing as part of this announcement."
+          "text": "The official December 4 release links the audit to the inspector general’s July 2026 investigation into possible fraud in the H-1B and PERM programs. Inspector General Anthony P. D’Esposito said the audit would support that investigative work. The release does not identify an employer as having committed an offense."
         },
         {
           "type": "heading",
@@ -14563,11 +14619,11 @@
         },
         {
           "type": "paragraph",
-          "text": "According to a summary of the announcement, the audit will evaluate the H-1B and PERM programs within the Employment and Training Administration's Office of Foreign Labor Certification. Its focus is whether U.S. workers had a fair chance at PERM vacancies that the department certified for foreign workers who hold H-1B visas."
+          "text": "The Office of Inspector General’s December 4 announcement specifies that the audit covers the H-1B and PERM programs administered by the Office of Foreign Labor Certification within the Employment and Training Administration. It will assess whether U.S. workers had a fair opportunity to compete for positions certified through PERM for foreign workers holding H-1B visas."
         },
         {
           "type": "paragraph",
-          "text": "D'Esposito said the work will look at who is applying, who is receiving visas and who is gaming the system. Particle News reported that auditors will review documents and records and also assess how the department coordinates with other agencies, and that the audit will complement investigative work that includes subpoenas and search warrants. That additional detail comes from secondary reporting and was not independently confirmed."
+          "text": "D’Esposito said the watchdog would scrutinize applications and visa recipients to identify possible abuse. The announcement confirms that investigators and auditors are working in parallel, but it does not provide a detailed audit methodology, a list of targeted employers or a completion date."
         },
         {
           "type": "heading",
@@ -14611,7 +14667,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Editorial analysis: an audit can take a long time and its results often come as a public report with recommendations to the agency, not as charges against individual employers. Criminal cases, if any, would come from the separate investigation. Readers should avoid assuming that the audit means widespread fraud has been found."
+          "text": "Editorial analysis: an audit assesses how a program operates and does not establish that anyone has broken the law. Its results may lead to recommendations for the agency; any criminal allegations would require separate investigation and supporting evidence. No audit findings were announced in the December 4 release."
         },
         {
           "type": "heading",
@@ -14619,12 +14675,17 @@
         },
         {
           "type": "paragraph",
-          "text": "The sources reviewed did not give a timeline for the audit or say how many employers or applications it will cover. Watch for a published audit report, any enforcement actions arising from the July investigation, and further changes to PERM procedures. Particle News reported that the audit runs in parallel with a proposed Labor Department PERM rule published in November, which has not been independently confirmed for this article. This article summarizes public reporting."
+          "text": "The December 4 release does not specify a completion date, the number of applications to be examined or the employers within scope. Watch for the audit’s published results, any separately announced enforcement actions arising from the July investigation, and further official guidance on PERM procedures. This article summarizes public reporting."
         }
       ],
       "whyItMatters": "The H-1B and PERM programs affect hiring decisions at thousands of U.S. employers and the immigration paths of many foreign professionals. An audit by the Labor Department's watchdog signals closer review of how employers recruit and certify jobs, which could change compliance expectations.",
       "whatToWatch": "A published OIG audit report and its scope, enforcement actions linked to the July investigation, any proposed or final changes to PERM rules, and responses from employers and immigration groups.",
       "sources": [
+        {
+          "name": "U.S. Department of Labor, Office of Inspector General - DOL OIG Launches Aggressive Foreign Labor Visa Fraud Audit—Targeting H-1B and PERM Applications, December 4, 2026",
+          "url": "https://www.oig.dol.gov/public/Press%20Releases/OIG-Press-Release-120426.htm",
+          "type": "Primary official announcement"
+        },
         {
           "name": "Deccan Herald - US launches 'aggressive foreign labour visa fraud audit' of H-1B, PERM programmes",
           "url": "https://www.deccanherald.com/world/us/us-launches-aggressive-foreign-labour-visa-fraud-audit-of-h-1b-perm-programmes-4243672",
@@ -14646,8 +14707,9 @@
           "type": "Official source"
         }
       ],
-      "updatedAt": "2026-12-07T06:40:00.000Z",
-      "verificationNote": "Prepared December 7, 2026. The December 4 announcement, the audit's focus and the inspector general's statements were cross-checked across Deccan Herald, PTI via Outlook India and Education Bytes. The OIG press release itself was not opened directly. The inspector general's tenure dates come from the OIG website. The 2020 OIG report is cited from the OIG's published summary. Details on subpoenas, search warrants and a proposed PERM rule come from Particle News and are not independently confirmed. An audit is not a finding of fraud, and no employer has been publicly accused. This is an independent editorial synthesis, not original reporting."
+      "updatedAt": "2026-12-07T07:34:47Z",
+      "verificationNote": "The original December 4, 2026 DOL Office of Inspector General announcement was reviewed directly on December 7. It confirms the new audit’s focus on fair competition for PERM vacancies certified for H-1B workers and its connection to the July 2026 fraud investigation. The inspector general’s comments are attributed to the official release. The announcement does not establish fraud, name an employer as guilty, or specify the audit’s completion date. Remaining historical and secondary-source claims require final editorial review. This is an independent editorial synthesis, not original reporting.",
+      "editorialReviewRequired": true
     }
   ]
 }
