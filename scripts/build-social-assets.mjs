@@ -6,19 +6,17 @@ const base = new URL("../public/images/businessstandard-social-base.png", import
 const cards = {
   home: ["BUSINESS STANDARD", "Independent news for an informed America"],
   about: ["ABOUT BUSINESS STANDARD", "Evidence, context and visible corrections"],
-  world: ["WORLD", "Global events, explained for U.S. readers"],
-  "u.s": ["U.S.", "The decisions shaping American life"],
-  business: ["BUSINESS", "Companies, workers and the real economy"],
-  finance: ["FINANCE", "Markets, money and economic policy"],
-  technology: ["TECHNOLOGY", "Innovation, power and accountability"],
-  politics: ["POLITICS", "Policy, elections and public institutions"],
-  economy: ["ECONOMY", "Growth, employment, inflation and trade"],
+  business: ["COMPANIES & BUSINESS", "Companies, industries and business developments"],
+  finance: ["BANKING & FINANCE", "Banks, lenders and financial services"],
+  technology: ["TECHNOLOGY & AI", "Innovation, power and accountability"],
+  economy: ["ECONOMY & PUBLIC POLICY", "Growth, jobs, inflation, trade and policy"],
   markets: ["MARKETS", "Equities, bonds, currencies and commodities"],
-  investigation: ["INVESTIGATION", "Documents, oversight and public accountability"],
+  investigation: ["INVESTIGATIONS", "Documents, oversight and public accountability"],
 };
 
 await mkdir(new URL("../public/og/", import.meta.url), { recursive: true });
-for (const [slug, [title, deck]] of Object.entries(cards)) {
+for (const [slug, [rawTitle, deck]] of Object.entries(cards)) {
+  const title = rawTitle.replace(/&/g, "&amp;");
   const overlay = Buffer.from(`<svg width="1200" height="630" xmlns="http://www.w3.org/2000/svg">
     <rect width="1200" height="630" fill="rgba(8,22,36,.18)"/>
     <rect x="74" y="70" width="9" height="490" fill="#8d1f2d"/>

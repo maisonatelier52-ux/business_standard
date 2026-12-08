@@ -1,0 +1,122 @@
+{
+ "justice-department-seeks-supreme-court-action-on-mail-ballots": {
+  "excerpt": "On Sept. 3 the Justice Department asked the Supreme Court to let the Postal Service enforce new mail-ballot rules while litigation continues, with ballots about to go out in many states.",
+  "metaDescription": "The Justice Department asked the Supreme Court on Sept. 3 to let USPS enforce new mail-ballot rules before the midterms. What the request seeks and why it matters.",
+  "keyTakeaways": [
+   "The Justice Department filed an emergency application on Thursday, Sept. 3, in USPS v. California, No. 26A297.",
+   "It asks the Court to lift a Boston judge's order blocking the Postal Service rule and for an immediate administrative stay.",
+   "Justice Ketanji Brown Jackson set a Sept. 9 deadline for the challengers' response."
+  ],
+  "whyItMatters": "The Supreme Court's decision will determine whether new federal gatekeeping rules for mail ballots apply in the November midterms, when nearly a third of voters used mail in 2024.",
+  "whatToWatch": "The Sept. 9 response, any administrative stay, a ruling from the full Court, and how states that are mailing ballots adjust.",
+  "content": [
+   {
+    "type": "heading",
+    "text": "What the Justice Department asked for"
+   },
+   {
+    "type": "paragraph",
+    "text": "On Thursday, Sept. 3, 2026, the Justice Department filed an emergency application at the Supreme Court. Bloomberg Law reported that it seeks to lift a Boston federal judge's order blocking the Postal Service from mandating changes to how it handles election mail for the midterms. The government also asked for an immediate administrative stay that would lift the block while the justices decide whether to let the Postal Service enforce the rules during the legal fight."
+   },
+   {
+    "type": "paragraph",
+    "text": "The case is U.S. Postal Service v. California, No. 26A297. SCOTUSblog reported that Justice Ketanji Brown Jackson, who handles emergency matters from Massachusetts, directed the challengers to file a response by 4 p.m. EDT on Wednesday, Sept. 9."
+   },
+   {
+    "type": "heading",
+    "text": "The order and rule behind the dispute"
+   },
+   {
+    "type": "paragraph",
+    "text": "President Donald Trump signed Executive Order 14399 in March 2026. AP reported that it directs federal agencies to build a state citizenship list of eligible voters and to deliver mail ballots only to people on that list. The Postal Service then issued a final rule on Aug. 26 under which states must submit lists of eligible mail voters through an online portal for their ballots to move through the mail, according to CP24."
+   },
+   {
+    "type": "paragraph",
+    "text": "Under the rule, the Postal Service said ballot mailings that do not comply will not be accepted and will be returned, as CBS reported separately. The Justice Department argues the Postal Service has broad authority to change mail protocols and that the rule is plainly constitutional, in the words of Solicitor General D. John Sauer quoted by SCOTUSblog."
+   },
+   {
+    "type": "heading",
+    "text": "The challengers' position"
+   },
+   {
+    "type": "paragraph",
+    "text": "A coalition of 23 Democratic-led states and voter advocacy groups challenged the order in federal court, arguing that neither the president nor the Postal Service should have a role in choosing which mail ballots reach voters, according to the CP24 report on the application. The states describe the provisions as unlawful and costly intrusions into their authority to run elections. Bloomberg reported that some states warned the changes would wreak havoc as they prepare to send ballots, with more states expected to mail ballots within two weeks of the filing."
+   },
+   {
+    "type": "paragraph",
+    "text": "Richard Hasen, an election-law professor at UCLA, wrote that the president does not have the authority to reshape mail balloting by executive order and that it was unlikely the changes could be implemented for 2026 even without the court fight, according to Newsweek. That is one expert's opinion."
+   },
+   {
+    "type": "heading",
+    "text": "How the case got here"
+   },
+   {
+    "type": "paragraph",
+    "text": "This is the second time the dispute has reached the justices. In July the administration asked the Court to restore the order after the First Circuit declined to pause an injunction covering plaintiff jurisdictions, including 23 states and the District of Columbia, according to Bloomberg Law. SCOTUSblog reported that the Court later allowed the administration to begin implementing the order, and a whistleblower's letter dated Aug. 31 gives Aug. 24 as the date of the stay."
+   },
+   {
+    "type": "paragraph",
+    "text": "After that ruling, Judge Indira Talwani lifted an injunction in a separate League of Women Voters case, but she later blocked parts of the Postal Service rule, prompting the new emergency application. Bloomberg reported that she had not yet ruled on a longer-term injunction when the department went to the Supreme Court, with lawyers arguing they needed immediate certainty."
+   },
+   {
+    "type": "heading",
+    "text": "Why the calendar matters"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ballots for the Nov. 3 election are printed and mailed on fixed schedules, with military and overseas ballots going out earliest. Newsweek reported that nearly a third of voters cast ballots by mail in 2024. A decision to allow the rule to take effect, or to keep it blocked, will therefore affect election offices very quickly. The Justice Department said it needs certainty."
+   },
+   {
+    "type": "paragraph",
+    "text": "The Supreme Court does not have to act on emergency applications, and it has often sided with the administration in earlier phases, according to Democracy Docket and Bloomberg. Readers should avoid assuming a result: the Court has not ruled in the sources reviewed."
+   },
+   {
+    "type": "heading",
+    "text": "What to watch"
+   },
+   {
+    "type": "paragraph",
+    "text": "After the Sept. 9 response from the states and groups, the Court could grant, deny or narrow the request, with or without a written explanation. Meanwhile, separate reports describe a whistleblower's allegations about how the Postal Service built the portal. For the primary record, readers can consult the Supreme Court docket for No. 26A297, the text of Executive Order 14399 and the Federal Register rule."
+   }
+  ],
+  "sources": [
+   {
+    "name": "Supreme Court Asked to Allow Mail Ballot Curbs for Midterms — Bloomberg Law (Sept. 3-4, 2026)",
+    "url": "https://news.bloomberglaw.com/litigation/doj-asks-supreme-court-to-allow-mail-ballot-curbs-for-midterms",
+    "type": "Legal news report"
+   },
+   {
+    "name": "Trump administration again appeals mail-in ballot dispute to the Supreme Court — SCOTUSblog (Sept. 6, 2026)",
+    "url": "https://scotusblog.com/2026/09/trump-administration-again-appeals-mail-in-ballot-dispute-to-the-supreme-court",
+    "type": "Legal news analysis"
+   },
+   {
+    "name": "Trump asks U.S. Supreme Court to OK sweeping changes for mail ballots — CP24",
+    "url": "https://www.cp24.com/news/world/2026/09/03/trump-asks-us-supreme-court-to-ok-sweeping-changes-for-mail-ballots/",
+    "type": "News report"
+   },
+   {
+    "name": "Trump administration urges Supreme Court to allow order targeting mail-in voting before midterms — AP via PBS NewsHour (July 27, 2026)",
+    "url": "https://pbs.org/newshour/politics/trump-administration-urges-supreme-court-to-allow-order-targeting-mail-in-voting-before-midterms",
+    "type": "Wire report (AP)"
+   },
+   {
+    "name": "US Asks Supreme Court to Restore Trump Mail-In Voting Order — Bloomberg Law (July 27, 2026)",
+    "url": "https://news.bloomberglaw.com/us-law-week/us-asks-supreme-court-to-restore-trump-mail-in-voting-order",
+    "type": "Legal news report"
+   },
+   {
+    "name": "Supreme Court faces Trump demand on mail-in voting: what justices have said — Newsweek",
+    "url": "https://newsweek.com/supreme-court-faces-trump-demand-on-mail-in-voting-what-justices-have-said-12251455",
+    "type": "News report"
+   },
+   {
+    "name": "Trump DOJ asks Supreme Court to greenlight anti-mail voting order before midterms — Democracy Docket",
+    "url": "https://www.democracydocket.com/?p=73180",
+    "type": "News report"
+   }
+  ],
+  "updatedAt": "2026-09-06T00:00:00.000Z",
+  "readTime": "3 min read"
+ }
+}

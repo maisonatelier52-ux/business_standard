@@ -1,3 +1,4 @@
+import { formatLabel } from "@/lib/editorial";
 import Link from "next/link";
 import { categoryLabel, categoryUrlSlug, formatDate } from "@/data/news";
 
@@ -146,7 +147,7 @@ export function StoryCard({
           <span>{formatDate(article.publishedAt)}</span>
           <span>{article.readTime}</span>
           <span className="font-bold text-[#7a1f2b]">
-            {isExplainer ? "Explainer" : "Analysis"}
+            {formatLabel(article)}
           </span>
         </div>
       </div>

@@ -69,11 +69,11 @@
     {
       "slug": "business-standard-editorial-desk",
       "name": "Business Standard Editorial Desk",
-      "role": "Editorial team",
-      "beat": "Business history, banking and institutional change",
+      "role": "Editorial desk",
+      "beat": "Companies, economy and public policy, banking and finance, markets, technology and AI, investigations",
       "location": "Independent publication",
       "image": "/images/editors/business-culture-editor.webp",
-      "bio": "The Business Standard Editorial Desk prepares sourced features and explainers using public records, institutional histories and regulatory documents, with visible references and correction standards.",
+      "bio": "The Business Standard Editorial Desk is the organisational byline of BusinessStandard.org. The desk prepares and edits every article from public records, official data, company filings and reputable coverage, links its sources on each page, and checks sources before marking an article as reviewed. Corrections and source documents can be sent to businessstandard68@gmail.com.",
       "social": {},
       "kind": "editorial_team"
     }

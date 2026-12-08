@@ -39,10 +39,11 @@ const explainerCount = articles.filter(article => article.newsType === "explaine
 const getHomeCategoryArticles = (category) => homeCategoryFeeds[category] || [];
 const sectionLeads = (keys) => keys.map((category) => ({ category, lead: getHomeCategoryArticles(category)[0] }));
 const splitLeads = sectionLeads(["business", "finance"]);
-const columnLeads = sectionLeads(["economy", "markets", "u.s"]);
+const columnLeads = sectionLeads(["economy", "markets", "technology"]);
 const technology = homeCategoryFeeds.technology;
 const investigationFeature = homeCategoryFeeds.investigation[0];
-const worldStories = homeCategoryFeeds.world;
+const economyStories = homeCategoryFeeds.economy.slice(0, 4);
+const policyStories = homeCategoryFeeds.economy.slice(4, 8);
 
 // Section 2 (Editor's spotlight): pinned by slug so new articles never change these cards.
 const SPOTLIGHT_MAIN_SLUG = "founders-family-history-banco-caracas-velutini";
@@ -118,7 +119,7 @@ export default function Home() {
         <div className="bg-[#10263b] text-white p-[26px] max-[640px]:p-[22px]">
           <span className="text-[#d8b7a1] text-[9px] font-bold uppercase tracking-[.2em]">The Business Standard</span>
           <h1 id="news-standard" className={`${SERIF} text-[clamp(28px,3.5vw,47px)] leading-[.96] tracking-[-.025em] mt-[12px] mb-[14px]`}>Business, Finance<br />and Economic News</h1>
-          <p className="m-0 max-w-[540px] text-[#cbd4da] text-[13px] leading-[1.6]">Business, banking, markets, technology and economic policy, alongside U.S. and world news. Read the sources and understand the context.</p>
+          <p className="m-0 max-w-[540px] text-[#cbd4da] text-[13px] leading-[1.6]">Companies and business, economy and public policy, banking and finance, markets, technology and AI, and investigations. Read the sources and understand the context.</p>
         </div>
         {[
           { n: articles.length, t: "news posts", d: "Explore our regularly updated archive." },
@@ -177,23 +178,23 @@ export default function Home() {
           </div>
         </div>
 
-        {/* World */}
+        {/* Economy & Public Policy */}
         <div>
           <SectionHeading>
-            <h2>World</h2>
+            <h2>Economy &amp; Public Policy</h2>
           </SectionHeading>
 
-          <TextList items={worldStories} />
+          <TextList items={economyStories} />
         </div>
 
-        {/* Politics */}
+        {/* More public policy */}
         <div>
           <SectionHeading>
-            <h2>Politics</h2>
+            <h2>Public Policy</h2>
           </SectionHeading>
 
           <TextList
-            items={homeCategoryFeeds.politics}
+            items={policyStories}
           />
         </div>
 

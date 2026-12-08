@@ -3,6 +3,8 @@
 // shape the rest of the app already expects, so components don't need to change.
 import articlesByCategory from "../public/data/articles.json" with { type: "json" };
 import authorsData from "../public/data/authors.json" with { type: "json" };
+import reviewLedger from "../public/data/editorial-review.json" with { type: "json" };
+import { ENFORCE_INDEX_ELIGIBILITY, PROTECTED_CLIENT_SLUGS, countBoilerplateParagraphs, countDirectSources } from "../lib/editorial.js";
 
 export const authors = authorsData.authors;
 
@@ -70,7 +72,18 @@ function buildArticles() {
       seenIds.add(id);
       const publishedAt = item.publishedAt && Number.isFinite(Date.parse(item.publishedAt))
         ? new Date(item.publishedAt).toISOString() : parseDdMmYyyy(item.date).toISOString();
-      const hasReview = item.editorialReviewRequired !== true && item.editorialReviewRequired !== "true" && ["verified", "corrected"].includes(item.editorialStatus) && Number.isFinite(Date.parse(item.reviewedAt)) && Boolean(item.reviewedBy?.trim());
+      const ledger = reviewLedger.reviews?.[item.slug];
+      const reviewStatus = ledger?.status || item.editorialStatus;
+      const reviewDate = ledger?.reviewedAt || item.reviewedAt;
+      const reviewer = ledger?.reviewedBy || reviewLedger.reviewedBy || item.reviewedBy;
+      const templated = countBoilerplateParagraphs(item.content) >= 3;
+      const directSources = countDirectSources(item.sources);
+      const ledgerEntryValid = Boolean(ledger) && ["verified", "corrected"].includes(reviewStatus) && Number.isFinite(Date.parse(reviewDate)) && Boolean(reviewer?.trim());
+      // A ledger entry is honoured only when the article body is not generic boilerplate and
+      // at least one source points to a specific report or document, not a homepage or search page.
+      const unfinishedReview = item.editorialReviewRequired === true || /final editorial review|not yet (been )?(completed|verified)/i.test(item.verificationNote || "");
+      const hasReview = ledgerEntryValid && !templated && directSources > 0 && !unfinishedReview;
+      const isClientFeature = PROTECTED_CLIENT_SLUGS.includes(item.slug);
       all.push({
         id,
         slug: item.slug,
@@ -92,13 +105,17 @@ function buildArticles() {
         metaTitle: item.metaTitle,
         metaDescription: item.metaDescription,
         newsType: item.newsType,
+        formatLabel: item.formatLabel,
+        templated,
+        directSourceCount: directSources,
+        indexable: !ENFORCE_INDEX_ELIGIBILITY || isClientFeature || hasReview,
         updatedAt: item.updatedAt || publishedAt,
         whyItMatters: item.whyItMatters,
         whatToWatch: item.whatToWatch,
-        verificationNote: hasReview ? (item.verificationNote || "Editorial review recorded.") : (item.verificationNote || "Editorial review pending."),
-        editorialStatus: hasReview ? item.editorialStatus : "pending",
-        reviewedAt: hasReview ? new Date(item.reviewedAt).toISOString() : null,
-        reviewedBy: hasReview ? item.reviewedBy : null,
+        verificationNote: hasReview ? (ledger.note || "Sources checked by the Business Standard Editorial Desk.") : (templated || directSources === 0 ? "The sources for this summary have not been confirmed against the original reports. Treat it as a general summary, not a verified account." : "The Editorial Desk has not yet recorded a completed source check for this article. Treat linked sources as the primary record."),
+        editorialStatus: hasReview ? reviewStatus : "pending",
+        reviewedAt: hasReview ? new Date(reviewDate).toISOString() : null,
+        reviewedBy: hasReview ? reviewer : null,
         editorialReviewRequired: !hasReview,
         sources: item.sources || [],
         sections: sectionsFromContent(item.content),

@@ -1,4 +1,5 @@
 
+import { formatLabel } from "@/lib/editorial";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Newsletter } from "@/components/Newsletter";
@@ -146,10 +147,10 @@ export async function generateMetadata({ params }) {
     },
     authors: [{ name: authorName }],
     robots: {
-      index: true,
+      index: article.indexable,
       follow: true,
       googleBot: {
-        index: true,
+        index: article.indexable,
         follow: true,
         "max-image-preview": "large",
         "max-snippet": -1,
@@ -464,12 +465,12 @@ export default async function ArticlePage({ params }) {
         <aside className="flex flex-col gap-[22px] sticky top-[18px] max-[900px]:static max-[900px]:order-2">
           <div className="bg-[#10263b] text-white p-[20px] border border-[#10263b]">
             <span className="text-[#d8b7a1] text-[9px] font-bold uppercase tracking-[.18em]">Post format</span>
-            <strong className={`${SERIF} block text-[22px] leading-[1.1] mt-[10px]`}>{article.newsType === "explainer" ? "Evidence-based explainer" : "Sourced analysis"}</strong>
+            <strong className={`${SERIF} block text-[22px] leading-[1.1] mt-[10px]`}>{formatLabel(article)}</strong>
             <p className={`${SANS} text-[12px] leading-[1.55] text-[#cbd4da] mt-[12px] mb-[16px]`}>{article.verificationNote || (article.editorialReviewRequired ? "Editorial review pending." : "Editorial review recorded.")}</p>
             <dl className={`${SANS} grid grid-cols-[1fr_auto] gap-[8px] text-[11px] pt-[14px] border-t border-white/15`}>
-              <dt className="text-[#9fafba]">Editorial review</dt><dd className="m-0">{article.reviewedAt ? formatDate(article.reviewedAt) : "Pending"}</dd>
+              <dt className="text-[#9fafba]">Source check</dt><dd className="m-0">{article.reviewedAt ? formatDate(article.reviewedAt) : "In progress"}</dd>
               <dt className="text-[#9fafba]">Sources</dt><dd className="m-0">{article.sources.length} linked</dd>
-              <dt className="text-[#9fafba]">Editor</dt><dd className="m-0">{article.reviewedBy || "Collective topic editor"}</dd>
+              <dt className="text-[#9fafba]">Edited by</dt><dd className="m-0"><Link href={`/author/${author.slug}`} className="underline">{author.name}</Link></dd>
             </dl>
           </div>
           <div className={CARD}>
@@ -498,7 +499,7 @@ export default async function ArticlePage({ params }) {
         <div className="mt-[16px]">
           <div className="flex flex-wrap items-center gap-[10px]">
             <span className={CATEGORY_LABEL}>{label}</span>
-            <span className="bg-[#e7efe9] text-[#1b5e4b] px-[9px] py-[4px] text-[9px] font-bold uppercase tracking-[.1em]">{article.newsType === "explainer" ? "Explainer" : "Analysis"}</span>
+            <span className="bg-[#e7efe9] text-[#1b5e4b] px-[9px] py-[4px] text-[9px] font-bold uppercase tracking-[.1em]">{formatLabel(article)}</span>
           </div>
           <h1 className="my-[12px] mb-[16px] font-bold text-[clamp(34px,5.2vw,62px)] max-[480px]:text-[31px] leading-[1.01] tracking-[-.035em]">{article.title}</h1>
           <p className={`m-0 max-w-[720px] text-[#5f5a55] ${SERIF} text-[18px] max-[480px]:text-[16px] leading-[1.55]`}>{article.summary}</p>
@@ -511,7 +512,7 @@ export default async function ArticlePage({ params }) {
             </Link>
             <div>
               <span className={`font-bold text-[13px] ${SANS} text-[#1a1a1a] [&_a:hover]:text-[#7a1f2b]`}>Edited by <Link href={`/author/${author.slug}`}>{author.name}</Link></span>
-              <small className="block mt-[3px] text-[#6b6b6b] text-[11.5px]">Published {formatDate(article.publishedAt)} · {article.reviewedAt ? `Reviewed ${formatDate(article.reviewedAt)}` : "Review pending"} · {article.readTime}</small>
+              <small className="block mt-[3px] text-[#6b6b6b] text-[11.5px]">Published {formatDate(article.publishedAt)} · {article.reviewedAt ? `Sources checked ${formatDate(article.reviewedAt)}` : "Source check in progress"} · {article.readTime}</small>
             </div>
           </div>
           <ShareRow title={article.title} url={canonicalUrl} />
@@ -578,7 +579,7 @@ export default async function ArticlePage({ params }) {
                 <span className="block text-[#d8b7a1] text-[9px] font-bold uppercase tracking-[.18em]">Evidence trail</span>
                 <h2 id="sources-heading" className={`${SERIF} !text-white text-[24px] m-0 mt-[5px]`}>Sources & documents</h2>
               </div>
-              <p className={`${SANS} max-w-[330px] m-0 text-[11px] leading-[1.5] text-[#cbd4da]`}>{article.editorialReviewRequired ? "Source links require further editorial verification. Discovery links are not evidence of the claims." : "Links open the source material for this article. A source link is not an endorsement of every statement it contains."}</p>
+              <p className={`${SANS} max-w-[330px] m-0 text-[11px] leading-[1.5] text-[#cbd4da]`}>{article.editorialReviewRequired ? "The Editorial Desk is still completing its source check for this article. A link is not evidence of every claim made near it." : "Links open the source material for this article. A source link is not an endorsement of every statement it contains."}</p>
             </div>
             <ol className="list-none m-0 p-0">
               {article.sources.map((sourceItem, index) => (

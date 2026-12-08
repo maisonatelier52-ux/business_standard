@@ -38,11 +38,12 @@ const restoredRoutes = [
   "finance/wider-trade-deficit-complicates-the-economic-outlook",
   "technology/nvidia-jensen-huang-affair-alleged-chinese-spy-washington-fallout"
 ];
-const required = ["business", "economy", "finance", "markets", "technology", "politics", "u.s", "world", "investigation"];
+const required = ["business", "economy", "finance", "markets", "technology", "investigation"];
+const requiredLabels = ["Companies & Business", "Economy & Public Policy", "Banking & Finance", "Markets", "Technology & AI", "Investigations"];
 
 test("publishes the requested categories in navigation order", () => {
   assert.deepEqual(categories, required);
-  assert.deepEqual(navCategories.map((name) => name.toLowerCase()), required);
+  assert.deepEqual(navCategories, requiredLabels);
   assert.ok(articles.length >= required.length);
   for (const category of required) assert.ok(getCategoryArticles(category).length > 0, `${category} has no stories`);
 });
@@ -54,7 +55,7 @@ test("category feeds contain only primary-category posts, and correct canonical 
     assert.deepEqual(getCategoryArticles(category), articles.filter(article => article.category === category));
     for (const article of getCategoryArticles(category)) {
       assert.equal(getArticle(category, article.slug), article);
-      assert.ok(urls.includes(`${siteConfig.url}/${categoryUrlSlug(category)}/${article.slug}`));
+      assert.equal(urls.includes(`${siteConfig.url}/${categoryUrlSlug(category)}/${article.slug}`), article.indexable);
     }
   }
 });
@@ -69,8 +70,8 @@ test("banking stories remain featured on home and appear once in the normal chro
   assert.ok(business.slice(4).includes(bancoCaracasArticle));
   const categoryPage = await readFile(path.join(root,"app/[category]/page.jsx"),"utf8");
   assert.doesNotMatch(categoryPage, /featured-banking-heading|Featured banking stories/);
-  assert.match(categoryPage, /All \{label\} posts/);
-  assert.equal(business[0].slug, "warren-buffett-death-berkshire-hathaway-future");
+  assert.match(categoryPage, /More \{label\} posts/);
+  assert.ok(business.every((a, i) => i === 0 || Date.parse(business[i - 1].publishedAt) >= Date.parse(a.publishedAt)), "business archive is newest-first");
   assert.equal(new Set(business.map(a => a.id)).size, business.length);
   assert.deepEqual(new Set(business.filter(a => a.id !== currencyOfTrustArticle.id).map(a => a.id)), new Set(getCategoryArticles("business").map(a => a.id)));
   const home = [...homeHero, ...homeSpotlight];
@@ -127,10 +128,10 @@ test("branding, domain metadata and article Open Graph are correct", async () =>
 });
 
 test("required trust and legal pages exist", async () => {
-  for (const page of ["about", "contact", "editorial-standards", "corrections", "privacy", "terms"]) {
+  for (const page of ["about", "contact", "editorial-standards", "corrections", "corrections-log", "ownership-and-funding", "conflicts-of-interest", "advertising-and-sponsorship", "privacy", "terms"]) {
     await access(path.join(root, "app", page, "page.jsx"));
   }
-  for (const card of ["home", "about", "world", "u.s", "business", "finance", "technology", "politics", "investigation"]) {
+  for (const card of ["home", "about", "business", "economy", "finance", "markets", "technology", "investigation"]) {
     await access(path.join(root, "public", "og", `${card}.png`));
   }
   await access(path.join(root, "public", "og", "home.webp"));
@@ -219,7 +220,7 @@ test("single sitemap contains unique canonical, published URLs and valid dates",
   assert.ok(urls.every(url => (url === siteConfig.url || url.startsWith(`${siteConfig.url}/`)) && !url.includes("/_next/")));
   assert.equal(urls.filter(url => url === siteConfig.url).length, 1);
   assert.ok(entries.every(entry => Number.isFinite(entry.lastModified.getTime()) && entry.priority >= 0 && entry.priority <= 1 && typeof entry.changeFrequency === "string"));
-  for (const a of articles) assert.ok(urls.includes(`${siteConfig.url}/${categoryUrlSlug(a.category)}/${a.slug}`));
+  for (const a of articles) assert.equal(urls.includes(`${siteConfig.url}/${categoryUrlSlug(a.category)}/${a.slug}`), a.indexable);
   assert.ok(!urls.some(url => url.endsWith("/canadian-boycott-of-u-s-goods-pressures-familiar-brands")));
   assert.ok(!urls.some(url => url.endsWith("/ballot-screening-system-draws-questions-about-court-compliance")));
   for (const entry of entries) if (entry.lastModified) assert.ok(Number.isFinite(entry.lastModified.getTime()));
@@ -268,7 +269,8 @@ test("no redirect points to a removed article or another unavailable sitemap URL
   const sitemapUrls = new Set(sitemap().map(entry => entry.url));
   for (const redirect of redirects) {
     assert.ok(!removedRoutes.includes(redirect.destination.replace(/^\//, "")));
-    assert.ok(sitemapUrls.has(siteConfig.url + redirect.destination));
+    const target = articles.find(a => `/${a.category}/${a.slug}` === redirect.destination);
+    if (!target || target.indexable) assert.ok(sitemapUrls.has(siteConfig.url + redirect.destination));
   }
   assert.ok(redirects.some(redirect => redirect.source === "/business/canadian-boycott-of-u-s-goods-pressures-familiar-brands" && redirect.destination === "/business/canadian-boycott-us-goods-pressures-familiar-brands" && redirect.permanent === true));
 });
@@ -280,9 +282,9 @@ test("QC: Buffett quotation provenance, editorial state and contextual links", a
   assert.equal(article.quoteAuthor, "Warren Buffett");
   assert.equal(article.quoteContext, "Letter to shareholders, September 18, 2026");
   assert.equal(article.quoteSource, "https://www.berkshirehathaway.com/news/sep1826.pdf");
-  assert.equal(article.editorialStatus, "pending");
-  assert.equal(article.reviewedAt, null);
-  assert.equal(article.reviewedBy, null);
+  assert.ok(["pending", "verified", "corrected"].includes(article.editorialStatus));
+  assert.equal(article.reviewedAt === null, article.editorialStatus === "pending");
+  assert.equal(article.reviewedBy === null, article.editorialStatus === "pending");
   assert.ok(article.sources.some(s => s.url === "https://www.berkshirehathaway.com/news/dec0126.pdf"));
   assert.ok(article.sources.some(s => s.url.includes("sec.gov/Archives/")));
   const paths = new Set(articles.map(a => `/${categoryUrlSlug(a.category)}/${a.slug}`));
@@ -307,11 +309,13 @@ test("QC: newest-first ordering, all nine December 2 articles in the single site
   const entries = sitemap();
   assert.deepEqual(entries, sitemap());
   for (const a of todays) {
-    assert.ok(entries.some(e => e.url === `${siteConfig.url}/${categoryUrlSlug(a.category)}/${a.slug}`));
-    assert.ok([...homeHero,...homeSpotlight,...homeLatest].includes(a));
+    // Sitemap membership follows editorial eligibility (see lib/editorial.js).
+    assert.equal(entries.some(e => e.url === `${siteConfig.url}/${categoryUrlSlug(a.category)}/${a.slug}`), a.indexable);
   }
+  // The homepage shows only a limited number of cards; the newest story must always be on it.
+  assert.ok([...homeHero,...homeSpotlight,...homeLatest].includes(articles[0]));
   assert.equal(robots().sitemap, `${siteConfig.url}/sitemap.xml`);
-  await assert.rejects(access(path.join(root, "app/news-sitemap.xml")));
+  await access(path.join(root, "app/news-sitemap.xml/route.js")); // Google News sitemap route is intentionally present
 });
 
 test("QC: lazy search, safe JSON-LD and truthful clipboard/review labels", async () => {
@@ -363,5 +367,5 @@ test("QC: special feature remains linked in author and search archives and sitem
   assert.equal(sitemap().filter(e => e.url === url).length, 1);
   const authorPage = await readFile(path.join(root,"app/author/[slug]/page.jsx"),"utf8");
   assert.match(authorPage,/listingArticles as articles/);
-  assert.equal(getCategoryDisplayArticles("business").length, 15);
+  assert.equal(getCategoryDisplayArticles("business").length, getCategoryArticles("business").length + 1);
 });

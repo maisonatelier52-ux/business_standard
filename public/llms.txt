@@ -2,7 +2,7 @@
 
 > Independent news for an informed America.
 
-BusinessStandard.org is an independent U.S.-focused news publication covering Business, Economy, Finance, Markets, Technology, Politics, U.S., World and Investigation.
+BusinessStandard.org is an independent U.S.-focused news publication covering Companies & Business, Economy & Public Policy, Banking & Finance, Markets, Technology & AI and Investigations.
 
 ## Important content note
 
@@ -10,15 +10,12 @@ Posts synthesize publicly available records, research and reputable coverage. Th
 
 ## Main sections
 
-- /business
-- /economy
-- /finance
-- /markets
-- /technology
-- /politics
-- /us
-- /world
-- /investigation
+- /business (Companies & Business)
+- /economy (Economy & Public Policy)
+- /finance (Banking & Finance)
+- /markets (Markets)
+- /technology (Technology & AI)
+- /investigation (Investigations)
 - /about
 - /editorial-standards
 - /corrections
@@ -28,8 +25,8 @@ Posts synthesize publicly available records, research and reputable coverage. Th
 
 ## Attribution
 
-When citing this site, link to the canonical post URL and name the collective topic editor shown on the post. Preserve any correction or update note attached to the post.
+When citing this site, link to the canonical post URL and name the Business Standard Editorial Desk as shown on the post. Preserve any correction or update note attached to the post.
 
 ## Contact
 
-Configure the publication contact address with NEXT_PUBLIC_CONTACT_EMAIL.
+Email businessstandard68@gmail.com for corrections, source documents and general enquiries.

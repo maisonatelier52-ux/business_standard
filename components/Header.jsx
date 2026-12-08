@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { navCategories, siteConfig } from "@/lib/site";
 import { submitNewsletterSignup, validateNewsletterEmail } from "@/lib/newsletter";
-import { categoryUrlSlug } from "@/lib/categories";
+import { categoryKeyFromLabel } from "@/lib/categories";
 import { SocialIcon } from "./SocialIcon";
 import { useDialogFocus } from "@/lib/use-dialog-focus";
 
@@ -252,7 +252,7 @@ export function Header() {
           {navCategories.map((category) => (
             <Link
               key={category}
-              href={`/${categoryUrlSlug(category.toLowerCase())}`}
+              href={`/${categoryKeyFromLabel(category)}`}
               onClick={() => setMenuOpen(false)}
               className="flex-none px-[19px] py-[14px] font-['Georgia','Times_New_Roman',serif] text-[14px] max-[780px]:border-b max-[780px]:border-[#ded8d1] max-[780px]:px-[9px] max-[780px]:py-[13px] hover:text-[#71151f] hover:bg-[#f8f5f1]"
             >

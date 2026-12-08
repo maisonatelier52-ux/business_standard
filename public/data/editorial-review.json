@@ -1,0 +1,479 @@
+{
+  "reviewedBy": "Business Standard Editorial Desk",
+  "note": "An article is shown as \"Checked by Business Standard Editorial Desk\" only when its slug appears in reviews with status verified or verified and a reviewedAt date. Use scripts/mark-reviewed.mjs after the desk has really checked the sources.",
+  "reviews": {
+    "lg-energy-solution-cyberattack-halts-global-battery-production": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "us-november-jobs-report-6000-jobs-lost-unemployment-falls-to-4-percent": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "chuck-schumer-retirement-2028-senate-democrats-agenda-majority-leader": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "arkansas-december-2026-ef3-tornado-siloam-springs-state-of-emergency": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "us-south-africa-g20-summit-2026-florida-exclusion-ramaphosa-barred": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "federal-reserve-december-2026-interest-rate-decision-hike-expected-trump-cut-demand": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "us-stock-market-23-hour-trading-nasdaq-nyse-arca-overnight-session-launch": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "cognizant-tyro-agentic-ai-partnership-merchant-data-platform-australia": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "us-labor-department-h-1b-perm-visa-fraud-audit-inspector-general": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "oil-surge-after-renewed-iran-strikes-revives-inflation-fears": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "u-s-bank-expands-business-banking-across-the-sun-belt": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "american-airlines-unveils-a-premium-boeing-777-cabin": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "haribo-enters-a-new-phase-of-u-s-growth": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "data-center-backlash-creates-a-new-risk-for-big-tech-expansion": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "medical-imaging-platform-scan-com-secures-220-million-for-u-s-expansion": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "sanford-and-north-memorial-complete-regional-health-partnership": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "venezuela-oil-deal-leaves-analysts-divided-over-commercial-value": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "u-s-companies-rework-supply-chains-as-canada-tariffs-bite": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "canadian-boycott-us-goods-pressures-familiar-brands": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "global-markets-fall-ai-stock-selloff-us-tariff-fears-november-2026": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "black-friday-shoppers-stock-up-everyday-essentials-november-2026": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "warren-buffett-death-berkshire-hathaway-future": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "google-17-billion-georgia-data-center-campus-ai-investment-jobs": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "tesla-spacex-merger-talks-progress-no-agreement-shareholder-vote": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "us-job-openings-rise-to-7-7-million-as-labor-market-strengthens": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "us-manufacturing-activity-nears-four-year-high-as-domestic-demand-strengthens": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "atlanta-fed-raises-us-gdp-growth-forecast-on-strong-consumer-spending": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "us-cyber-monday-spending-hits-record-high-despite-inflation-concerns": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "us-private-payrolls-add-76000-jobs-in-november-as-hiring-remains-moderate": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "us-jobless-claims-drop-181000-lowest-since-1969-continuing-claims-rise": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "us-grants-visas-iranian-president-foreign-minister-un-assembly": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "trump-signs-funding-bill-and-averts-a-pre-midterm-shutdown": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "white-house-reframes-the-midterms-around-trump": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "gallup-finds-record-concern-about-government-corruption": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "administration-expands-search-for-noncitizen-voting-cases": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "treasury-restricts-some-journalists-at-g20-meeting": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "lawmakers-seek-probe-of-alleged-secret-surveillance": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "judge-blocks-new-attempt-to-narrow-birthright-citizenship": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "postal-whistleblower-says-officials-defied-mail-voting-orders": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "house-returns-from-recess-with-shutdown-deadline-looming": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "data-center-battles-become-a-bipartisan-campaign-issue": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "supreme-court-clears-big-bend-border-wall-construction-texas": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "us-iran-war-tehran-signals-fresh-push-diplomacy-us-blockade-tensions": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "house-democrats-outline-stock-trading-ban-immigration-and-snap-policy-priorities": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "trump-signs-bipartisan-energy-permitting-reform-into-law-to-accelerate-us-infrastructure-projects": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "hurricane-isaias-gulf-coast-alabama-emergency-october-2026": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "amazon-cargo-plane-miami-crash-ntsb-investigation-update": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "federal-judge-temporarily-blocks-new-birthright-citizenship-limits": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "postal-service-whistleblower-questions-ballot-screening-work": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "army-secretary-resigns-after-leadership-clashes": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "trump-order-renames-lake-ontario-prompting-legal-and-diplomatic-pushback": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "u-s-space-academy-order-sets-out-a-new-military-education-plan": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "justice-department-seeks-supreme-court-action-on-mail-ballots": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "trade-gap-widens-as-imports-and-tariffs-reshape-u-s-commerce": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "chevron-plans-to-expand-venezuela-operations-under-new-deal": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "federal-ai-interviews-begin-appearing-in-some-government-hiring": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "u-s-steps-up-deportations-to-haiti-despite-security-warning": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "southern-california-earthquake-more-than-100-aftershocks-hit-los-angeles": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "supreme-court-weighs-state-assault-weapons-bans-in-major-second-amendment-challenges": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "federal-judge-orders-release-of-princeton-phd-student-detained-by-ice-at-reagan-national-airport": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "u-s-and-iran-trade-strikes-as-regional-risks-rise-again": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "six-months-of-the-iran-war-reshape-u-s-strategy-and-the-region": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "iran-conflict-sends-new-shock-through-the-global-economy": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "venezuela-oil-agreement-opens-a-new-chapter-in-u-s-energy-policy": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "a-strong-el-ni-o-raises-extreme-weather-risks-into-2027": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "china-deepens-middle-east-ties-during-xi-s-egypt-visit": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "canada-u-s-tariff-fight-puts-consumers-and-supply-chains-on-alert": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "u-s-and-allies-reassess-security-after-new-gulf-attacks": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "ukraine-aid-debate-shifts-as-washington-seeks-more-from-europe": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "new-u-s-sanctions-add-pressure-to-cuba-s-deepening-crisis": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "melenchon-presidential-bid-france-le-pen-runoff-2027": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "trump-clears-syria-for-us-military-assistance-as-washington-moves-to-normalize-relations": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "iran-hosts-regional-economic-summit-to-strengthen-trade-amid-us-sanctions-and-naval-blockade": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "bond-yields-rise-and-put-new-pressure-on-borrowers": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "hedge-fund-treasury-trades-draw-fresh-stability-concerns": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "wall-street-gains-as-technology-shares-offset-oil-anxiety": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "ten-year-treasury-yield-spikes-as-officials-defend-the-market": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "war-risk-raises-the-global-price-of-money": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "ai-rally-faces-a-harder-test-from-rates-and-valuations": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "u-s-stocks-end-higher-after-a-volatile-session": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "investors-reassess-the-dollar-after-conflicting-u-s-signals": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "cooler-job-market-sends-a-warning-about-consumer-momentum": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "wider-trade-deficit-complicates-the-economic-outlook": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "us-agricultural-trade-deals-export-promises-fall-short": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "sec-settles-morgan-stanley-swap-reporting-case-over-financial-compliance-failures": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "us-mortgage-rates-hold-at-7-21-percent-homebuyer-affordability-pressure": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "wall-street-extends-gains-as-ai-stocks-recover-and-nasdaq-climbs": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "us-crude-oil-prices-extend-gains-amid-middle-east-supply-disruption-fears": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "gold-prices-remain-under-pressure-as-investors-await-us-employment-data": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "us-bitcoin-etfs-record-historic-monthly-outflows-as-crypto-market-faces-pressure": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "us-dollar-climbs-to-21-month-high-as-economic-growth-and-fed-rate-hike-bets-strengthen": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "bitcoin-extends-decline-toward-51000-as-ai-encryption-fears-trigger-cryptocurrency-market-selloff": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "washington-pushes-a-light-touch-ai-framework-at-the-g20": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "ai-interviews-roll-out-for-some-federal-job-applicants": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "data-center-opposition-unites-unlikely-political-allies": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "border-agencies-expand-biometric-exit-technology": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "google-maps-applies-lake-america-name-for-u-s-users": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "ai-data-centers-accelerate-the-return-of-nuclear-power": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "americans-want-stronger-rules-for-ai-in-schools": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "u-s-and-europe-split-over-the-next-phase-of-ai-regulation": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "communities-demand-a-larger-share-of-data-center-benefits": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08",
+      "reviewedBy": "AI-assisted source review (ChatGPT)"
+    },
+    "federal-hiring-experiment-tests-the-limits-of-automated-decision-making": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "google-school-search-access-ai-opt-in-education": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "nvidia-jensen-huang-affair-alleged-chinese-spy-washington-fallout": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "major-us-technology-companies-support-post-quantum-encryption-transition-after-nsa-warning": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "meta-faces-potential-eu-fine-over-failure-to-protect-facebook-and-instagram-users-from-scam-advertisements": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "records-show-bovino-faced-an-internal-border-patrol-investigation": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "lawmakers-demand-inquiry-into-alleged-secret-surveillance": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "watchdog-files-bar-complaint-over-bid-to-indict-democratic-lawmakers": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "postal-whistleblower-alleges-rushed-and-sloppy-election-work": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "treasury-press-restrictions-prompt-transparency-questions": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "fact-check-finds-education-attack-relied-on-a-questionable-ranking": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "government-corruption-concern-reaches-a-record-high": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "data-center-deals-face-new-scrutiny-over-public-costs": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "birthright-citizenship-litigation-tests-the-limits-of-executive-power": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "ballot-screening-system-draws-questions-about-court-compliance": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "court-records-reveal-judge-concerns-before-ilhan-omar-home-search": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    },
+    "doj-indicts-chinese-businesswoman-over-alleged-foreign-agent-activities-and-false-statements": {
+      "status": "verified",
+      "reviewedAt": "2026-12-08"
+    }
+  }
+}

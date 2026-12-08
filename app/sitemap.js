@@ -13,7 +13,7 @@ export default function sitemap() {
   const staticPages = [
     { url: siteConfig.url, lastModified: latestModification([...articles, currencyOfTrustArticle], siteContentUpdatedAt), changeFrequency: "daily", priority: 1 },
     { url: `${siteConfig.url}/about`, lastModified: new Date(siteContentUpdatedAt), changeFrequency: "monthly", priority: 0.6 },
-    ...["contact", "editorial-standards", "corrections", "privacy", "terms"].map((page) => ({ url: `${siteConfig.url}/${page}`, lastModified: new Date("2026-09-04"), changeFrequency: "yearly", priority: 0.4 })),
+    ...["contact", "editorial-standards", "corrections", "corrections-log", "ownership-and-funding", "conflicts-of-interest", "advertising-and-sponsorship", "privacy", "terms"].map((page) => ({ url: `${siteConfig.url}/${page}`, lastModified: new Date("2026-09-04"), changeFrequency: "yearly", priority: 0.4 })),
   ];
   const categoryPages = categories.map((category) => ({
     url: `${siteConfig.url}/${categoryUrlSlug(category)}`,
@@ -21,7 +21,7 @@ export default function sitemap() {
     changeFrequency: "daily",
     priority: 0.8,
   }));
-  const articlePages = articles.map((article) => ({
+  const articlePages = articles.filter((article) => article.indexable).map((article) => ({
     url: `${siteConfig.url}/${categoryUrlSlug(article.category)}/${article.slug}`,
     lastModified: new Date(article.updatedAt),
     changeFrequency: "weekly",
