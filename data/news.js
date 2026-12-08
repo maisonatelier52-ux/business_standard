@@ -4,6 +4,7 @@
 import articlesByCategory from "../public/data/articles.json" with { type: "json" };
 import authorsData from "../public/data/authors.json" with { type: "json" };
 import reviewLedger from "../public/data/editorial-review.json" with { type: "json" };
+import { CATEGORY_MOVES, HELD_ARTICLES, WORLD_SLUGS } from "../lib/taxonomy.mjs";
 import { ENFORCE_INDEX_ELIGIBILITY, PROTECTED_CLIENT_SLUGS, countBoilerplateParagraphs, countDirectSources } from "../lib/editorial.js";
 
 export const authors = authorsData.authors;
@@ -64,7 +65,12 @@ function buildArticles() {
     for (const item of items) {
       if (item.category !== category) throw new Error(`Mismatched article category: ${item.category}/${item.slug}`);
       if (item.isPublished === false || item.isPublished === "false") continue;
-      const route = `${item.category}/${item.slug}`;
+      // Held for editorial rework: no business/economic angle (see lib/taxonomy.mjs).
+      if (HELD_ARTICLES[item.slug]) continue;
+      // Primary category after the taxonomy review. The ID keeps the original
+      // category so article IDs stay stable when an article is moved.
+      const finalCategory = CATEGORY_MOVES[item.slug] || item.category;
+      const route = `${finalCategory}/${item.slug}`;
       if (seenRoutes.has(route)) throw new Error(`Duplicate article route: ${route}`);
       seenRoutes.add(route);
       const id = `${category}-${item.id}`;
@@ -88,7 +94,8 @@ function buildArticles() {
         id,
         slug: item.slug,
         title: item.title,
-        category: item.category,
+        category: finalCategory,
+        region: WORLD_SLUGS.includes(item.slug) ? "World" : "U.S.",
         summary: item.excerpt,
         image: item.image,
         imageAlt: item.imageAlt,

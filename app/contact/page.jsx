@@ -28,9 +28,16 @@ export const metadata = {
   },
 };
 export default function ContactPage() {
-  return <PolicyPage eyebrow="Contact" title="Contact Business Standard" intro="For corrections, source documents, rights questions or general editorial correspondence, email businessstandard68@gmail.com." sections={[
-    { heading: "How to reach us", body: ["Email the Business Standard Editorial Desk at businessstandard68@gmail.com. This one address handles corrections, news tips, source documents, rights and permissions, advertising and sponsorship questions, and general enquiries."] },
-    { heading: "Corrections and tips", body: ["For a correction, include the page URL, the exact passage and evidence supporting the requested change. For a news tip, explain why it matters to U.S. readers and provide public records when available."] },
+  const { editor, corrections, tips, advertising } = siteConfig.emails;
+  return <PolicyPage eyebrow="Contact" title="Contact Business Standard" intro={`For editorial correspondence, email ${editor}. For corrections, news tips and advertising enquiries, use the dedicated addresses below.`} contactEmail={editor} sections={[
+    { heading: "How to reach us", body: [
+      `Editorial team, general enquiries, source documents, rights and permissions: ${editor}`,
+      `Corrections and factual errors: ${corrections}`,
+      `News tips and documents: ${tips}`,
+      `Advertising and sponsorship enquiries: ${advertising}`,
+    ] },
+    { heading: "Corrections and tips", body: [`For a correction, email ${corrections} with the page URL, the exact passage and evidence supporting the requested change. For a news tip, email ${tips}, explain why it matters to U.S. readers and provide public records when available.`] },
+    { heading: "Advertising and sponsorship", body: [`Commercial enquiries go to ${advertising}. Advertising and sponsorship do not influence independent editorial coverage; see the Advertising & Sponsorship policy for how commercial content is labelled.`] },
     { heading: "Rights and permissions", body: ["For republication or image questions, identify the article and proposed use. A link to the site does not require permission, but substantial reproduction does."] },
     { heading: "Security", body: ["Ordinary email is not a secure channel for highly sensitive material. Do not send passwords, financial account information, medical records or confidential legal documents."] },
   ]} />;

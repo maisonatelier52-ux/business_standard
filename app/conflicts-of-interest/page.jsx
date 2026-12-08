@@ -29,12 +29,13 @@ export default function ConflictsPage() {
       eyebrow="Accountability"
       title="Conflicts of Interest Policy"
       updated="December 8, 2026"
+      contactEmail={siteConfig.emails.editor}
       intro="A reader should be able to judge whether anyone involved in a story has a stake in it."
       sections={[
         { heading: "What counts as a conflict", body: ["A conflict exists when an editor or contributor, or a close family member, holds a financial interest in, is employed by, or has a business or personal relationship with a person, company or organisation covered in an article."] },
         { heading: "What is expected", body: ["Editors and contributors are expected to disclose any such interest to the Editorial Desk before work on a story begins. Where a conflict cannot be removed, the person should not write, edit or approve that story, or the article should state the relationship."] },
-        { heading: "Commercial relationships", body: ["Paid, sponsored or materially supported relationships that affect coverage are listed on the Ownership & Funding page. Readers who believe an article is influenced by an undisclosed relationship can write to " + siteConfig.email + "."] },
-        { heading: "Reporting a concern", body: ["Send the article URL and a description of the concern to " + siteConfig.email + ". Substantiated concerns lead to a disclosure, a correction or removal, and are recorded in the Corrections Log where they change the published text."] },
+        { heading: "Commercial relationships", body: ["Paid, sponsored or materially supported relationships that affect coverage are listed on the Ownership & Funding page. Readers who believe an article is influenced by an undisclosed relationship can write to " + siteConfig.emails.editor + "."] },
+        { heading: "Reporting a concern", body: ["Send the article URL and a description of the concern to " + siteConfig.emails.editor + ". Substantiated concerns lead to a disclosure, a correction or removal, and are recorded in the Corrections Log where they change the published text."] },
       ]}
     />
   );

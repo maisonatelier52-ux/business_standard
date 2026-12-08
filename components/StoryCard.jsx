@@ -130,6 +130,9 @@ export function StoryCard({
         >
           {categoryLabel(displayCategory)}
         </Link>
+        {article.region && (
+          <span className={`${categoryClass} ml-[8px] font-bold opacity-70`}>· {article.region}</span>
+        )}
 
         <h3 className={h3Class}>
           <Link

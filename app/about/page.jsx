@@ -55,7 +55,7 @@ export default function AboutPage() {
             Ideas that respect<br />your attention.
           </h1>
           <p className="max-w-[650px] ml-auto text-[#c6cdd1] font-['Georgia','Times_New_Roman',serif] text-[19px] leading-[1.6]">
-            BusinessStandard.org covers companies and business, economy and public policy, banking and finance, markets, technology and AI, and investigations. Our editorial desk aims to show the evidence, explain the stakes and make uncertainty visible.
+            BusinessStandard.org covers companies and business, economy and public policy, banking and finance, markets, technology and AI, and public records and accountability. Our editorial desk aims to show the evidence, explain the stakes and make uncertainty visible.
           </p>
         </div>
       </section>
@@ -159,7 +159,7 @@ export default function AboutPage() {
           <span className="text-[#71151f] text-[9px] uppercase tracking-[.14em]">Corrections</span>
           <h2 className="font-bold font-['Georgia','Times_New_Roman',serif] text-[25px]">Make the record clear.</h2>
           <p className="text-[#6f6966] font-['Georgia','Times_New_Roman',serif] text-[13px] leading-[1.6]">
-            Publish a dated correction note on the affected post and explain what changed. Contact <a className="text-[#71151f]" href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a>.
+            Publish a dated correction note on the affected post and explain what changed. Contact <a className="text-[#71151f]" href={`mailto:${siteConfig.emails.corrections}`}>{siteConfig.emails.corrections}</a>.
           </p>
         </article>
       </section>

@@ -34,12 +34,12 @@ const removedRoutes = [
 const restoredRoutes = [
   "business/canadian-boycott-us-goods-pressures-familiar-brands",
   "business/data-center-backlash-creates-a-new-risk-for-big-tech-expansion",
-  "finance/cooler-job-market-sends-a-warning-about-consumer-momentum",
-  "finance/wider-trade-deficit-complicates-the-economic-outlook",
+  "economy/cooler-job-market-sends-a-warning-about-consumer-momentum",
+  "economy/wider-trade-deficit-complicates-the-economic-outlook",
   "technology/nvidia-jensen-huang-affair-alleged-chinese-spy-washington-fallout"
 ];
 const required = ["business", "economy", "finance", "markets", "technology", "investigation"];
-const requiredLabels = ["Companies & Business", "Economy & Public Policy", "Banking & Finance", "Markets", "Technology & AI", "Investigations"];
+const requiredLabels = ["Companies & Business", "Economy & Public Policy", "Banking & Finance", "Markets", "Technology & AI", "Public Records & Accountability"];
 
 test("publishes the requested categories in navigation order", () => {
   assert.deepEqual(categories, required);
@@ -224,7 +224,7 @@ test("single sitemap contains unique canonical, published URLs and valid dates",
   assert.ok(!urls.some(url => url.endsWith("/canadian-boycott-of-u-s-goods-pressures-familiar-brands")));
   assert.ok(!urls.some(url => url.endsWith("/ballot-screening-system-draws-questions-about-court-compliance")));
   for (const entry of entries) if (entry.lastModified) assert.ok(Number.isFinite(entry.lastModified.getTime()));
-  assert.equal(robots().sitemap, `${siteConfig.url}/sitemap.xml`);
+  assert.deepEqual(robots().sitemap, [`${siteConfig.url}/sitemap.xml`, `${siteConfig.url}/news-sitemap.xml`]);
   assert.ok(!robots().rules.disallow.some(path => path.includes("_next")));
 });
 
@@ -251,7 +251,8 @@ test("only the three requested stories remain removed; all five restored stories
     assert.ok(![...homeHero, ...homeSpotlight, ...homeLatest, ...getCategoryDisplayArticles(category)].some(article => article.slug === slug));
   }
   for (const route of restoredRoutes) {
-    assert.ok(rawRoutes.has(route), `${route} missing in raw data`);
+    // Articles can be moved between categories by lib/taxonomy.mjs, so raw data is checked by slug.
+    assert.ok([...rawRoutes].some(raw => raw.endsWith(`/${route.split("/")[1]}`)), `${route} missing in raw data`);
     assert.ok(publishedRoutes.has(route), `${route} is not published`);
     assert.ok(sitemapUrls.has(`${siteConfig.url}/${route}`), `${route} missing in sitemap`);
     const [category, slug] = route.split("/");
@@ -269,7 +270,7 @@ test("no redirect points to a removed article or another unavailable sitemap URL
   const sitemapUrls = new Set(sitemap().map(entry => entry.url));
   for (const redirect of redirects) {
     assert.ok(!removedRoutes.includes(redirect.destination.replace(/^\//, "")));
-    const target = articles.find(a => `/${a.category}/${a.slug}` === redirect.destination);
+    const target = articles.find(a => `/${categoryUrlSlug(a.category)}/${a.slug}` === redirect.destination);
     if (!target || target.indexable) assert.ok(sitemapUrls.has(siteConfig.url + redirect.destination));
   }
   assert.ok(redirects.some(redirect => redirect.source === "/business/canadian-boycott-of-u-s-goods-pressures-familiar-brands" && redirect.destination === "/business/canadian-boycott-us-goods-pressures-familiar-brands" && redirect.permanent === true));
@@ -314,7 +315,7 @@ test("QC: newest-first ordering, all nine December 2 articles in the single site
   }
   // The homepage shows only a limited number of cards; the newest story must always be on it.
   assert.ok([...homeHero,...homeSpotlight,...homeLatest].includes(articles[0]));
-  assert.equal(robots().sitemap, `${siteConfig.url}/sitemap.xml`);
+  assert.deepEqual(robots().sitemap, [`${siteConfig.url}/sitemap.xml`, `${siteConfig.url}/news-sitemap.xml`]);
   await access(path.join(root, "app/news-sitemap.xml/route.js")); // Google News sitemap route is intentionally present
 });
 

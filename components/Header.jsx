@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { navCategories, siteConfig } from "@/lib/site";
 import { submitNewsletterSignup, validateNewsletterEmail } from "@/lib/newsletter";
-import { categoryKeyFromLabel } from "@/lib/categories";
+import { categoryLabel, categoryPathFromLabel, categoryUrlSlug } from "@/lib/categories";
 import { SocialIcon } from "./SocialIcon";
 import { useDialogFocus } from "@/lib/use-dialog-focus";
 
@@ -252,7 +252,7 @@ export function Header() {
           {navCategories.map((category) => (
             <Link
               key={category}
-              href={`/${categoryKeyFromLabel(category)}`}
+              href={categoryPathFromLabel(category)}
               onClick={() => setMenuOpen(false)}
               className="flex-none px-[19px] py-[14px] font-['Georgia','Times_New_Roman',serif] text-[14px] max-[780px]:border-b max-[780px]:border-[#ded8d1] max-[780px]:px-[9px] max-[780px]:py-[13px] hover:text-[#71151f] hover:bg-[#f8f5f1]"
             >
@@ -309,7 +309,7 @@ export function Header() {
                   onClick={() => setSearchOpen(false)}
                   className="grid grid-cols-[95px_1fr] max-[780px]:grid-cols-1 gap-x-[16px] gap-y-[4px] py-[14px] px-[4px] border-b border-[#ded8d1]"
                 >
-                  <span className="row-span-2 max-[780px]:row-auto text-[#71151f] uppercase text-[11px] font-extrabold tracking-[.12em] pt-[4px]">{item.category}</span>
+                  <span className="row-span-2 max-[780px]:row-auto text-[#71151f] uppercase text-[11px] font-extrabold tracking-[.12em] pt-[4px]">{categoryLabel(item.category)}</span>
                   <strong className="font-bold font-['Georgia','Times_New_Roman',serif] text-[18px]">{item.title}</strong>
                   <small className="text-[#6f6966] overflow-hidden whitespace-nowrap text-ellipsis">{item.summary}</small>
                 </Link>

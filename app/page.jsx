@@ -119,7 +119,7 @@ export default function Home() {
         <div className="bg-[#10263b] text-white p-[26px] max-[640px]:p-[22px]">
           <span className="text-[#d8b7a1] text-[9px] font-bold uppercase tracking-[.2em]">The Business Standard</span>
           <h1 id="news-standard" className={`${SERIF} text-[clamp(28px,3.5vw,47px)] leading-[.96] tracking-[-.025em] mt-[12px] mb-[14px]`}>Business, Finance<br />and Economic News</h1>
-          <p className="m-0 max-w-[540px] text-[#cbd4da] text-[13px] leading-[1.6]">Companies and business, economy and public policy, banking and finance, markets, technology and AI, and investigations. Read the sources and understand the context.</p>
+          <p className="m-0 max-w-[540px] text-[#cbd4da] text-[13px] leading-[1.6]">Companies and business, economy and public policy, banking and finance, markets, technology and AI, and public records and accountability. Read the sources and understand the context.</p>
         </div>
         {[
           { n: articles.length, t: "news posts", d: "Explore our regularly updated archive." },
@@ -429,10 +429,10 @@ export default function Home() {
             })}
           </div>
 
-          {/* Investigation - Controls the sticky area height */}
+          {/* Public Records & Accountability - Controls the sticky area height */}
           <div className="max-[1100px]:col-span-2 max-[780px]:col-span-1">
-            <SectionHeading>
-              <h2>Investigation</h2>
+            <SectionHeading action={<Link href={`/${categoryUrlSlug("investigation")}`}>View all</Link>}>
+              <h2>{categoryLabel("investigation")}</h2>
             </SectionHeading>
 
             {investigationFeature && <StoryCard article={investigationFeature} variant="lead" />}

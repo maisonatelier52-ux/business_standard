@@ -54,6 +54,13 @@ const siteJsonLd = {
       url: siteConfig.url,
       logo: { "@type": "ImageObject", url: `${siteConfig.url}/favicon.svg` },
       description: siteConfig.description,
+      email: siteConfig.emails.editor,
+      contactPoint: [
+        { "@type": "ContactPoint", contactType: "editorial", email: siteConfig.emails.editor, availableLanguage: "English" },
+        { "@type": "ContactPoint", contactType: "corrections", email: siteConfig.emails.corrections, availableLanguage: "English" },
+        { "@type": "ContactPoint", contactType: "news tips", email: siteConfig.emails.tips, availableLanguage: "English" },
+        { "@type": "ContactPoint", contactType: "advertising", email: siteConfig.emails.advertising, availableLanguage: "English" },
+      ],
       sameAs: socialLinks.map((social) => social.href),
     },
     {

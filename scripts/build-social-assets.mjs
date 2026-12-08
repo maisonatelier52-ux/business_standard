@@ -11,7 +11,7 @@ const cards = {
   technology: ["TECHNOLOGY & AI", "Innovation, power and accountability"],
   economy: ["ECONOMY & PUBLIC POLICY", "Growth, jobs, inflation, trade and policy"],
   markets: ["MARKETS", "Equities, bonds, currencies and commodities"],
-  investigation: ["INVESTIGATIONS", "Documents, oversight and public accountability"],
+  investigation: ["PUBLIC RECORDS & ACCOUNTABILITY", "Documents, oversight and public accountability"],
 };
 
 await mkdir(new URL("../public/og/", import.meta.url), { recursive: true });
@@ -21,7 +21,7 @@ for (const [slug, [rawTitle, deck]] of Object.entries(cards)) {
     <rect width="1200" height="630" fill="rgba(8,22,36,.18)"/>
     <rect x="74" y="70" width="9" height="490" fill="#8d1f2d"/>
     <text x="116" y="135" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" letter-spacing="5" fill="#f1c9ce">BUSINESSSTANDARD.ORG</text>
-    <text x="116" y="310" font-family="Georgia, Times New Roman, serif" font-size="74" font-weight="700" fill="#fffefa">${title}</text>
+    <text x="116" y="310" font-family="Georgia, Times New Roman, serif" font-size="${rawTitle.length > 24 ? 50 : 74}" font-weight="700" fill="#fffefa">${title}</text>
     <text x="116" y="375" font-family="Arial, Helvetica, sans-serif" font-size="29" fill="#d8e0e6">${deck}</text>
     <line x1="116" y1="437" x2="720" y2="437" stroke="#fffefa" stroke-opacity=".45"/>
     <text x="116" y="485" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#d8e0e6">Sources visible. Uncertainty labeled. Corrections preserved.</text>

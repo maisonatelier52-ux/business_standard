@@ -58,6 +58,7 @@ const LIST_PAGE_SIZE = 5;
 const categoryDescriptions = {
   economy: "Economic news and analysis on inflation, employment, growth, trade, consumer spending and monetary policy.",
   markets: "Financial market news and analysis covering equities, bonds, currencies, commodities and investor developments.",
+  investigation: "Public records, court filings, audits, regulatory actions and watchdog findings on institutions and officials, with the documents linked.",
 };
 
 export default async function CategoryPage({ params, searchParams }) {

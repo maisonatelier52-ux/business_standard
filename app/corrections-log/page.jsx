@@ -30,10 +30,11 @@ export default function CorrectionsLogPage() {
       eyebrow="Accountability"
       title="Corrections Log"
       updated="December 8, 2026"
+      contactEmail={siteConfig.emails.corrections}
       intro="Every correction and substantive update is recorded here with its date, the article affected and what changed."
       sections={entries.length
         ? entries.map((entry) => ({ heading: `${entry.date} — ${entry.title}`, body: [entry.change, entry.url ? `Article: ${siteConfig.url}${entry.url}` : ""].filter(Boolean) }))
-        : [{ heading: "Entries", body: ["No corrections have been entered in this log yet. To report an error, see the Corrections Policy or email " + siteConfig.email + "."] }]}
+        : [{ heading: "Entries", body: ["No corrections have been entered in this log yet. To report an error, see the Corrections Policy or email " + siteConfig.emails.corrections + "."] }]}
     />
   );
 }

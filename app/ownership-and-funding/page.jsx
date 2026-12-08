@@ -36,6 +36,7 @@ export default function OwnershipPage() {
       eyebrow="Transparency"
       title="Ownership & Funding"
       updated="December 8, 2026"
+      contactEmail={siteConfig.emails.editor}
       intro="Readers should know who publishes this site, who answers for it and how it is paid for."
       sections={[
         { heading: "Publisher", body: [
@@ -46,7 +47,7 @@ export default function OwnershipPage() {
         { heading: "Commercial relationships", body: relationships.length
           ? ["The publisher lists these paid, sponsored or materially supported relationships:", ...relationships]
           : ["The publisher has not yet listed any paid, sponsored or materially supported relationships on this page."] },
-        { heading: "Contact", body: [`Questions about ownership, funding or commercial relationships: ${siteConfig.email}.`] },
+        { heading: "Contact", body: [`Questions about ownership, funding or commercial relationships: ${siteConfig.emails.editor}. Advertising and sponsorship enquiries: ${siteConfig.emails.advertising}.`] },
       ]}
     />
   );

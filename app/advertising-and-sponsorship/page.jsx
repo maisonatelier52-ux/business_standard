@@ -29,6 +29,7 @@ export default function AdvertisingPage() {
       eyebrow="Accountability"
       title="Advertising and Sponsorship Policy"
       updated="December 8, 2026"
+      contactEmail={siteConfig.emails.advertising}
       intro="A reader should be able to judge whether anyone involved in a story has a stake in it."
       sections={[
         { heading: "Editorial independence", body: ["Advertisers, sponsors and commercial partners do not review, approve or influence the selection, wording or timing of independent editorial coverage."] },
@@ -36,7 +37,7 @@ export default function AdvertisingPage() {
         { heading: "Client and commissioned features", body: ["Features prepared for a named client or subject are identified as such on the page. Claims in these features are held to the same sourcing and correction standards as other articles, and unverified claims are marked as the client's own account."] },
         { heading: "Advertising", body: ["Advertisements, if displayed, are kept visually separate from editorial content and do not use the site's editorial format labels."] },
         { heading: "Affiliate and referral links", body: ["If a link earns the publisher a commission, the page states so beside the link."] },
-        { heading: "Questions and concerns", body: ["Readers who believe a page is commercial but unlabelled can write to " + siteConfig.email + ". Substantiated concerns lead to a label, a correction or removal."] },
+        { heading: "Questions and concerns", body: ["Readers who believe a page is commercial but unlabelled can write to " + siteConfig.emails.advertising + ". Substantiated concerns lead to a label, a correction or removal."] },
       ]}
     />
   );

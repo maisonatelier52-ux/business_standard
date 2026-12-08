@@ -3,7 +3,7 @@ import { siteConfig } from "@/lib/site";
 
 const SHELL = "w-[min(900px,calc(100%-40px))] max-[780px]:w-[min(100%-28px,900px)] mx-auto";
 
-export function PolicyPage({ eyebrow, title, intro, sections, updated = "September 4, 2026" }) {
+export function PolicyPage({ eyebrow, title, intro, sections, updated = "September 4, 2026", contactEmail }) {
   return (
     <main id="main-content">
       <header className="bg-[#101c27] text-white py-[58px]">
@@ -22,7 +22,7 @@ export function PolicyPage({ eyebrow, title, intro, sections, updated = "Septemb
             {body.map((paragraph) => <p key={paragraph} className="text-[#4f4a46] text-[16px] leading-[1.75] mb-[12px]">{paragraph}</p>)}
           </section>
         ))}
-        <p className="mt-[30px] text-[15px]">Questions may be sent to <a className="text-[#71151f] underline" href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a>.</p>
+        <p className="mt-[30px] text-[15px]">Questions may be sent to <a className="text-[#71151f] underline" href={`mailto:${contactEmail || siteConfig.emails.editor}`}>{contactEmail || siteConfig.emails.editor}</a>.</p>
       </article>
     </main>
   );
