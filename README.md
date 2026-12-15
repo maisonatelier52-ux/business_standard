@@ -4,7 +4,7 @@ A publish-ready U.S.-focused news site for [BusinessStandard.org](https://www.bu
 
 ## Editorial model
 
-- Nine active categories: Business, Economy, Finance, Markets, Technology, Politics, U.S., World and Investigation.
+- Six active sections: Companies & Business, Economy & Public Policy, Banking & Finance, Markets, Technology & AI and Public Records & Accountability. U.S./World is a geographic tag, not a section. Former Politics, U.S. and World URLs redirect to Economy & Public Policy.
 - Publish new articles directly in their respective JSON arrays. Economy and Markets now contain published articles. Category feeds show only articles explicitly assigned to that primary category.
 - Transparent collective topic-editor labels instead of invented personal bylines
 - A visible format label, source panel, corrections note, and structured NewsArticle metadata on every story
