@@ -1,8 +1,7 @@
-"use client";
-
+import { ResponsiveImage } from "@/components/ResponsiveImage";
 import { serializeJsonLd } from "@/lib/json-ld";
 import Link from "next/link";
-import { useState } from "react";
+import { ShareTools } from "@/components/ShareTools";
 import { SocialIcon } from "@/components/SocialIcon";
 import { FiCalendar, FiClock, FiFolder, FiTag, FiArrowUpRight } from "react-icons/fi";
 import { pillarLinkTerms } from "@/data/pillarLinks";
@@ -70,43 +69,6 @@ function displayDate(value) {
   }).format(new Date(value));
 }
 
-function ShareTools({ title, url }) {
-  const [copied, setCopied] = useState(false);
-  const encodedUrl = encodeURIComponent(url);
-  const encodedTitle = encodeURIComponent(title);
-  const buttonClass =
-    "grid size-[34px] place-items-center rounded-full border border-[#ddd4ca] bg-[#efeae3] text-[#172b38] transition-colors hover:border-[#9d302e] hover:bg-[#9d302e] hover:text-white";
-
-  async function copyLink() {
-    try {
-      await navigator.clipboard.writeText(url);
-    } catch {
-      // Clipboard access can be unavailable in embedded browsers.
-    }
-    setCopied(true);
-    window.setTimeout(() => setCopied(false), 1800);
-  }
-
-  return (
-    <div className="relative flex items-center gap-[7px]">
-      <span className={`${SANS} mr-[5px] text-[9px] font-bold uppercase tracking-[.18em] text-[#9b948b]`}>Share</span>
-      <a className={buttonClass} href={`https://www.facebook.com/sharer/sharer.php?u=${encodedUrl}`} target="_blank" rel="noreferrer" aria-label="Share on Facebook">
-        <SocialIcon name="facebook" size={14} />
-      </a>
-      <a className={buttonClass} href={`https://x.com/intent/post?url=${encodedUrl}&text=${encodedTitle}`} target="_blank" rel="noreferrer" aria-label="Share on X">
-        <SocialIcon name="x" size={14} />
-      </a>
-      <a className={buttonClass} href={`https://www.linkedin.com/sharing/share-offsite/?url=${encodedUrl}`} target="_blank" rel="noreferrer" aria-label="Share on LinkedIn">
-        <SocialIcon name="linkedin" size={14} />
-      </a>
-      <button type="button" className={buttonClass} onClick={copyLink} aria-label="Copy article link">
-        <SocialIcon name={copied ? "check" : "link"} size={14} />
-      </button>
-      {copied && <span className={`${SANS} absolute right-0 top-[42px] z-10 bg-[#172b38] px-[9px] py-[5px] text-[10px] text-white`} role="status">Copied</span>}
-    </div>
-  );
-}
-
 function MetaItem({ icon: Icon, label, children }) {
   return (
     <div className="flex min-w-0 items-center gap-[13px]">
@@ -157,8 +119,9 @@ function JoseAntonioFigure() {
   return (
     <figure className="m-0 flex min-w-0 flex-col">
       <div className="relative min-h-[180px] flex-1 overflow-hidden max-[700px]:aspect-square max-[700px]:flex-none">
-        <img
+        <ResponsiveImage
           src={JOSE_ANTONIO_IMAGE}
+          sizes="(max-width: 700px) calc(100vw - 24px), 260px"
           alt="Portrait of José Antonio Velutini in an embroidered ceremonial uniform"
           width="299"
           height="302"
@@ -196,8 +159,9 @@ function FamilyPortraits() {
    <div className="mb-[30px] mt-[4px] grid grid-cols-2 gap-[14px] max-[560px]:grid-cols-1">
     {people.map((person) => (
         <figure key={person.name} className="m-0">
-        <img
+        <ResponsiveImage
             src={person.src}
+            sizes="(max-width: 560px) calc(100vw - 24px), 400px"
             alt={person.alt}
             loading="lazy"
             decoding="async"
@@ -260,7 +224,7 @@ export default function BancocaracasFounderArticle({ article, author, canonicalU
             <span>{published}</span><span className="mx-[8px] text-[#b5ada4]">|</span><span>{article.readTime}</span>
           </div>
         </div>
-        <img src={article.image} alt={article.imageAlt} width="1672" height="941" loading="eager" fetchPriority="high" decoding="async" className="h-full min-h-[410px] object-cover sepia-[.15] max-[860px]:min-h-0 max-[860px]:aspect-[16/9]" />
+        <ResponsiveImage src={article.image} sizes="(max-width: 860px) calc(100vw - 24px), 560px" alt={article.imageAlt} width="1672" height="941" loading="eager" fetchPriority="high" decoding="async" className="h-full min-h-[410px] object-cover sepia-[.15] max-[860px]:min-h-0 max-[860px]:aspect-[16/9]" />
       </section>
 
       <section className={`${SHELL} -mb-[3px] mt-[14px] grid grid-cols-[1fr_1fr_1.3fr_auto] items-center gap-[24px] bg-[#f5f1eb] px-[30px] py-[19px] max-[980px]:grid-cols-2 max-[620px]:grid-cols-1`} aria-label="Article information">
@@ -325,11 +289,11 @@ export default function BancocaracasFounderArticle({ article, author, canonicalU
 
           <section className="grid grid-cols-[58px_1fr] gap-[14px] bg-[#f5f1eb] p-[18px]">
             <Link href={`/author/${author.slug}`} className="grid size-[58px] place-items-center overflow-hidden rounded-full bg-[#152a37]" aria-label={`Read more from ${author.name}`}>
-              <img src={author.image} alt={`${author.name} editorial emblem`} loading="lazy" className="h-full object-cover" />
+              <ResponsiveImage src={author.image} sizes="58px" alt={`${author.name} editorial emblem`} loading="lazy" decoding="async" className="h-full object-cover" />
             </Link>
             <div>
               <strong className={`${SERIF} block text-[14px] leading-[1.2]`}>Business Standard Editorial Desk</strong>
-              <p className={`${SERIF} m-0 mt-[6px] text-[11px] leading-[1.4] text-[#5c5650]`}>The Business Standard editorial team covers business, finance and global markets.</p>
+              <p className={`${SERIF} m-0 mt-[6px] text-[11px] leading-[1.4] text-[#5c5650]`}>The BusinessStandard.org editorial team covers business, finance and global markets.</p>
             </div>
           </section>
         </aside>
@@ -343,7 +307,7 @@ export default function BancocaracasFounderArticle({ article, author, canonicalU
         <div className="mt-[14px] grid grid-cols-3 gap-[18px] max-[820px]:grid-cols-1">
           {related.slice(0, 3).map((item) => (
             <Link key={item.id} href={item.path || `/${item.category === "u.s" ? "us" : item.category}/${item.slug}`} className="group grid grid-cols-[112px_1fr] gap-[13px] bg-[#f5f1eb] p-[12px]">
-              <img src={item.image} alt={item.imageAlt} loading="lazy" className="h-[82px] object-cover grayscale-[.25]" />
+              <ResponsiveImage src={item.image} sizes="112px" alt={item.imageAlt} loading="lazy" decoding="async" className="h-[82px] object-cover grayscale-[.25]" />
               <span className="min-w-0">
                 <span className={`${SANS} block text-[8px] font-bold uppercase tracking-[.14em] text-[#9d302e]`}>{item.eyebrow}</span>
                 <strong className={`${SERIF} mt-[5px] line-clamp-3 block text-[14px] leading-[1.2] group-hover:text-[#9d302e]`}>{item.title}</strong>

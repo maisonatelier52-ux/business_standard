@@ -1,3 +1,4 @@
+import { ResponsiveImage } from "@/components/ResponsiveImage";
 import Link from "next/link";
 import { categoryLabel, categoryUrlSlug } from "@/lib/categories";
 import { SocialIcon } from "@/components/SocialIcon";
@@ -20,7 +21,7 @@ function NavCard({ article, direction }) {
       }`}
     >
       <span className="block w-[76px] h-[76px] flex-none overflow-hidden [&>img]:w-full [&>img]:h-full [&>img]:object-cover">
-        <img src={article.image} alt={article.imageAlt} loading="lazy" />
+        <ResponsiveImage src={article.image} sizes="76px" alt={article.imageAlt} loading="lazy" decoding="async" />
       </span>
       <span className={`flex flex-col gap-[6px] min-w-0 ${isPrev ? "items-start" : "items-end"}`}>
         <span

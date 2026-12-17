@@ -1,6 +1,6 @@
 
 import Link from "next/link";
-import { categoryKeyFromLabel } from "@/lib/categories";
+import { categoryPathFromLabel } from "@/lib/categories";
 import { navCategories, siteConfig, socialLinks } from "@/lib/site";
 import { SocialIcon } from "./SocialIcon";
 
@@ -68,7 +68,7 @@ export function Footer() {
               <Link
                 key={category}
                 className={linkClass}
-                href={`/${categoryKeyFromLabel(category)}`}
+                href={categoryPathFromLabel(category)}
               >
                 {category}
               </Link>

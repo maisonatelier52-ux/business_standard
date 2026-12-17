@@ -1,3 +1,4 @@
+import { ResponsiveImage } from "@/components/ResponsiveImage";
 import { serializeJsonLd } from "@/lib/json-ld";
 import Link from "next/link";
 import { FiArrowUpRight, FiCalendar, FiClock, FiFolder, FiLink, FiTag } from "react-icons/fi";
@@ -59,7 +60,7 @@ export default function PillarNewsarticle({ article, canonicalUrl, related, json
             <span>{published}</span><span className="mx-[8px] text-[#b5ada4]">|</span><span>{article.readTime}</span>
           </div>
         </div>
-        <img src={article.image} alt={article.imageAlt} width="1536" height="1024" loading="eager" fetchPriority="high" decoding="async" className="h-full min-h-[410px] object-cover sepia-[.08] max-[860px]:min-h-0 max-[860px]:aspect-[3/2]" />
+        <ResponsiveImage src={article.image} sizes="(max-width: 860px) calc(100vw - 24px), 560px" alt={article.imageAlt} width="1536" height="1024" loading="eager" fetchPriority="high" decoding="async" className="h-full min-h-[410px] object-cover sepia-[.08] max-[860px]:min-h-0 max-[860px]:aspect-[3/2]" />
       </section>
 
       <section className={`${SHELL} -mb-[3px] mt-[14px] grid grid-cols-[1fr_1fr_1.3fr_auto] items-center gap-[24px] bg-[#f5f1eb] px-[30px] py-[19px] max-[980px]:grid-cols-2 max-[620px]:grid-cols-1`} aria-label="Article information">
@@ -118,7 +119,7 @@ export default function PillarNewsarticle({ article, canonicalUrl, related, json
          {author && (
             <section className="grid grid-cols-[58px_1fr] gap-[14px] bg-[#f5f1eb] p-[18px]">
               <Link href={`/author/${author.slug}`} className="grid size-[58px] place-items-center overflow-hidden rounded-full bg-[#152a37]" aria-label={`Read more from ${author.name}`}>
-                <img src={author.image} alt={`${author.name} editorial emblem`} loading="lazy" className="h-full object-cover" />
+                <ResponsiveImage src={author.image} sizes="58px" alt={`${author.name} editorial emblem`} loading="lazy" decoding="async" className="h-full object-cover" />
               </Link>
               <div>
                 <span className={`${SANS} block text-[8px] font-bold uppercase tracking-[.16em] text-[#6d6761]`}>Written by</span>
@@ -138,7 +139,7 @@ export default function PillarNewsarticle({ article, canonicalUrl, related, json
         <div className="mt-[14px] grid grid-cols-3 gap-[18px] max-[820px]:grid-cols-1">
           {related.slice(0, 3).map((item) => (
             <Link key={item.id} href={relatedHref(item)} className="group grid grid-cols-[112px_1fr] gap-[13px] bg-[#f5f1eb] p-[12px]">
-              <img src={item.image} alt={item.imageAlt} loading="lazy" className="h-[82px] w-full object-cover grayscale-[.18]" />
+              <ResponsiveImage src={item.image} sizes="112px" alt={item.imageAlt} loading="lazy" decoding="async" className="h-[82px] w-full object-cover grayscale-[.18]" />
               <span className="min-w-0">
                 <span className={`${SANS} block text-[8px] font-bold uppercase tracking-[.14em] text-[#9d302e]`}>{item.eyebrow}</span>
                 <strong className={`${SERIF} mt-[5px] line-clamp-3 block text-[14px] leading-[1.2] group-hover:text-[#9d302e]`}>{item.title}</strong>

@@ -1,3 +1,4 @@
+import { ResponsiveImage } from "@/components/ResponsiveImage";
 import { serializeJsonLd } from "@/lib/json-ld";
 import { notFound } from "next/navigation";
 import Link from "next/link";
@@ -96,7 +97,7 @@ export default async function AuthorPage({ params, searchParams }) {
           <div className="bg-white border border-[#e5e0d8] rounded-[18px] shadow-[0_18px_44px_-24px_rgba(26,26,26,0.25)] px-[36px] py-[36px] max-[560px]:px-[22px]">
             <div className="flex flex-wrap max-[720px]:flex-col max-[720px]:items-center max-[720px]:text-center gap-[32px] items-start">
               <div className="w-[132px] h-[132px] shrink-0 rounded-full overflow-hidden bg-[#10263b] ring-[6px] ring-[#f7f5f2] shadow-[0_10px_24px_-10px_rgba(26,26,26,0.35)]">
-                <img src={author.image} alt={`${author.name} editorial emblem`} className="w-full h-full object-cover" />
+                <ResponsiveImage src={author.image} sizes="160px" alt={`${author.name} editorial emblem`} className="w-full h-full object-cover" />
               </div>
 
               <div className="flex-1 min-w-[260px] max-[720px]:min-w-0">

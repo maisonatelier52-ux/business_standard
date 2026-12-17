@@ -1,3 +1,4 @@
+import { ResponsiveImage, getResponsiveImageProps } from "@/components/ResponsiveImage";
 import Link from "next/link";
 import { BreakingTicker } from "@/components/BreakingTicker";
 import { Newsletter } from "@/components/Newsletter";
@@ -117,7 +118,7 @@ export default function Home() {
 
       <section className={`${SHELL} grid grid-cols-[minmax(0,1.6fr)_repeat(3,minmax(150px,.55fr))] max-[900px]:grid-cols-2 max-[640px]:grid-cols-1 gap-[1px] bg-[#d9d3ca] border border-[#d9d3ca] mt-[22px]`} aria-labelledby="news-standard">
         <div className="bg-[#10263b] text-white p-[26px] max-[640px]:p-[22px]">
-          <span className="text-[#d8b7a1] text-[9px] font-bold uppercase tracking-[.2em]">The Business Standard</span>
+          <span className="text-[#d8b7a1] text-[9px] font-bold uppercase tracking-[.2em]">BusinessStandard.org</span>
           <h1 id="news-standard" className={`${SERIF} text-[clamp(28px,3.5vw,47px)] leading-[.96] tracking-[-.025em] mt-[12px] mb-[14px]`}>Business, Finance<br />and Economic News</h1>
           <p className="m-0 max-w-[540px] text-[#cbd4da] text-[13px] leading-[1.6]">Companies and business, economy and public policy, banking and finance, markets, technology and AI, and public records and accountability. Read the sources and understand the context.</p>
         </div>
@@ -282,29 +283,12 @@ export default function Home() {
           rel="sponsored noopener noreferrer"
           aria-label="Advertisement"
         >
-          {/* Desktop advertisement */}
-          <img
-            src="/images/ads/ad-desktop.webp"
-            alt="Advertisement"
-            loading="lazy"
-            className="absolute inset-0 w-full h-full object-contain !block max-[1100px]:!hidden"
-          />
-
-          {/* Tablet advertisement */}
-          <img
-            src="/images/ads/ad-tablet.webp"
-            alt="Advertisement"
-            loading="lazy"
-            className="absolute inset-0 w-full h-full object-cover !hidden max-[1100px]:!block max-[780px]:!hidden"
-          />
-
-          {/* Mobile advertisement */}
-          <img
-            src="/images/ads/ad-mobile.webp"
-            alt="Advertisement"
-            loading="lazy"
-            className="absolute inset-0 w-full h-full object-cover !hidden max-[780px]:!block"
-          />
+          {/* Art-directed picture: select just one advertisement for the viewport. */}
+          <picture className="absolute inset-0">
+            <source media="(max-width: 780px)" srcSet={getResponsiveImageProps("/images/ads/ad-mobile.webp", "100vw").srcSet || "/images/ads/ad-mobile.webp"} sizes="100vw" />
+            <source media="(max-width: 1100px)" srcSet={getResponsiveImageProps("/images/ads/ad-tablet.webp", "100vw").srcSet || "/images/ads/ad-tablet.webp"} sizes="100vw" />
+            <ResponsiveImage src="/images/ads/ad-desktop.webp" alt="Advertisement" sizes="320px" className="absolute inset-0 w-full h-full object-contain max-[1100px]:object-cover" />
+          </picture>
         </a>
       </section>
 
@@ -405,8 +389,9 @@ export default function Home() {
                   key={author.slug}
                 >
                   <span className="block w-[50px] h-[50px] rounded-full overflow-hidden bg-[#f4ecdc] ring-1 ring-[#d9d3ca]">
-                    <img
+                    <ResponsiveImage
                       src={author.image}
+                      sizes="50px"
                       alt={`${author.name} editorial emblem`}
                       loading="lazy"
                       className="w-full h-full object-cover"

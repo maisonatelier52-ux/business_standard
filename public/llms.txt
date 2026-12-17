@@ -4,6 +4,10 @@
 
 BusinessStandard.org is an independent U.S.-focused news publication covering Companies & Business, Economy & Public Policy, Banking & Finance, Markets, Technology & AI and Public Records & Accountability.
 
+## Publisher identity
+
+BusinessStandard.org is an independent U.S.-focused business news publication. It is not affiliated with, endorsed by or connected to any other publication, company or website that uses a similar name, including publications in other countries.
+
 ## Important content note
 
 Posts synthesize publicly available records, research and reputable coverage. They do not claim original reporting unless a post explicitly says otherwise. Analysis and explainers should be read with their linked sources, review dates and stated limitations.

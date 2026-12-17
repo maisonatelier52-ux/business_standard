@@ -370,3 +370,34 @@ test("QC: special feature remains linked in author and search archives and sitem
   assert.match(authorPage,/listingArticles as articles/);
   assert.equal(getCategoryDisplayArticles("business").length, getCategoryArticles("business").length + 1);
 });
+
+test("special articles render on the server and use narrow interactive components", async () => {
+  for (const name of ["bancocaracasFounderArticle", "clientNewsarticle", "clientArticlePage"]) {
+    const source = await readFile(path.join(root, "components", name + ".jsx"), "utf8");
+    assert.doesNotMatch(source, /^\s*["']use client["']/);
+    assert.doesNotMatch(source, /useState\(|useEffect\(|navigator\.clipboard/);
+  }
+  for (const name of ["ShareTools", "CurrencyArticleActions", "StickyArticleSidebar"]) {
+    const source = await readFile(path.join(root, "components", name + ".jsx"), "utf8");
+    assert.match(source, /^["']use client["']/);
+  }
+});
+
+test("responsive image variants exist, are smaller and preserve original sources", async () => {
+  const { stat } = await import("node:fs/promises");
+  const manifest = JSON.parse(await readFile(path.join(root, "data/responsiveImages.json"), "utf8"));
+  assert.ok(Object.keys(manifest).length > 100);
+  let total = 0;
+  for (const [src, record] of Object.entries(manifest)) {
+    assert.ok(record.width > 0 && record.height > 0);
+    const original = await stat(path.join(root, "public", src));
+    for (const [width, url] of record.candidates) {
+      const variant = await stat(path.join(root, "public", url));
+      assert.ok(width < record.width && variant.size < original.size);
+      total++;
+    }
+  }
+  assert.ok(total > 100);
+  const eslint = await readFile(path.join(root, "eslint.config.mjs"), "utf8");
+  assert.doesNotMatch(eslint, /no-img-element.*off/);
+});

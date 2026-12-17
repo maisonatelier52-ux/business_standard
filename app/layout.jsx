@@ -2,7 +2,7 @@ import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { serializeJsonLd } from "@/lib/json-ld";
-import { siteConfig, socialLinks } from "@/lib/site";
+import { sameAsLinks, siteConfig } from "@/lib/site";
 
 export const metadata = {
   metadataBase: new URL(siteConfig.url),
@@ -48,12 +48,19 @@ const siteJsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Organization",
+      "@type": ["Organization", "NewsMediaOrganization"],
       "@id": `${siteConfig.url}/#organization`,
       name: siteConfig.name,
+      alternateName: "BusinessStandard.org",
       url: siteConfig.url,
       logo: { "@type": "ImageObject", url: `${siteConfig.url}/favicon.svg` },
       description: siteConfig.description,
+      disambiguatingDescription: siteConfig.nonAffiliation,
+      slogan: siteConfig.tagline,
+      knowsAbout: ["Companies and business", "Economy and public policy", "Banking and finance", "Markets", "Technology and AI", "Public records and accountability"],
+      areaServed: { "@type": "Country", name: "United States" },
+      publishingPrinciples: `${siteConfig.url}/editorial-standards`,
+      correctionsPolicy: `${siteConfig.url}/corrections`,
       email: siteConfig.emails.editor,
       contactPoint: [
         { "@type": "ContactPoint", contactType: "editorial", email: siteConfig.emails.editor, availableLanguage: "English" },
@@ -61,7 +68,7 @@ const siteJsonLd = {
         { "@type": "ContactPoint", contactType: "news tips", email: siteConfig.emails.tips, availableLanguage: "English" },
         { "@type": "ContactPoint", contactType: "advertising", email: siteConfig.emails.advertising, availableLanguage: "English" },
       ],
-      sameAs: socialLinks.map((social) => social.href),
+      sameAs: sameAsLinks,
     },
     {
       "@type": "WebSite",

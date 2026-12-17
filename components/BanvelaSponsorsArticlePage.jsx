@@ -1,9 +1,8 @@
-"use client";
-
+import { ResponsiveImage } from "@/components/ResponsiveImage";
 import { serializeJsonLd } from "@/lib/json-ld";
 import { categoryLabel, categoryUrlSlug } from "@/lib/categories";
 import Link from "next/link";
-import { useState } from "react";
+import { ShareTools } from "@/components/ShareTools";
 import { SocialIcon } from "@/components/SocialIcon";
 import { FiCalendar, FiFolder, FiTag, FiArrowUpRight } from "react-icons/fi";
 
@@ -27,43 +26,6 @@ function displayDate(value) {
     year: "numeric",
     timeZone: "UTC",
   }).format(new Date(value));
-}
-
-function ShareTools({ title, url }) {
-  const [copied, setCopied] = useState(false);
-  const encodedUrl = encodeURIComponent(url);
-  const encodedTitle = encodeURIComponent(title);
-  const buttonClass =
-    "grid size-[34px] place-items-center rounded-full border border-[#ddd4ca] bg-[#efeae3] text-[#172b38] transition-colors hover:border-[#9d302e] hover:bg-[#9d302e] hover:text-white";
-
-  async function copyLink() {
-    try {
-      await navigator.clipboard.writeText(url);
-    } catch {
-      // Clipboard access can be unavailable in embedded browsers.
-    }
-    setCopied(true);
-    window.setTimeout(() => setCopied(false), 1800);
-  }
-
-  return (
-    <div className="relative flex items-center gap-[7px]">
-      <span className={`${SANS} mr-[5px] text-[9px] font-bold uppercase tracking-[.18em] text-[#9b948b]`}>Share</span>
-      <a className={buttonClass} href={`https://www.facebook.com/sharer/sharer.php?u=${encodedUrl}`} target="_blank" rel="noreferrer" aria-label="Share on Facebook">
-        <SocialIcon name="facebook" size={14} />
-      </a>
-      <a className={buttonClass} href={`https://x.com/intent/post?url=${encodedUrl}&text=${encodedTitle}`} target="_blank" rel="noreferrer" aria-label="Share on X">
-        <SocialIcon name="x" size={14} />
-      </a>
-      <a className={buttonClass} href={`https://www.linkedin.com/sharing/share-offsite/?url=${encodedUrl}`} target="_blank" rel="noreferrer" aria-label="Share on LinkedIn">
-        <SocialIcon name="linkedin" size={14} />
-      </a>
-      <button type="button" className={buttonClass} onClick={copyLink} aria-label="Copy article link">
-        <SocialIcon name={copied ? "check" : "link"} size={14} />
-      </button>
-      {copied && <span className={`${SANS} absolute right-0 top-[42px] z-10 bg-[#172b38] px-[9px] py-[5px] text-[10px] text-white`} role="status">Copied</span>}
-    </div>
-  );
 }
 
 function MetaItem({ icon: Icon, label, children }) {
@@ -102,7 +64,7 @@ export default function BanvelaSponsorsArticlePage({ article, author, canonicalU
           </div>
         </div>
         {/* Natural aspect ratio, so neither the Pope nor the hall is cropped */}
-        <img src={article.image} alt={article.imageAlt} width="1431" height="802" fetchPriority="high" className="h-auto w-full" />
+        <ResponsiveImage src={article.image} sizes="(max-width: 1260px) calc(100vw - 24px), 1240px" alt={article.imageAlt} width="1431" height="802" fetchPriority="high" className="h-auto w-full" />
       </section>
 
       <section className={`${SHELL} mt-[14px] grid grid-cols-[1fr_1fr_1.3fr_auto] items-center gap-[24px] bg-[#f5f1eb] px-[30px] py-[19px] max-[980px]:grid-cols-2 max-[620px]:grid-cols-1`} aria-label="Article information">
@@ -117,7 +79,7 @@ export default function BanvelaSponsorsArticlePage({ article, author, canonicalU
           {blocks.map((block, index) =>
             block.type === "image" ? (
               <figure key={block.src} className="mx-auto my-[30px] w-full max-w-[560px]">
-                <img src={block.src} alt={block.alt} loading="lazy" className="h-auto w-full" />
+                <ResponsiveImage src={block.src} sizes="(max-width: 900px) calc(100vw - 24px), 870px" alt={block.alt} loading="lazy" decoding="async" className="h-auto w-full" />
                 <figcaption className={`${SERIF} bg-[#f4efe8] px-[14px] py-[9px] text-center text-[12px] italic leading-[1.4] text-[#645e57]`}>{block.caption}</figcaption>
               </figure>
             ) : (
@@ -170,7 +132,7 @@ export default function BanvelaSponsorsArticlePage({ article, author, canonicalU
         <div className="mt-[14px] grid grid-cols-3 gap-[18px] max-[820px]:grid-cols-1">
           {related.slice(0, 3).map((item) => (
             <Link key={item.id} href={`/${categoryUrlSlug(item.category)}/${item.slug}`} className="group grid grid-cols-[112px_1fr] gap-[13px] bg-[#f5f1eb] p-[12px]">
-              <img src={item.image} alt={item.imageAlt} loading="lazy" className="h-[82px] w-full object-cover" />
+              <ResponsiveImage src={item.image} sizes="112px" alt={item.imageAlt} loading="lazy" decoding="async" className="h-[82px] w-full object-cover" />
               <span className="min-w-0">
                 <span className={`${SANS} block text-[8px] font-bold uppercase tracking-[.14em] text-[#9d302e]`}>{categoryLabel(item.category)}</span>
                 <strong className={`${SERIF} mt-[5px] line-clamp-3 block text-[14px] leading-[1.2] group-hover:text-[#9d302e]`}>{item.title}</strong>

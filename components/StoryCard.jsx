@@ -1,3 +1,4 @@
+import { ResponsiveImage } from "@/components/ResponsiveImage";
 import { formatLabel } from "@/lib/editorial";
 import Link from "next/link";
 import { categoryLabel, categoryUrlSlug, formatDate } from "@/data/news";
@@ -107,11 +108,13 @@ export function StoryCard({
         href={`/${categoryUrlSlug(article.category)}/${article.slug}`}
         aria-label={article.title}
       >
-        <img
+        <ResponsiveImage
           className="w-full h-full object-cover transition-transform duration-[550ms] ease-in-out group-hover:scale-[1.035]"
           src={article.image}
           alt={article.imageAlt}
           loading={priority ? "eager" : "lazy"}
+          fetchPriority={priority ? "high" : undefined}
+          sizes={isHorizontal ? "(max-width: 480px) 96px, 112px" : isOverlay ? "(max-width: 780px) 100vw, 760px" : isLead ? "(max-width: 780px) 100vw, 420px" : "(max-width: 780px) 100vw, 320px"}
         />
 
         {isOverlay && (

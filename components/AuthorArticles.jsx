@@ -1,3 +1,4 @@
+import { ResponsiveImage } from "@/components/ResponsiveImage";
 import Link from "next/link";
 import { Pagination } from "@/components/Pagination";
 import { categoryLabel, categoryUrlSlug, timeAgo } from "@/data/news";
@@ -22,7 +23,7 @@ export function AuthorArticles({ authorName, stories, page, basePath }) {
         {visible.map((article) => (
           <Link key={article.id} href={`/${categoryUrlSlug(article.category)}/${article.slug}`} className="flex flex-col group">
             <span className="block w-full aspect-[16/10] overflow-hidden mb-[12px] [&>img]:w-full [&>img]:h-full [&>img]:object-cover [&>img]:transition-transform [&>img]:duration-500 [&>img]:ease-in-out group-hover:[&>img]:scale-[1.04]">
-              <img src={article.image} alt={article.imageAlt} loading="lazy" />
+              <ResponsiveImage src={article.image} sizes="(max-width: 600px) calc(100vw - 24px), (max-width: 900px) 48vw, 400px" alt={article.imageAlt} loading="lazy" decoding="async" />
             </span>
             <span className={CATEGORY_LABEL}>{categoryLabel(article.category)}</span>
             <h3 className={`mt-[8px] mb-[6px] font-bold ${SERIF} text-[20px] leading-[1.2] text-[#1a1a1a] group-hover:text-[#7a1f2b]`}>{article.title}</h3>

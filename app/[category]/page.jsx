@@ -1,3 +1,4 @@
+import { ResponsiveImage } from "@/components/ResponsiveImage";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Newsletter } from "@/components/Newsletter";
@@ -139,8 +140,9 @@ export default async function CategoryPage({ params, searchParams }) {
                 className="max-[480px]:hidden aspect-[1.45] overflow-hidden block [&>img]:h-full [&>img]:object-cover"
                 href={`/${categoryUrlSlug(article.category)}/${article.slug}`}
               >
-                <img
+                <ResponsiveImage
                   src={article.image}
+                  sizes="(max-width: 480px) 1px, (max-width: 900px) 35vw, 280px"
                   alt={article.imageAlt}
                   loading="lazy"
                 />

@@ -116,7 +116,8 @@ function buildArticles() {
         templated,
         directSourceCount: directSources,
         indexable: !ENFORCE_INDEX_ELIGIBILITY || isClientFeature || hasReview,
-        updatedAt: item.updatedAt || publishedAt,
+        // dateModified must never precede datePublished (some source records had it earlier).
+        updatedAt: item.updatedAt && Date.parse(item.updatedAt) >= Date.parse(publishedAt) ? new Date(item.updatedAt).toISOString() : publishedAt,
         whyItMatters: item.whyItMatters,
         whatToWatch: item.whatToWatch,
         verificationNote: hasReview ? (ledger.note || "Sources checked by the Business Standard Editorial Desk.") : (templated || directSources === 0 ? "The sources for this summary have not been confirmed against the original reports. Treat it as a general summary, not a verified account." : "The Editorial Desk has not yet recorded a completed source check for this article. Treat linked sources as the primary record."),

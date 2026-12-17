@@ -1,3 +1,4 @@
+import { ResponsiveImage } from "@/components/ResponsiveImage";
 import { formatLabel } from "@/lib/editorial";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -15,12 +16,20 @@ import { getPillarArticle, getRelatedPillars, pillarArticles } from "@/data/pill
 import { siteConfig } from "@/lib/site";
 import { splitLinkedText } from "@/lib/article-links";
 import { serializeJsonLd } from "@/lib/json-ld";
+import { safeModified, seoTitle } from "@/lib/seo";
 
 const publishedArticlePaths = new Set(articles.map(a => `/${categoryUrlSlug(a.category)}/${a.slug}`));
 function LinkedParagraph({ block }) {
   return splitLinkedText(block.text, block.links, publishedArticlePaths).map((part, index) => part.href ? <Link key={index} href={part.href} className="text-[#71151f] underline underline-offset-2 hover:text-[#10263b]">{part.text}</Link> : part.text);
 }
 
+
+// Structured-data citations always mirror the sources listed on the page, so the
+// visible evidence trail and the schema never disagree (including client features).
+function citationUrls(sources = []) {
+  const urls = Array.from(new Set(sources.map((item) => item?.url).filter((url) => typeof url === "string" && /^https?:\/\//i.test(url))));
+  return urls.length ? urls : undefined;
+}
 
 const BANCO_CARACAS_SLUG = "banco-caracas-herrera-velutini-banking-history";
 const FOUNDERS_FAMILY_SLUG = "founders-family-history-banco-caracas-velutini";
@@ -70,8 +79,9 @@ export async function generateMetadata({ params }) {
   if (isCurrencyOfTrust(category, slug)) {
     const client = currencyOfTrustArticle;
     const url = `${siteConfig.url}/${CURRENCY_OF_TRUST_CATEGORY}/${CURRENCY_OF_TRUST_SLUG}`;
+    const clientTitle = seoTitle(CURRENCY_OF_TRUST_SLUG, client.metaTitle);
     return {
-      title: client.metaTitle,
+      title: { absolute: clientTitle },
       description: client.metaDescription,
       alternates: { canonical: url },
       authors: [{ name: "Business Standard Editorial Team" }],
@@ -82,23 +92,25 @@ export async function generateMetadata({ params }) {
       },
       openGraph: {
         type: "article",
-        title: client.metaTitle,
+        siteName: siteConfig.name,
+        title: clientTitle,
         description: client.metaDescription,
         url,
         locale: "en_US",
         images: [{ url: `${siteConfig.url}${client.image}`, alt: client.imageAlt }],
         publishedTime: client.publishedAt,
-        modifiedTime: client.updatedAt,
+        modifiedTime: safeModified(client.publishedAt, client.updatedAt),
         section: "Business",
       },
-      twitter: { card: "summary_large_image", title: client.metaTitle, description: client.metaDescription, images: [`${siteConfig.url}${client.image}`] },
+      twitter: { card: "summary_large_image", title: clientTitle, description: client.metaDescription, images: [`${siteConfig.url}${client.image}`] },
     };
   }
   const pillarArticle = getPillarArticle(category, slug);
   if (pillarArticle) {
     const url = `${siteConfig.url}${pillarArticle.path}`;
+    const pillarTitle = seoTitle(pillarArticle.slug, pillarArticle.metaTitle);
     return {
-      title: pillarArticle.metaTitle,
+      title: { absolute: pillarTitle },
       description: pillarArticle.metaDescription,
       alternates: { canonical: url },
       authors: [{ name: "Business Standard Editorial Desk" }],
@@ -115,19 +127,20 @@ export async function generateMetadata({ params }) {
       },
       openGraph: {
         type: "article",
-        title: pillarArticle.metaTitle,
+        siteName: siteConfig.name,
+        title: pillarTitle,
         description: pillarArticle.metaDescription,
         url,
         locale: "en_US",
         alternateLocale: ["en_GB", "en_AE"],
         images: [{ url: `${siteConfig.url}${pillarArticle.image}`, alt: pillarArticle.imageAlt }],
         publishedTime: pillarArticle.publishedAt,
-        modifiedTime: pillarArticle.updatedAt,
+        modifiedTime: safeModified(pillarArticle.publishedAt, pillarArticle.updatedAt),
         section: "Banco Caracas Pillars",
       },
       twitter: {
         card: "summary_large_image",
-        title: pillarArticle.metaTitle,
+        title: pillarTitle,
         description: pillarArticle.metaDescription,
         images: [`${siteConfig.url}${pillarArticle.image}`],
       },
@@ -137,11 +150,11 @@ export async function generateMetadata({ params }) {
   if (!article) return {};
   const url = `${siteConfig.url}/${categoryUrlSlug(article.category)}/${article.slug}`;
   const hasPrimaryImage = Boolean(article.image);
-  const pageTitle = article.metaTitle || article.title;
+  const pageTitle = seoTitle(article.slug, article.metaTitle || article.title);
   const pageDescription = article.metaDescription || article.summary;
   const authorName = getAuthor(article.authorSlug)?.name || siteConfig.name;
   return {
-    title: pageTitle,
+    title: { absolute: pageTitle },
     description: pageDescription,
     alternates: {
       canonical: url,
@@ -160,6 +173,7 @@ export async function generateMetadata({ params }) {
     },
     openGraph: {
       type: "article",
+      siteName: siteConfig.name,
       title: pageTitle,
       description: pageDescription,
       url,
@@ -167,7 +181,7 @@ export async function generateMetadata({ params }) {
       alternateLocale: ["en_GB", "en_AE"],
       images: hasPrimaryImage ? [{ url: `${siteConfig.url}${article.image}`, alt: article.imageAlt }] : [],
       publishedTime: article.publishedAt,
-      modifiedTime: article.updatedAt,
+      modifiedTime: safeModified(article.publishedAt, article.updatedAt),
       section: categoryLabel(article.category),
     },
     twitter: { card: hasPrimaryImage ? "summary_large_image" : "summary", title: pageTitle, description: pageDescription, images: hasPrimaryImage ? [`${siteConfig.url}${article.image}`] : [] },
@@ -192,7 +206,7 @@ export default async function ArticlePage({ params }) {
           "@type": "WebPage",
           "@id": `${canonicalUrl}#webpage`,
           url: canonicalUrl,
-          name: client.metaTitle,
+          name: seoTitle(CURRENCY_OF_TRUST_SLUG, client.metaTitle),
           description: client.metaDescription,
           isPartOf: { "@id": `${siteConfig.url}/#website` },
           breadcrumb: { "@id": `${canonicalUrl}#breadcrumb` },
@@ -217,7 +231,7 @@ export default async function ArticlePage({ params }) {
           url: canonicalUrl,
           image: [`${siteConfig.url}${client.image}`],
           datePublished: client.publishedAt,
-          dateModified: client.updatedAt,
+          dateModified: safeModified(client.publishedAt, client.updatedAt),
           author: { "@type": "Organization", name: "Business Standard Editorial Team", url: siteConfig.url },
           publisher: { "@type": "Organization", "@id": `${siteConfig.url}/#organization`, name: siteConfig.name, url: siteConfig.url },
           mainEntityOfPage: { "@id": `${canonicalUrl}#webpage` },
@@ -253,7 +267,7 @@ export default async function ArticlePage({ params }) {
           "@type": "WebPage",
           "@id": webPageId,
           url: canonicalUrl,
-          name: pillarArticle.metaTitle,
+          name: seoTitle(pillarArticle.slug, pillarArticle.metaTitle),
           description: pillarArticle.metaDescription,
           isPartOf: { "@id": `${siteConfig.url}/#website` },
           breadcrumb: { "@id": breadcrumbId },
@@ -278,7 +292,7 @@ export default async function ArticlePage({ params }) {
           url: canonicalUrl,
           image: [`${siteConfig.url}${pillarArticle.image}`],
           datePublished: pillarArticle.publishedAt,
-          dateModified: pillarArticle.updatedAt,
+          dateModified: safeModified(pillarArticle.publishedAt, pillarArticle.updatedAt),
           author: { "@type": "Organization", name: "Business Standard Editorial Desk", url: `${siteConfig.url}/author/business-standard-editorial-desk` },
           publisher: { "@id": `${siteConfig.url}/#organization` },
           mainEntityOfPage: { "@id": webPageId },
@@ -329,7 +343,7 @@ export default async function ArticlePage({ params }) {
     thumbnailUrl: article.image ? `${siteConfig.url}${article.image}` : undefined,
     ...(article.image ? { image: [`${siteConfig.url}${article.image}`] } : {}),
     datePublished: article.publishedAt,
-    dateModified: article.updatedAt,
+    dateModified: safeModified(article.publishedAt, article.updatedAt),
     author: { "@type": "Organization", name: author.name, url: `${siteConfig.url}/author/${author.slug}` },
     publisher: {
       "@type": "Organization",
@@ -344,7 +358,7 @@ export default async function ArticlePage({ params }) {
     inLanguage: "en",
     keywords: article.keywords,
     wordCount: articleWordCount,
-    citation: article.editorialReviewRequired ? undefined : article.sources.map((sourceItem) => sourceItem.url),
+    citation: citationUrls(article.sources),
     isAccessibleForFree: true,
     ...(article.slug === BANCO_CARACAS_SLUG
       ? {
@@ -385,7 +399,7 @@ export default async function ArticlePage({ params }) {
     "@type": "WebPage",
     "@id": webPageId,
     url: canonicalUrl,
-    name: article.metaTitle || article.title,
+    name: seoTitle(article.slug, article.metaTitle || article.title),
     description: article.metaDescription || article.summary,
     isPartOf: { "@id": `${siteConfig.url}/#website` },
     breadcrumb: { "@id": breadcrumbId },
@@ -521,7 +535,7 @@ export default async function ArticlePage({ params }) {
         <div className="flex flex-wrap max-[640px]:flex-col max-[640px]:items-start items-center justify-between gap-[18px] mt-[26px] py-[18px] border-t border-b border-[#e5e0d8]">
           <div className="flex items-center gap-[12px]">
             <Link href={`/author/${author.slug}`} className="block w-[48px] h-[48px] rounded-full flex-none overflow-hidden bg-[#10263b] ring-2 ring-[#e8e2d9]" aria-label={`Read more from ${author.name}`}>
-              <img src={author.image} alt={`${author.name} editorial emblem`} className="w-full h-full object-cover" />
+              <ResponsiveImage src={author.image} sizes="80px" alt={`${author.name} editorial emblem`} className="w-full h-full object-cover" />
             </Link>
             <div>
               <span className={`font-bold text-[13px] ${SANS} text-[#1a1a1a] [&_a:hover]:text-[#7a1f2b]`}>Edited by <Link href={`/author/${author.slug}`}>{author.name}</Link></span>
@@ -553,7 +567,7 @@ export default async function ArticlePage({ params }) {
           </section>
 
           <figure className="mt-[28px]">
-            <img src={article.image} alt={article.imageAlt} className="w-full h-[220px] md:h-[430px] object-cover" />
+            <ResponsiveImage src={article.image} sizes="(max-width: 900px) calc(100vw - 40px), 780px" alt={article.imageAlt} fetchPriority="high" decoding="async" className="w-full h-[220px] md:h-[430px] object-cover" />
             <figcaption className="flex flex-wrap gap-x-[8px] gap-y-[3px] mt-[9px] text-[#6b6b6b] text-[12px]">
               <strong className="text-[#7a1f2b] uppercase tracking-[.08em]">Editorial illustration</strong>
               <span>Conceptual artwork; not a documentary photograph.</span>
@@ -569,7 +583,7 @@ export default async function ArticlePage({ params }) {
                   <p key={`p-${blockIndex}`} className={`m-0 mb-[16px] text-[#2a2a2a] ${SANS} text-[14.5px] leading-[1.75]`}><LinkedParagraph block={block} /></p>
                 ) : (
                   <figure key={`i-${blockIndex}`} className="my-[26px]">
-                    <img src={block.src} alt={block.alt || "Post supporting image"} loading="lazy" className="w-full aspect-[18/9] object-cover" />
+                    <ResponsiveImage src={block.src} sizes="(max-width: 900px) calc(100vw - 40px), 780px" alt={block.alt || "Post supporting image"} loading="lazy" decoding="async" className="w-full aspect-[18/9] object-cover" />
                     {block.caption && <figcaption className="mt-[9px] text-[#6b6b6b] text-[12px]">{block.caption}</figcaption>}
                   </figure>
                 ),
@@ -625,7 +639,7 @@ export default async function ArticlePage({ params }) {
 
           <section className="grid grid-cols-[80px_1fr] max-[640px]:grid-cols-1 gap-[22px] items-start bg-[#f7f5f2] border border-[#e5e0d8] p-[26px]">
             <Link href={`/author/${author.slug}`} className="block w-[80px] h-[80px] rounded-full overflow-hidden bg-[#10263b]" aria-label={`Read more from ${author.name}`}>
-              <img src={author.image} alt={`${author.name} editorial emblem`} className="w-full h-full object-cover" loading="lazy" />
+              <ResponsiveImage src={author.image} sizes="80px" alt={`${author.name} editorial emblem`} className="w-full h-full object-cover" loading="lazy" decoding="async" />
             </Link>
             <div>
               <span className={`block text-[#6b6b6b] font-extrabold text-[10.5px] ${SANS} tracking-[.12em] uppercase`}>Edited by</span>
@@ -648,7 +662,7 @@ export default async function ArticlePage({ params }) {
           {related.map((item) => (
             <Link key={item.id} href={`/${categoryUrlSlug(item.category)}/${item.slug}`} className="grid grid-cols-[88px_1fr] gap-[14px] group">
               <span className="block w-[88px] h-[66px] overflow-hidden flex-none [&>img]:w-full [&>img]:h-full [&>img]:object-cover">
-                <img src={item.image} alt={item.imageAlt} loading="lazy" />
+                <ResponsiveImage src={item.image} sizes="88px" alt={item.imageAlt} loading="lazy" decoding="async" />
               </span>
               <span className="flex flex-col gap-[4px] min-w-0">
                 <span className={CATEGORY_LABEL}>{categoryLabel(item.category)}</span>

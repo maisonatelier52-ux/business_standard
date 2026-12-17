@@ -13,7 +13,10 @@
     "build:vercel": "next build",
     "start": "wrangler dev --config dist/server/wrangler.json",
     "lint": "eslint app components data lib eslint.config.mjs next.config.mjs postcss.config.mjs vite.config.mjs",
-    "test": "npm run lint && npm run build && node --test tests/project.test.mjs"
+    "test": "npm run lint && npm run build && node --test tests/project.test.mjs",
+    "images:generate": "node scripts/build-responsive-images.mjs",
+    "start:vercel": "next start",
+    "verify:deployment": "node scripts/verify-deployment.mjs"
   },
   "dependencies": {
     "next": "16.2.11",
@@ -34,7 +37,8 @@
     "eslint-config-next": "16.2.11",
     "tailwindcss": "4.2.1",
     "vite": "8.0.16",
-    "wrangler": "4.92.0"
+    "wrangler": "4.92.0",
+    "sharp": "0.35.4"
   },
   "overrides": {
     "nanoid": "3.3.18",

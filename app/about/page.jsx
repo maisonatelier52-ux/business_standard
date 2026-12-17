@@ -1,9 +1,10 @@
+import { ResponsiveImage } from "@/components/ResponsiveImage";
 import Link from "next/link";
 import { authors } from "@/data/news";
 import { siteConfig } from "@/lib/site";
 
 const title = "About Us";
-const description = `Learn how ${siteConfig.name} researches, sources and edits independent U.S.-focused news.`;
+const description = `Learn how ${siteConfig.name} researches, sources and edits independent U.S.-focused business news.`;
 const url = `${siteConfig.url}/about`;
 const socialTitle = `${title} | ${siteConfig.name}`;
 
@@ -69,6 +70,9 @@ export default function AboutPage() {
           <p className="max-w-[740px] text-[#6f6966] font-['Georgia','Times_New_Roman',serif] text-[17px] leading-[1.75]">
             Our posts synthesize public records, original research and reputable coverage. We connect events to the systems behind them, question the numbers and distinguish established facts from interpretation and open questions.
           </p>
+          <p id="non-affiliation" className="max-w-[740px] mt-[18px] pl-[16px] border-l-4 border-[#7a1f2b] text-[#6f6966] font-['Georgia','Times_New_Roman',serif] text-[15px] leading-[1.7]">
+            <strong className="text-[#171515]">Independence and non-affiliation.</strong> {siteConfig.nonAffiliation}
+          </p>
         </div>
       </section>
 
@@ -132,7 +136,7 @@ export default function AboutPage() {
               className="relative min-h-[280px] max-[480px]:min-h-[240px] overflow-hidden bg-[#10263b] text-white p-[26px] flex flex-col justify-between group border border-[#24435e]"
             >
               <span className="block w-[68px] h-[68px] rounded-full overflow-hidden border border-white/25 bg-[#f4ecdc]">
-                <img src={author.image} alt={`${author.name} editorial emblem`} className="w-full h-full object-cover" loading="lazy" />
+                <ResponsiveImage src={author.image} sizes="100px" alt={`${author.name} editorial emblem`} className="w-full h-full object-cover" loading="lazy" decoding="async" />
               </span>
               <span>
                 <small className="block mb-[8px] text-[#d8b7a1] text-[9px] uppercase tracking-[.12em]">{author.role}</small>
