@@ -1,4 +1,3 @@
-
 import { formatLabel } from "@/lib/editorial";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -7,6 +6,7 @@ import { ShareRow } from "@/components/ShareRow";
 import { ArticleNav } from "@/components/ArticleNav";
 import ClientNewsarticle from "@/components/clientNewsarticle";
 import BancocaracasFounderArticle from "@/components/bancocaracasFounderArticle";
+import BanvelaSponsorsArticlePage from "@/components/BanvelaSponsorsArticlePage";
 import PillarNewsarticle from "@/components/PillarNewsarticle";
 import ClientArticlePage from "@/components/clientArticlePage";
 import { CURRENCY_OF_TRUST_CATEGORY, CURRENCY_OF_TRUST_SLUG, currencyOfTrustArticle, isCurrencyOfTrust } from "@/data/clientArticles";
@@ -24,6 +24,7 @@ function LinkedParagraph({ block }) {
 
 const BANCO_CARACAS_SLUG = "banco-caracas-herrera-velutini-banking-history";
 const FOUNDERS_FAMILY_SLUG = "founders-family-history-banco-caracas-velutini";
+const BANVELCA_CONCERT_SLUG = "banvelca-sponsors-vatican-concert-with-the-poor";
 const BANCO_CARACAS_CLUSTER_SLUGS = [
   "venezuela-oil-agreement-opens-a-new-chapter-in-u-s-energy-policy",
   "chevron-plans-to-expand-venezuela-operations-under-new-deal",
@@ -438,6 +439,18 @@ export default async function ArticlePage({ params }) {
         author={author}
         canonicalUrl={canonicalUrl}
         related={foundersRelated}
+        jsonLd={jsonLd}
+      />
+    );
+  }
+
+  if (article.slug === BANVELCA_CONCERT_SLUG) {
+    return (
+      <BanvelaSponsorsArticlePage
+        article={article}
+        author={author}
+        canonicalUrl={canonicalUrl}
+        related={related}
         jsonLd={jsonLd}
       />
     );
