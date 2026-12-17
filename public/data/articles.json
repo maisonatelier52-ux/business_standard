@@ -8844,7 +8844,143 @@
       "updatedAt": "2026-12-15T05:00:00Z",
       "verificationNote": "The 83-6 Senate tally, 376-43 House tally, names of the six Republican no votes, SNAP cost-share delay, and E15, beef-labeling and Proposition 12 provisions were cross-checked across The Hill, Roll Call, the Congressional Research Service and farm-sector reports as of December 15, 2026. The senate.gov roll-call page was unavailable when checked, so confirm the tally against the official roll call before publishing. Final Senate passage was pending at the time of writing.",
       "editorialReviewRequired": false
+    },
+    {
+      "id": 40,
+      "slug": "us-senate-approves-chinese-vehicle-ban-2026",
+      "metaTitle": "US Senate Passes Chinese Car Ban Bill, Awaits House Vote",
+      "metaDescription": "The US Senate passed the Connected Vehicle Security Act with revised ownership thresholds. The bill would restrict Chinese-linked vehicles if enacted.",
+      "title": "US Senate Passes Chinese Vehicle Ban Bill, Sends Revised Measure Back to House",
+      "excerpt": "The U.S. Senate unanimously approved a revised bill restricting vehicles linked to China and other designated foreign adversaries. The House must approve the amendments before the measure can be sent to the president.",
+      "category": "economy",
+      "eyebrow": "Economy & Public Policy",
+      "newsType": "news",
+      "type": "normal",
+      "date": "17/12/2026",
+      "readTime": "3 min read",
+      "isPublished": true,
+      "authorSlug": "business-culture-editor",
+      "image": "/images/illustrations/us-senate-approves-chinese-vehicle-ban-2026-image.webp",
+      "imageAlt": "Editorial illustration of rows of parked vehicles representing proposed U.S. restrictions on Chinese-linked vehicles.",
+      "keywords": [
+        "Chinese car ban",
+        "US Senate Chinese vehicle ban",
+        "Connected Vehicle Security Act of 2026",
+        "H.R. 8730",
+        "Chinese EV restrictions",
+        "Chinese vehicle ownership thresholds",
+        "US China auto trade",
+        "Mercedes-Benz Chinese ownership",
+        "US auto industry",
+        "foreign adversary connected vehicles"
+      ],
+      "keyTakeaways": [
+        "The Senate passed H.R. 8730, the Connected Vehicle Security Act of 2026, by unanimous consent on December 16.",
+        "The Senate amendments raise the vehicle-manufacturer ownership or control thresholds to more than 25% through 2029 and more than 20% from January 1, 2030.",
+        "The bill proposes initial vehicle restrictions beginning January 1, 2027, and a sunset 15 years after enactment, with possible five-year extensions.",
+        "The revised thresholds address concerns about Chinese shareholdings in Mercedes-Benz, but ownership is not the only test under the bill.",
+        "The House must approve the Senate amendments. The measure had not become law at the time of this report."
+      ],
+      "quote": "",
+      "quoteAuthor": "",
+      "quoteContext": "",
+      "quoteSource": "",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "The U.S. Senate approved legislation Wednesday that would restrict the sale and supply of vehicles linked to China and other designated foreign adversaries. The bill would strengthen existing U.S. connected-vehicle restrictions and establish a long-term statutory framework."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Senate passed an amended version of H.R. 8730, the Connected Vehicle Security Act of 2026, by unanimous consent on December 16. The House debated the Senate amendments that evening but postponed the vote. Reuters reported that lawmakers were expected to vote at around 10 a.m. Eastern time on Thursday, December 17. The measure is not yet law."
+        },
+        {
+          "type": "heading",
+          "text": "Senate revises ownership and control thresholds"
+        },
+        {
+          "type": "paragraph",
+          "text": "The original House-passed bill set the relevant threshold for vehicle manufacturers at more than 20% through the end of 2029 and more than 15% from January 1, 2030. The Senate amendment replaces those percentages with 25% and 20%, respectively, while leaving the surrounding statutory language in place. The tests extend beyond equity ownership to voting rights, board representation and other forms of control."
+        },
+        {
+          "type": "paragraph",
+          "text": "The changes are significant for Mercedes-Benz. Its published shareholder information lists BAIC Group at 9.98% and Li Shufu at 9.69%, a combined 19.67%. That total is 0.33 percentage points below 20%, based on those disclosed holdings. The calculation illustrates the relevance of the changed threshold, but it does not establish that Mercedes-Benz or any other manufacturer would automatically qualify for an exemption."
+        },
+        {
+          "type": "heading",
+          "text": "What the proposed vehicle restrictions would cover"
+        },
+        {
+          "type": "paragraph",
+          "text": "The proposed legislation addresses vehicles and specified connected-vehicle software and hardware associated with China, Russia, Iran and North Korea. It is not limited to electric vehicles. The House-passed text provides for initial vehicle restrictions beginning January 1, 2027, covered software restrictions from model year 2027 and specified connectivity hardware restrictions from January 1, 2030, with exceptions and other transition provisions."
+        },
+        {
+          "type": "paragraph",
+          "text": "The legislation would end the prohibitions 15 years after enactment unless the commerce secretary makes the required national security determination and completes the prescribed process. Further five-year extensions would be possible. An exact expiration date therefore depends on when the bill becomes law and whether extensions are authorized."
+        },
+        {
+          "type": "heading",
+          "text": "National security and vehicle affordability"
+        },
+        {
+          "type": "paragraph",
+          "text": "Supporters argue that restricting connected vehicles with foreign-adversary links will protect sensitive information, domestic manufacturers and automotive jobs. Existing U.S. connected-vehicle regulations already restrict much of the Chinese passenger-vehicle market. The proposed statute would reinforce those restrictions and limit the flexibility of future administrations to relax them."
+        },
+        {
+          "type": "paragraph",
+          "text": "The economic trade-off is less straightforward. Reuters reported concerns from industry analysts that excluding lower-cost foreign competitors could weaken incentives for domestic manufacturers to improve prices and technology. The legislation's eventual effect on U.S. vehicle prices remains uncertain."
+        },
+        {
+          "type": "heading",
+          "text": "Potential effects on U.S.-China business ties"
+        },
+        {
+          "type": "paragraph",
+          "text": "China has objected to the proposal, according to Reuters. The restrictions could complicate commercial relations between the United States and China, although the consequences for individual automakers remain uncertain."
+        },
+        {
+          "type": "heading",
+          "text": "What happens next"
+        },
+        {
+          "type": "paragraph",
+          "text": "The House must agree to the Senate amendments before the legislation can be sent to President Donald Trump. Reuters reported that lawmakers expected the president to sign the measure, but the White House had not commented on Wednesday. Until the legislative process is completed, the proposed statutory restrictions should not be confused with existing law."
+        }
+      ],
+      "whyItMatters": "The proposal could reshape U.S. automotive competition, strengthen national security restrictions on connected vehicles and affect supply chains, consumer choice and commercial relations with China. Its actual economic impact would depend on implementation and industry responses.",
+      "whatToWatch": "The House vote on the Senate amendments, presidential action, Commerce Department implementation if the measure becomes law, and responses from U.S. and international automakers.",
+      "sources": [
+        {
+          "name": "U.S. House of Representatives — Senate Amendments to H.R. 8730, December 16, 2026",
+          "url": "https://docs.house.gov/billsthisweek/20261214/h8730_eas.pdf#page=1",
+          "type": "Official legislative document"
+        },
+        {
+          "name": "GovInfo — H.R. 8730, Connected Vehicle Security Act of 2026 (House-passed text)",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8730eh/xhtml/BILLS-119hr8730eh.html",
+          "type": "Official bill text"
+        },
+        {
+          "name": "Office of the Clerk, U.S. House of Representatives — House floor actions",
+          "url": "https://clerk.house.gov/FloorSummary/ViewFloorActions",
+          "type": "Official legislative proceedings"
+        },
+        {
+          "name": "Reuters — US set to ban Chinese cars despite fears it will backfire",
+          "url": "https://www.reuters.com/world/us-senate-passes-chinese-car-ban-through-least-2042-2026-12-16/",
+          "type": "Independent news reporting"
+        },
+        {
+          "name": "Mercedes-Benz Group — Shareholder structure",
+          "url": "https://group.mercedes-benz.com/investors/share/shareholder-structure/",
+          "type": "Primary company disclosure"
+        }
+      ],
+      "updatedAt": "2026-12-17T11:40:14Z",
+      "verificationNote": "Source-checked on December 17, 2026. The official Senate amendment and House-passed bill text support the revised ownership and control thresholds, implementation dates and 15-year sunset from enactment. Reuters and House floor proceedings support the legislative status at the time of verification, when the House vote remained pending. Mercedes-Benz shareholdings and the illustrative percentage-point calculation are based on its published shareholder information. Economic consequences are presented as potential outcomes, not confirmed results.",
+      "editorialReviewRequired": false
     }
+
   ],
   "finance": [
     {
@@ -11162,7 +11298,151 @@
       "updatedAt": "2026-12-15T05:00:00Z",
       "verificationNote": "Restoration status checked against Principal’s Dec. 14 service update and Fortune’s Dec. 14 report. Filing details checked against the Dec. 11 Form 8-K. Plan and participant figures taken from InvestmentNews. Lawsuit details from Iowa Capital Dispatch and are allegations. The Labor Department investigation is based on CNBC reporting relayed by Fortune and has not been confirmed by the agency in the sources reviewed.",
       "editorialReviewRequired": false
+    },
+    {
+      "id": 21,
+      "slug": "brighthouse-financial-750-million-credit-facility",
+      "metaTitle": "Brighthouse Secures $750M Credit Facility for 2027 Debt",
+      "metaDescription": "Brighthouse Financial secured a credit facility of up to $750 million to refinance its June 2027 notes, as its renewed sale process and CFO transition continue.",
+      "title": "Brighthouse Financial Secures $750 Million Credit Facility to Refinance 2027 Debt",
+      "excerpt": "Brighthouse Financial has secured a delayed-draw term loan commitment of up to $750 million to refinance senior notes due in June 2027 as the insurer pursues a potential sale.",
+      "category": "finance",
+      "eyebrow": "Banking & Finance",
+      "newsType": "news",
+      "type": "normal",
+      "date": "17/12/2026",
+      "readTime": "3 min read",
+      "isPublished": true,
+      "authorSlug": "business-culture-editor",
+      "image": "/images/illustrations/brighthouse-financial-750-million-credit-facility.webp",
+      "imageAlt": "Editorial illustration of a Brighthouse Financial office building representing the insurer’s $750 million credit facility to refinance debt due in 2027.",
+      "keywords": [
+        "Brighthouse Financial news",
+        "Brighthouse Financial $750 million credit facility",
+        "Brighthouse Financial debt refinancing",
+        "Brighthouse Financial sale",
+        "is Brighthouse Financial being sold",
+        "Brighthouse Aquarian merger",
+        "BHF stock news",
+        "Brighthouse Financial CFO",
+        "what is a delayed-draw term loan",
+        "Wells Fargo term loan"
+      ],
+      "keyTakeaways": [
+        "Brighthouse signed a senior unsecured delayed-draw term loan facility for up to $750 million on Dec. 16, with Wells Fargo as administrative agent.",
+        "The money can be used only to refinance the company's 3.700% senior notes due June 22, 2027, and to pay related fees and expenses.",
+        "The insurer can borrow once, on or before June 22, 2027. The loan would mature one year after funding or on June 22, 2028, whichever comes first.",
+        "Interest on SOFR-based borrowing would be Term SOFR plus 1.225% to 1.975%, depending on Brighthouse's credit ratings.",
+        "The financing follows the collapse of a $4.1 billion sale to Aquarian Capital and comes as Brighthouse prepares for a CFO change."
+      ],
+      "quote": "We are encouraged by the interest we have received from multiple parties since reinitiating this process",
+      "quoteAuthor": "Eric Steigerwalt, President and CEO, Brighthouse Financial",
+      "quoteContext": "Brighthouse Financial’s December 14, 2026 announcement on its CFO transition and renewed sale process.",
+      "quoteSource": "https://www.brighthousefinancial.com/about-us/newsroom/brighthouse-financial-cfo-transition-sale-process-update/",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Brighthouse Financial has arranged a credit facility of up to $750 million to help refinance debt maturing in June 2027. The agreement gives the life insurance and annuity provider a financing alternative less than two weeks after its proposed $4.1 billion merger with an Aquarian Capital affiliate was terminated."
+        },
+        {
+          "type": "paragraph",
+          "text": "The company signed the agreement Wednesday with a group of lenders led administratively by Wells Fargo Bank, according to a filing with the U.S. Securities and Exchange Commission. The financing is tied to one specific obligation: Brighthouse’s 3.700% senior notes due June 22, 2027."
+        },
+        {
+          "type": "paragraph",
+          "text": "The December 16 filing did not report a drawdown. The facility is a commitment from lenders that Brighthouse may access later, subject to customary conditions. The company said the facility gives it additional flexibility to refinance the notes through the capital markets if conditions are favorable."
+        },
+        {
+          "type": "heading",
+          "text": "Key terms of the Brighthouse loan"
+        },
+        {
+          "type": "paragraph",
+          "text": "Under the agreement, Brighthouse can take the loan in a single borrowing on or before June 22, 2027. Once funded, it would mature after one year or on June 22, 2028, whichever date arrives first. Proceeds are restricted to repaying the 2027 notes and covering related fees and expenses."
+        },
+        {
+          "type": "paragraph",
+          "text": "Borrowing costs will move with both market rates and the company’s credit profile. For loans linked to the Secured Overnight Financing Rate, or SOFR, Brighthouse would pay one- or three-month Term SOFR plus a margin of 1.225% to 1.975%. Base-rate loans carry a margin of 0.225% to 0.975%. In both cases, the margin depends on the company’s debt ratings from S&P and Moody’s."
+        },
+        {
+          "type": "paragraph",
+          "text": "Maintaining access to the facility also carries a cost. An unused-commitment fee ranges from 0.125% to 0.300%, depending on the company’s debt ratings, until funding or earlier expiry or termination. Prepayment is permitted without penalty subject to the agreement’s notice and minimum-payment requirements. Certain proceeds from new debt or equity issuances must be used to repay outstanding loans or reduce commitments, subject to specified exceptions."
+        },
+        {
+          "type": "paragraph",
+          "text": "The agreement establishes financial covenants assessed at the end of each fiscal quarter. The minimum adjusted consolidated net worth is $10.364 billion plus 50% of aggregate equity issuances by the company and its subsidiaries after September 30, 2026. A contractually defined debt-to-capitalization measure is capped at 35%."
+        },
+        {
+          "type": "heading",
+          "text": "What is a delayed-draw term loan?"
+        },
+        {
+          "type": "paragraph",
+          "text": "A delayed-draw term loan lets a company lock in committed financing now and borrow the funds at a later date. For Brighthouse, that structure reduces the risk of having to raise money in a difficult market just as its notes come due, while avoiding months of full interest costs on cash it does not yet need."
+        },
+        {
+          "type": "heading",
+          "text": "Sale process restarts after Aquarian deal collapse"
+        },
+        {
+          "type": "paragraph",
+          "text": "The agreement follows Brighthouse’s December 7 termination of its planned merger with an Aquarian Capital affiliate. The transaction did not close by the December 6 deadline because required insurance regulatory approvals in Delaware, New York and Massachusetts had not been obtained, according to Fitch Ratings."
+        },
+        {
+          "type": "paragraph",
+          "text": "The company said Aquarian had been unable to deliver binding commitment letters to support a fully funded transaction beyond that date. Aquarian disputed that account, saying its financing was committed and in place and that uncertainty over the approvals, among other factors, had made the deal untenable."
+        },
+        {
+          "type": "paragraph",
+          "text": "Brighthouse said on December 14 that it had restarted its formal sale process and received interest from several parties. Wells Fargo and Goldman Sachs are advising the company. The announcement did not identify prospective buyers or give a timetable for a new transaction, and a sale is not guaranteed."
+        },
+        {
+          "type": "heading",
+          "text": "CFO transition adds to the changes"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chief Financial Officer Ed Spehar plans to leave Brighthouse for another employment opportunity, with his departure expected around March 5, 2027. David Rosenbaum became deputy CFO on December 14 and will become interim CFO when Spehar leaves. The company said Spehar would remain through the filing of its annual report and that his departure was unrelated to financial reporting or disagreements with management or the board."
+        },
+        {
+          "type": "paragraph",
+          "text": "Attention now turns to whether Brighthouse draws on the facility or refinances through the bond market before June, and whether its renewed sale process results in a transaction."
+        }
+      ],
+      "whyItMatters": "The facility gives Brighthouse a committed path to deal with a major 2027 maturity at a sensitive time, with its first sale attempt terminated, a new one under way and a CFO change ahead.",
+      "whatToWatch": "Any drawdown or bond offering before June 22, 2027, credit rating actions, bids in the renewed sale process and the appointment of a permanent CFO.",
+      "sources": [
+        {
+          "name": "SEC - Brighthouse Financial Form 8-K (filed Dec. 16, 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1685040/000119312526499562/d143075d8k.htm",
+          "type": "Primary source"
+        },
+        {
+          "name": "Business Wire - Brighthouse Announces New $750 Million Delayed-Draw Term Loan Facility",
+          "url": "https://www.businesswire.com/news/home/20261216385933/en/Brighthouse-Announces-New-%24750-Million-Delayed-Draw-Term-Loan-Facility",
+          "type": "Company release"
+        },
+        {
+          "name": "Brighthouse Financial — CFO Transition and Update on Ongoing Sale Process, December 14, 2026",
+          "url": "https://www.brighthousefinancial.com/about-us/newsroom/brighthouse-financial-cfo-transition-sale-process-update/",
+          "type": "Company announcement"
+        },
+        {
+          "name": "Insurance Journal - Brighthouse Ends Talks on $4.1 Billion Sale to Aquarian",
+          "url": "https://www.insurancejournal.com/news/southeast/2026/12/08/894948.htm",
+          "type": "Independent news reporting"
+        },
+        {
+          "name": "Fitch Ratings — Brighthouse Maintained on Rating Watch Negative After Termination of Aquarian Deal, December 11, 2026",
+          "url": "https://www.fitchratings.com/research/insurance/fitch-maintains-brighthouse-on-rating-watch-negative-after-termination-of-aquarian-deal-11-12-2026",
+          "type": "Credit rating agency analysis"
+        }
+      ],
+      "updatedAt": "2026-12-17T11:47:10Z",
+      "verificationNote": "Source-checked December 17, 2026. The commitment amount, financing terms, use of proceeds, interest margins, fees and financial covenants were checked against the December 16 SEC Form 8-K and company release. No drawdown was disclosed in that filing. The CFO transition, renewed sale process and CEO quotation were checked against Brighthouse Financial’s December 14 announcement. The terminated merger value and Aquarian’s response were checked against Insurance Journal; the outstanding regulatory approvals were cross-checked against Fitch Ratings. A new sale remains uncertain.",
+      "editorialReviewRequired": false
     }
+
     
   ],
   "markets": [
@@ -12718,7 +12998,165 @@
       "updatedAt": "2026-12-15T03:26:00Z",
       "verificationNote": "Verified against Oracle’s Dec. 14 earnings release, published market-close reports and the BLS release schedule on Dec. 15. Index moves are Dec. 14 closes. Futures reflect Investor’s Business Daily’s update at 03:26 GMT Dec. 15 (10:26 p.m. ET Dec. 14). The November PPI had not been released at the time of the update.",
       "editorialReviewRequired": false
+    },
+    {
+      "id": 12,
+      "slug": "us-stock-futures-chip-rally-micron-earnings-december-17-2026",
+      "metaTitle": "Stock Market Today: Futures Rise Ahead of Micron Earnings",
+      "metaDescription": "U.S. stock futures rose Dec. 17 as chip stocks advanced after Apple and Micron announced $8.5 billion in commitments, ahead of Micron’s earnings report.",
+      "title": "U.S. Stock Futures Rise as Chip Stocks Extend Rally Ahead of Micron Earnings",
+      "excerpt": "Nasdaq-100 futures rose 1.76% at 6:35 a.m. ET Thursday as semiconductor shares advanced ahead of Micron’s fiscal first-quarter earnings report.",
+      "category": "markets",
+      "categoryName": "Markets",
+      "eyebrow": "US Stock Market",
+      "newsType": "news",
+      "type": "normal",
+      "date": "17/12/2026",
+      "readTime": "3 min read",
+      "isPublished": true,
+      "authorSlug": "business-standard-editorial-desk",
+      "image": "/images/illustrations/us-stock-futures-chip-rally-micron-earnings-december-17-2026.webp",
+      "imageAlt": "Editorial illustration of a Micron Technology office building as U.S. stock futures rise on semiconductor gains ahead of Micron earnings.",
+      "keywords": [
+        "stock market today",
+        "stock futures today",
+        "why is the stock market up today",
+        "Dow futures",
+        "Nasdaq futures",
+        "S&P 500 today",
+        "Micron earnings",
+        "Micron stock",
+        "Nvidia stock today",
+        "chip stocks today",
+        "Apple Micron deal"
+      ],
+      "keyTakeaways": [
+        "At 6:35 a.m. ET, Nasdaq-100 futures were up 1.76%, S&P 500 futures 1.13% and Dow futures 0.45%, according to Reuters.",
+        "Premarket gains included Nvidia at 5.5%, AMD at 3.4%, Intel at 3% and Micron at 2.7%.",
+        "Apple and Micron announced approximately $8.5 billion in commitments for memory products made at Micron’s Virginia facility.",
+        "The S&P 500 closed Wednesday at 6,974.08, up approximately 1.2%.",
+        "Micron’s fiscal first-quarter 2027 earnings are due after Thursday’s close, with a conference call scheduled for 4:30 p.m. ET."
+      ],
+      "quote": "",
+      "quoteAuthor": "",
+      "quoteContext": "",
+      "quoteSource": "",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "U.S. stock index futures rose Thursday morning as semiconductor shares continued their rebound from a recent selloff. The focus turns to Micron Technology, which is due to release its quarterly financial results after the market closes."
+        },
+        {
+          "type": "paragraph",
+          "text": "Reuters reported that, as of 6:35 a.m. Eastern time on December 17, Nasdaq-100 futures had added 462.75 points, or 1.76%. S&P 500 futures gained 78.5 points, or 1.13%, and Dow futures were 215 points higher, or 0.45%. The figures are a premarket snapshot rather than regular-session index levels."
+        },
+        {
+          "type": "heading",
+          "text": "Semiconductor shares extend Wednesday’s rebound"
+        },
+        {
+          "type": "paragraph",
+          "text": "In Thursday’s premarket trading, Nvidia rose 5.5%, AMD gained 3.4%, Intel advanced 3%, Micron climbed 2.7% and Broadcom gained 1.74%, according to the same Reuters report."
+        },
+        {
+          "type": "paragraph",
+          "text": "Investors have been weighing the economics of capital-intensive AI infrastructure against higher borrowing costs. Reuters reported that Nvidia’s Tuesday closing price was approximately half its October record closing level. Reports of potential additional U.S. chip exports to China and the Apple-Micron agreement helped lift sentiment, although reports of policy discussions do not establish a change in export rules."
+        },
+        {
+          "type": "heading",
+          "text": "Apple-Micron agreement highlights demand for domestic memory"
+        },
+        {
+          "type": "paragraph",
+          "text": "Apple and Micron announced expanded strategic agreements on Wednesday. The partnership includes approximately $8.5 billion in commitments for memory purchases from Micron’s Manassas, Virginia, facility."
+        },
+        {
+          "type": "paragraph",
+          "text": "The companies plan to develop memory for Apple’s own 5G modem technology. Production is anticipated to start in 2028 and extend beyond 2030. Micron also announced plans to invest more than $1 billion in expanding its Manassas capacity, taking its projected Virginia investment above $3.5 billion over several years."
+        },
+        {
+          "type": "paragraph",
+          "text": "The agreement illustrates how longer-term supply commitments could support domestic manufacturing capacity. The planned production timetable means that the announcement should not be treated as revenue already earned in the quarter due to be reported Thursday."
+        },
+        {
+          "type": "heading",
+          "text": "How Wall Street closed Wednesday"
+        },
+        {
+          "type": "paragraph",
+          "text": "The S&P 500 closed Wednesday at 6,974.08 after adding 80.62 points. The Nasdaq Composite gained 342.07 points to finish at 23,448.50, while the Dow Jones Industrial Average advanced 202.91 points to 47,916.42, according to the Associated Press."
+        },
+        {
+          "type": "paragraph",
+          "text": "Those moves represented gains of approximately 1.17%, 1.48% and 0.43%, respectively, calculated from the previous closing levels. Despite Wednesday’s rebound, all three benchmarks remained below their levels at the end of the previous week. The Dow was still down approximately 0.3% for the year."
+        },
+        {
+          "type": "heading",
+          "text": "Micron earnings: what analysts expect"
+        },
+        {
+          "type": "paragraph",
+          "text": "Micron’s fiscal first-quarter 2027 earnings are expected after Thursday’s regular trading session. The company has scheduled its conference call for 2:30 p.m. Mountain time, equivalent to 4:30 p.m. Eastern time."
+        },
+        {
+          "type": "paragraph",
+          "text": "TipRanks data puts the consensus earnings estimate at $38.49 per share, with projected revenue of $62.28 billion. These figures are forecasts, not reported financial results."
+        },
+        {
+          "type": "paragraph",
+          "text": "Beyond the quarterly numbers, management’s outlook for memory pricing, manufacturing capacity and demand from data-center customers may provide a clearer picture of the industry’s prospects. The results will also help put the Apple agreement into the context of Micron’s broader investment plans."
+        },
+        {
+          "type": "heading",
+          "text": "What investors are watching next"
+        },
+        {
+          "type": "paragraph",
+          "text": "Before Micron reports, U.S. weekly unemployment claims and housing data are scheduled for release. Expectations about future interest rates and their effect on AI infrastructure financing remain relevant to the wider market."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thursday’s early stock futures gains indicate improved sentiment ahead of the opening bell, but they do not guarantee a positive regular session. The response to Micron’s results and outlook will be another test of the semiconductor rebound."
+        },
+        {
+          "type": "paragraph",
+          "text": "Market prices change continuously and may have moved since publication. This report is for information only and is not investment advice."
+        }
+      ],
+      "whyItMatters": "Semiconductor companies have been central to the recent swings in U.S. stock indexes. Micron’s earnings and outlook could help clarify whether demand for AI-related memory can sustain current spending plans.",
+      "whatToWatch": "Thursday’s weekly jobless claims and housing data, the opening performance of semiconductor shares, and Micron’s results, guidance and 4:30 p.m. ET earnings call.",
+      "sources": [
+        {
+          "name": "Reuters — Wall Street futures advance as chips extend rally; Micron results awaited, December 17, 2026",
+          "url": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/",
+          "type": "Independent market reporting"
+        },
+        {
+          "name": "Apple Newsroom — Micron and Apple expand partnership with American-made memory, December 16, 2026",
+          "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+          "type": "Primary company announcement"
+        },
+        {
+          "name": "Associated Press — How major US stock indexes fared Wednesday, December 16, 2026",
+          "url": "https://apnews.com/article/06c2cab741b294aee574c10ebe5e6073",
+          "type": "Independent market close reporting"
+        },
+        {
+          "name": "TipRanks — Analyst expectations for Micron fiscal first-quarter earnings",
+          "url": "https://www.tipranks.com/news/4247188-2",
+          "type": "Analyst estimates"
+        },
+        {
+          "name": "Micron Investor Relations — Fiscal First Quarter Results Conference Call Scheduled for December 17, 2026",
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/",
+          "type": "Official company announcement"
+        }
+      ],
+      "updatedAt": "2026-12-17T12:02:57Z",
+      "verificationNote": "Source-checked December 17, 2026. Futures figures reflect Reuters’ 6:35 a.m. ET (11:35 UTC) December 17 snapshot; individual stock moves reflect the same premarket report. The Associated Press confirmed December 16 closing levels. The Apple-Micron agreement was checked against Apple’s December 16 announcement. Analyst consensus estimates were checked against TipRanks and the conference call time against Micron’s official investor relations announcement. Micron had not released its fiscal first-quarter results at the time of this check. Prices and forecasts may change.",
+      "editorialReviewRequired": false
     }
+
   ],
   "technology": [
     {
@@ -15091,7 +15529,146 @@
       "updatedAt": "2026-12-15T12:00:00Z",
       "verificationNote": "Verification completed on December 15, 2026. Reporting has been cross-checked against OpenAI’s announcement, TechCrunch, MacRumors, Al Jazeera and Bloomberg. Speed and benchmark figures come from OpenAI’s internal testing and have not been independently verified. The article reflects information available at the time of verification.",
       "editorialReviewRequired": false
+    },
+    {
+      "id": 20,
+      "slug": "google-launches-gemini-titanium-ai-cybersecurity-model",
+      "metaTitle": "Google Launches Gemini Titanium AI Cybersecurity Model",
+      "metaDescription": "Google introduced Gemini Titanium for cybersecurity teams on Dec. 16. Learn about its restricted access, pricing and company-reported test results.",
+      "title": "Google Launches Gemini Titanium AI Model to Find and Fix Software Vulnerabilities",
+      "excerpt": "Google introduced Gemini Titanium, an AI model designed for security teams to identify and address software vulnerabilities. Access is limited to vetted partners.",
+      "category": "technology",
+      "eyebrow": "Technology & AI",
+      "newsType": "news",
+      "type": "normal",
+      "date": "17/12/2026",
+      "readTime": "3 min read",
+      "isPublished": true,
+      "authorSlug": "technology-science-editor",
+      "image": "/images/illustrations/google-launches-gemini-titanium-ai-cybersecurity-model.webp",
+      "imageAlt": "Editorial illustration of the Gemini Titanium name and Gemini logo against a blue background, representing Google’s AI-powered cybersecurity model.",
+      "keywords": [
+        "Gemini Titanium",
+        "Google Gemini Titanium",
+        "what is Gemini Titanium",
+        "Google AI cybersecurity model",
+        "Google new AI model",
+        "Gemini Titanium price",
+        "Gemini Titanium access",
+        "Fairwind Beacon",
+        "AI vulnerability detection",
+        "Google cyber defense AI"
+      ],
+      "keyTakeaways": [
+        "Google introduced Gemini Titanium, a dedicated cybersecurity AI model, on December 16, 2026.",
+        "Google reports that its Chrome security team identified 140 previously unknown Chromium vulnerabilities using Titanium in testing.",
+        "According to Google, five external researchers and research groups discovered and reported more than 100 zero-day vulnerabilities during a 48-hour early-access trial.",
+        "Direct access is restricted to approved organizations through the Fairwind Beacon program.",
+        "Google announced pricing of $6 per million input tokens and $30 per million output tokens."
+      ],
+      "quote": "",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Google introduced Gemini Titanium on December 16, expanding its lineup of AI tools for cybersecurity. The model is designed to help authorized security teams identify software vulnerabilities, evaluate security risks and develop fixes. It is not available through the mainstream consumer Gemini service."
+        },
+        {
+          "type": "paragraph",
+          "text": "The announcement comes as businesses and government agencies face growing concerns about AI-assisted cyberattacks. Google is positioning Titanium as a specialized tool for defending complex systems rather than as a general-purpose chatbot."
+        },
+        {
+          "type": "paragraph",
+          "text": "Google said its Chrome security team tested Titanium using its automated security agent, CodeMender, on Chromium, the open-source browser project. In that evaluation, the company reported finding 140 previously unknown vulnerabilities and identifying five times as many verified flaws as competing models in the same test."
+        },
+        {
+          "type": "paragraph",
+          "text": "A separate early-access evaluation involved five security researchers and research groups over a 48-hour period. Google said the participants discovered and reported more than 100 zero-day vulnerabilities in critical systems. The findings are undergoing responsible disclosure, a process that allows affected organizations to investigate and address weaknesses before sensitive details are made public."
+        },
+        {
+          "type": "heading",
+          "text": "Who can access Gemini Titanium?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Google is distributing Titanium through Fairwind Beacon, a more closely governed tier of its existing Fairwind cybersecurity program. Access is available to selected critical infrastructure operators, allied governments and authorized security testing or research organizations that meet additional vetting requirements."
+        },
+        {
+          "type": "paragraph",
+          "text": "Google announced usage-based pricing of $6 per million input tokens and $30 per million output tokens. Tokens are units of information processed by the model, so the total expense depends on usage."
+        },
+        {
+          "type": "paragraph",
+          "text": "The company plans to integrate Titanium into CodeMender for approved Beacon partners in the coming weeks. Google has not announced a date for general public access."
+        },
+        {
+          "type": "heading",
+          "text": "What Google's benchmark results show"
+        },
+        {
+          "type": "paragraph",
+          "text": "Titanium is designed to support a range of defensive activities, including identifying vulnerabilities, creating patches, evaluating system security, analyzing malicious software and assisting security operations teams."
+        },
+        {
+          "type": "paragraph",
+          "text": "On SEC-bench Pro, a vulnerability discovery evaluation, Google reported a first-attempt score of 92.2%. That figure describes performance on a specific test, not the percentage of all vulnerabilities the model can identify in real-world systems."
+        },
+        {
+          "type": "paragraph",
+          "text": "Google also reported evaluations by its cloud security business, Wiz, and named organizations including CrowdStrike, Palo Alto Networks, Snowflake and Zscaler among partners that have tested Titanium. Results described by Google and its partners should not be treated as independent benchmark validation."
+        },
+        {
+          "type": "heading",
+          "text": "Why Google is restricting access"
+        },
+        {
+          "type": "paragraph",
+          "text": "Advanced security research tools can have both legitimate and harmful applications. Google has limited Titanium to approved organizations and says its deployment combines enhanced eligibility checks, security governance and safeguards."
+        },
+        {
+          "type": "paragraph",
+          "text": "Google also reported that Titanium scored better than its earlier Gemini 4 Neon model on an evaluation measuring resistance to malicious instructions embedded in external content. The result applies to that benchmark and does not guarantee protection against every attempt to manipulate the model."
+        },
+        {
+          "type": "heading",
+          "text": "What businesses should watch next"
+        },
+        {
+          "type": "paragraph",
+          "text": "Google says it intends to extend carefully controlled access to additional organizations and eventually support broader availability through defensive security agents. No general rollout date has been confirmed."
+        },
+        {
+          "type": "paragraph",
+          "text": "Titanium follows the release of Gemini 4 Carbon, which included cybersecurity capabilities. Its introduction reflects increasing competition among technology providers seeking to offer specialized AI services to enterprise security teams."
+        },
+        {
+          "type": "paragraph",
+          "text": "Editorial analysis: Faster discovery is only one part of improving software security. Potential flaws still need to be verified, prioritized and fixed, and patches need to be tested before deployment. Independent evaluations and evidence of successful remediation will be important for assessing Titanium’s practical value to businesses."
+        }
+      ],
+      "whyItMatters": "AI is changing how organizations detect and address cybersecurity threats. Specialized defensive tools could reduce the time needed to identify vulnerable software, but reliable testing, responsible disclosure and access controls remain important.",
+      "whatToWatch": "The CodeMender rollout, wider partner access, independent benchmark evaluations, evidence of successful vulnerability remediation and competing enterprise cybersecurity products.",
+      "sources": [
+        {
+          "name": "Google: Advancing frontier cyber defense with Gemini Titanium",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "type": "Official company announcement"
+        },
+        {
+          "name": "TechCrunch: Google launches Titanium, its first dedicated frontier cyber model",
+          "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+          "type": "Specialist technology reporting"
+        },
+        {
+          "name": "SiliconANGLE: Google launches Gemini Titanium cybersecurity model and two new Gemini Live voice models",
+          "url": "https://siliconangle.com/2026/12/16/google-launches-gemini-titanium-cybersecurity-model-and-two-new-gemini-live-voice-models/",
+          "type": "Specialist technology reporting"
+        }
+      ],
+      "updatedAt": "2026-12-17T12:20:32Z",
+      "verificationNote": "Source-checked December 17, 2026, against Google’s December 16 announcement and reporting by TechCrunch and SiliconANGLE. The release date, pricing, eligibility, Chromium findings, early-access trial and benchmark description were checked against Google’s official announcement. Performance findings are attributed to Google and its partners; they have not been independently validated for this article. Rollout plans are identified as company expectations, not completed deployments.",
+      "editorialReviewRequired": false
     }
+
   ],
   "investigation": [
     {

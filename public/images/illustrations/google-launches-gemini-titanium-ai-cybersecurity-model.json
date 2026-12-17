@@ -1,0 +1,138 @@
+{
+  "id": 20,
+  "slug": "google-launches-gemini-titanium-ai-cybersecurity-model",
+  "metaTitle": "Google Launches Gemini Titanium AI Cybersecurity Model",
+  "metaDescription": "Google introduced Gemini Titanium for cybersecurity teams on Dec. 16. Learn about its restricted access, pricing and company-reported test results.",
+  "title": "Google Launches Gemini Titanium AI Model to Find and Fix Software Vulnerabilities",
+  "excerpt": "Google introduced Gemini Titanium, an AI model designed for security teams to identify and address software vulnerabilities. Access is limited to vetted partners.",
+  "category": "technology",
+  "eyebrow": "Technology & AI",
+  "newsType": "news",
+  "type": "normal",
+  "date": "17/12/2026",
+  "readTime": "3 min read",
+  "isPublished": true,
+  "authorSlug": "technology-science-editor",
+  "image": "/images/illustrations/google-launches-gemini-titanium-ai-cybersecurity-model.webp",
+  "imageAlt": "Editorial illustration of the Gemini Titanium name and Gemini logo against a blue background, representing Google’s AI-powered cybersecurity model.",
+  "keywords": [
+    "Gemini Titanium",
+    "Google Gemini Titanium",
+    "what is Gemini Titanium",
+    "Google AI cybersecurity model",
+    "Google new AI model",
+    "Gemini Titanium price",
+    "Gemini Titanium access",
+    "Fairwind Beacon",
+    "AI vulnerability detection",
+    "Google cyber defense AI"
+  ],
+  "keyTakeaways": [
+    "Google introduced Gemini Titanium, a dedicated cybersecurity AI model, on December 16, 2026.",
+    "Google reports that its Chrome security team identified 140 previously unknown Chromium vulnerabilities using Titanium in testing.",
+    "According to Google, five external researchers and research groups discovered and reported more than 100 zero-day vulnerabilities during a 48-hour early-access trial.",
+    "Direct access is restricted to approved organizations through the Fairwind Beacon program.",
+    "Google announced pricing of $6 per million input tokens and $30 per million output tokens."
+  ],
+  "quote": "",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Google introduced Gemini Titanium on December 16, expanding its lineup of AI tools for cybersecurity. The model is designed to help authorized security teams identify software vulnerabilities, evaluate security risks and develop fixes. It is not available through the mainstream consumer Gemini service."
+    },
+    {
+      "type": "paragraph",
+      "text": "The announcement comes as businesses and government agencies face growing concerns about AI-assisted cyberattacks. Google is positioning Titanium as a specialized tool for defending complex systems rather than as a general-purpose chatbot."
+    },
+    {
+      "type": "paragraph",
+      "text": "Google said its Chrome security team tested Titanium using its automated security agent, CodeMender, on Chromium, the open-source browser project. In that evaluation, the company reported finding 140 previously unknown vulnerabilities and identifying five times as many verified flaws as competing models in the same test."
+    },
+    {
+      "type": "paragraph",
+      "text": "A separate early-access evaluation involved five security researchers and research groups over a 48-hour period. Google said the participants discovered and reported more than 100 zero-day vulnerabilities in critical systems. The findings are undergoing responsible disclosure, a process that allows affected organizations to investigate and address weaknesses before sensitive details are made public."
+    },
+    {
+      "type": "heading",
+      "text": "Who can access Gemini Titanium?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Google is distributing Titanium through Fairwind Beacon, a more closely governed tier of its existing Fairwind cybersecurity program. Access is available to selected critical infrastructure operators, allied governments and authorized security testing or research organizations that meet additional vetting requirements."
+    },
+    {
+      "type": "paragraph",
+      "text": "Google announced usage-based pricing of $6 per million input tokens and $30 per million output tokens. Tokens are units of information processed by the model, so the total expense depends on usage."
+    },
+    {
+      "type": "paragraph",
+      "text": "The company plans to integrate Titanium into CodeMender for approved Beacon partners in the coming weeks. Google has not announced a date for general public access."
+    },
+    {
+      "type": "heading",
+      "text": "What Google's benchmark results show"
+    },
+    {
+      "type": "paragraph",
+      "text": "Titanium is designed to support a range of defensive activities, including identifying vulnerabilities, creating patches, evaluating system security, analyzing malicious software and assisting security operations teams."
+    },
+    {
+      "type": "paragraph",
+      "text": "On SEC-bench Pro, a vulnerability discovery evaluation, Google reported a first-attempt score of 92.2%. That figure describes performance on a specific test, not the percentage of all vulnerabilities the model can identify in real-world systems."
+    },
+    {
+      "type": "paragraph",
+      "text": "Google also reported evaluations by its cloud security business, Wiz, and named organizations including CrowdStrike, Palo Alto Networks, Snowflake and Zscaler among partners that have tested Titanium. Results described by Google and its partners should not be treated as independent benchmark validation."
+    },
+    {
+      "type": "heading",
+      "text": "Why Google is restricting access"
+    },
+    {
+      "type": "paragraph",
+      "text": "Advanced security research tools can have both legitimate and harmful applications. Google has limited Titanium to approved organizations and says its deployment combines enhanced eligibility checks, security governance and safeguards."
+    },
+    {
+      "type": "paragraph",
+      "text": "Google also reported that Titanium scored better than its earlier Gemini 4 Neon model on an evaluation measuring resistance to malicious instructions embedded in external content. The result applies to that benchmark and does not guarantee protection against every attempt to manipulate the model."
+    },
+    {
+      "type": "heading",
+      "text": "What businesses should watch next"
+    },
+    {
+      "type": "paragraph",
+      "text": "Google says it intends to extend carefully controlled access to additional organizations and eventually support broader availability through defensive security agents. No general rollout date has been confirmed."
+    },
+    {
+      "type": "paragraph",
+      "text": "Titanium follows the release of Gemini 4 Carbon, which included cybersecurity capabilities. Its introduction reflects increasing competition among technology providers seeking to offer specialized AI services to enterprise security teams."
+    },
+    {
+      "type": "paragraph",
+      "text": "Editorial analysis: Faster discovery is only one part of improving software security. Potential flaws still need to be verified, prioritized and fixed, and patches need to be tested before deployment. Independent evaluations and evidence of successful remediation will be important for assessing Titanium’s practical value to businesses."
+    }
+  ],
+  "whyItMatters": "AI is changing how organizations detect and address cybersecurity threats. Specialized defensive tools could reduce the time needed to identify vulnerable software, but reliable testing, responsible disclosure and access controls remain important.",
+  "whatToWatch": "The CodeMender rollout, wider partner access, independent benchmark evaluations, evidence of successful vulnerability remediation and competing enterprise cybersecurity products.",
+  "sources": [
+    {
+      "name": "Google: Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "type": "Official company announcement"
+    },
+    {
+      "name": "TechCrunch: Google launches Titanium, its first dedicated frontier cyber model",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "type": "Specialist technology reporting"
+    },
+    {
+      "name": "SiliconANGLE: Google launches Gemini Titanium cybersecurity model and two new Gemini Live voice models",
+      "url": "https://siliconangle.com/2026/12/16/google-launches-gemini-titanium-cybersecurity-model-and-two-new-gemini-live-voice-models/",
+      "type": "Specialist technology reporting"
+    }
+  ],
+  "updatedAt": "2026-12-17T12:20:32Z",
+  "verificationNote": "Source-checked December 17, 2026, against Google’s December 16 announcement and reporting by TechCrunch and SiliconANGLE. The release date, pricing, eligibility, Chromium findings, early-access trial and benchmark description were checked against Google’s official announcement. Performance findings are attributed to Google and its partners; they have not been independently validated for this article. Rollout plans are identified as company expectations, not completed deployments.",
+  "editorialReviewRequired": false
+}
