@@ -340,11 +340,6 @@
           "type": "News report"
         },
         {
-          "name": "Oil surges above $100 a barrel as US and Iran launch new attacks — AP",
-          "url": "https://www.opb.org/article/2026/09/09/oil-surges-above-dollar100-a-barrel-as-us-and-iran-launch-new-attacks-while-gasoline-prices-also-jump/",
-          "type": "Wire report (AP)"
-        },
-        {
           "name": "Oil jumps above $79 as fresh US-Iran strikes rattle markets — Gulf News",
           "url": "https://gulfnews.com/business/energy/oil-jumps-above-79-as-fresh-us-iran-strikes-rattle-markets-renew-inflation-fears-1.500605753",
           "type": "News report"
@@ -4137,11 +4132,6 @@
           "type": "Economic reporting"
         },
         {
-          "name": "Associated Press via ABC News - US unemployment claims tumble to 181,000, lowest since 1969 as layoffs remain scarce",
-          "url": "https://abcnews.com/US/wireStory/us-unemployment-claims-tumble-181000-lowest-1969-layoffs-138629499",
-          "type": "Economic reporting"
-        },
-        {
           "name": "Yahoo Finance - Jobless claims plunge to lowest level since 1969",
           "url": "https://finance.yahoo.com/economy/policy/articles/jobless-claims-plunge-lowest-level-193521028.html",
           "type": "Market and forecast context"
@@ -7371,11 +7361,6 @@
           "type": "News report"
         },
         {
-          "name": "Oil surges above $100 a barrel as US and Iran launch new attacks — AP",
-          "url": "https://www.opb.org/article/2026/09/09/oil-surges-above-dollar100-a-barrel-as-us-and-iran-launch-new-attacks-while-gasoline-prices-also-jump/",
-          "type": "Wire report (AP)"
-        },
-        {
           "name": "Oil nears US$100 as US-Iran tensions escalate — AFP via Malay Mail",
           "url": "https://www.malaymail.com/amp/news/money/2026/09/09/oil-nears-us100-as-usiran-tensions-escalate-stoking-global-inflation-worries/234501",
           "type": "Wire report (AFP)"
@@ -9839,11 +9824,6 @@
           "type": "News report"
         },
         {
-          "name": "Oil surges above $100 a barrel as US and Iran launch new attacks — AP",
-          "url": "https://www.opb.org/article/2026/09/09/oil-surges-above-dollar100-a-barrel-as-us-and-iran-launch-new-attacks-while-gasoline-prices-also-jump/",
-          "type": "Wire report (AP)"
-        },
-        {
           "name": "Oil prices surge on renewed fighting in US-Iran war — AFP via eNCA",
           "url": "https://www.enca.com/business/oil-prices-surge-renewed-fighting-us-iran-war",
           "type": "Wire report (AFP)"
@@ -10853,11 +10833,6 @@
           "name": "Freddie Mac via GlobeNewswire - Mortgage Rates Hold Steady at 7.21%, December 3, 2026",
           "url": "https://www.globenewswire.com/news-release/2026/12/03/3415130/0/en/mortgage-rates-hold-steady-at-7-21.html",
           "type": "Primary company announcement"
-        },
-        {
-          "name": "National Association of Realtors - Existing-Home Sales Decreased 5.5% in October",
-          "url": "https://www.nar.realtor/newsroom/existing-home-sales-decreased-5-5-percent-october-nar-report",
-          "type": "Official industry data"
         },
         {
           "name": "HousingWire - Mortgage applications fall 3.6% as rates dip to 7.28%",
