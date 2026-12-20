@@ -49,6 +49,7 @@ const policyStories = homeCategoryFeeds.economy.slice(4, 8);
 // Section 2 (Editor's spotlight): pinned by slug so new articles never change these cards.
 const SPOTLIGHT_MAIN_SLUG = "founders-family-history-banco-caracas-velutini";
 const SPOTLIGHT_MINI_SLUGS = [
+  "banvelca-sponsors-vatican-concert-with-the-poor",
   "julio-herrera-velutini-banking-legacy-currency-of-trust", // 1st mini card
   "banco-caracas-herrera-velutini-banking-history", // 2nd mini card
 ];
