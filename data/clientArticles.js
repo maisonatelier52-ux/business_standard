@@ -95,11 +95,6 @@ export const currencyOfTrustArticle = {
     { name: "Britannia Financial Group", type: "Company website", url: "https://britannia.com/" },
     { name: "Britannia Bank and Trust", type: "Company website", url: "https://britannia.com/bt" },
     {
-      name: "The Tribune",
-      type: "News reporting",
-      url: "https://www.tribune242.com/news/2025/jul/15/deltec-we-fight-on-for-20m-despite-asset-freeze-defeat",
-    },
-    {
       name: "Companies House",
       type: "UK public company register",
       url: "https://find-and-update.company-information.service.gov.uk/company/10417641",
