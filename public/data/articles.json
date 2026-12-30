@@ -4065,6 +4065,172 @@
       "verificationNote": "Source-checked on December 29, 2026. UnitedHealth's competing proposal, the conditional additional payments, the status of the HealthSpan merger agreement and the January 25 shareholder vote were checked against Surgery Partners' December 28 SEC filing. The original acquisition terms, enterprise valuations, Bain Capital equity rollover arrangement, operating footprint and quarterly financial figures were checked against SEC-filed company announcements. Earlier negotiation developments and regulatory concerns are attributed to Becker's Hospital Review. The $26.61 HealthSpan consideration is an illustrative conditional amount based on an October 23, 2027 closing, not an unconditional maximum or guaranteed payment. Neither acquisition has been completed. The supplied image is a conceptual editorial illustration and does not depict an actual combined company facility.",
       "editorialReviewRequired": false,
       "updatedAt": "2026-12-29T04:50:06Z"
+    },
+    {
+      "id": 30,
+      "slug": "oracle-broadcom-15-7-billion-openai-chip-financing",
+      "metaTitle": "Oracle's $15.7B Broadcom AI Chip Financing: Report",
+      "metaDescription": "Oracle has reportedly arranged up to $15.7 billion in Broadcom financing to buy OpenAI's Jalapeño AI chips. See the loan terms, risks and spending outlook.",
+      "title": "Oracle Reportedly Arranges Up to $15.7 Billion in Broadcom Financing to Buy OpenAI Chips",
+      "excerpt": "Oracle has reportedly arranged up to $15.7 billion in financing from Broadcom to purchase OpenAI's custom AI chips as its data center spending continues to climb.",
+      "category": "business",
+      "eyebrow": "Companies & Business",
+      "newsType": "news",
+      "type": "normal",
+      "date": "30/12/2026",
+      "readTime": "3 min read",
+      "isPublished": true,
+      "authorSlug": "business-standard-editorial-desk",
+      "image": "/images/illustrations/oracle-broadcom-openai-chip-financing.webp",
+      "imageAlt": "Conceptual editorial illustration of a stock trader, Oracle branding and an AI semiconductor chip, representing the reported Broadcom financing for OpenAI's custom processors.",
+      "keywords": [
+        "Oracle Broadcom loan",
+        "Oracle OpenAI deal",
+        "OpenAI Jalapeño chip",
+        "Oracle stock news",
+        "ORCL stock",
+        "Broadcom stock news",
+        "AVGO stock",
+        "Oracle $15.7 billion financing",
+        "OpenAI custom AI chip",
+        "Oracle AI data center spending",
+        "AI chip financing",
+        "Oracle news today",
+        "AI infrastructure investment",
+        "Oracle supplier financing"
+      ],
+      "keyTakeaways": [
+        "The Information reported that Oracle arranged to borrow up to $15.7 billion from Broadcom to buy OpenAI's custom Jalapeño chips.",
+        "Reuters could not immediately independently verify the report, and neither company's regulatory filing identifies the other as its counterparty.",
+        "Oracle's disclosed financing agreement carries a fixed annual interest rate of 5.5% and permits borrowing through March 29, 2029.",
+        "Oracle reported no outstanding borrowings under the agreement as of November 30, 2026.",
+        "Oracle's capital expenditures increased to $59.3 billion in the first half of fiscal 2027 from $20.5 billion a year earlier."
+      ],
+      "quote": "",
+      "quoteAuthor": "",
+      "quoteContext": "",
+      "quoteSource": "",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Oracle has reportedly arranged to borrow up to $15.7 billion from Broadcom to purchase OpenAI's custom-designed Jalapeño artificial intelligence chips, according to a December 29 report by The Information citing people familiar with the matter."
+        },
+        {
+          "type": "paragraph",
+          "text": "Under the reported arrangement, Oracle could own the chips and lease them to OpenAI. The total value of its equipment purchases could exceed the financing commitment. The Information described the arrangement as the first of its kind for OpenAI's custom processor."
+        },
+        {
+          "type": "paragraph",
+          "text": "Reuters said it could not immediately independently verify the report. Oracle, Broadcom and OpenAI did not immediately respond to requests for comment. Both Oracle and Broadcom have separately disclosed financing agreements of up to $15.7 billion in regulatory filings, but neither company identified the other party."
+        },
+        {
+          "type": "heading",
+          "text": "What Oracle and Broadcom Filings Show"
+        },
+        {
+          "type": "paragraph",
+          "text": "Oracle's latest quarterly report describes a secured term loan agreement with an unnamed supplier. The financing is restricted to specified equipment purchases for approved data center projects and related transaction costs. Oracle may draw funds in separate amounts through March 29, 2029, subject to the agreement's conditions."
+        },
+        {
+          "type": "paragraph",
+          "text": "The loan carries a fixed annual interest rate of 5.5%. Each borrowing matures five years after its funding date, with principal and interest repaid over 20 equal quarterly installments. Oracle reported no outstanding borrowings under the agreement as of November 30, 2026."
+        },
+        {
+          "type": "paragraph",
+          "text": "Broadcom's annual report describes a similar financing commitment agreed in October with an unnamed customer to support purchases of AI server racks. The agreement has the same March 2029 borrowing deadline and five-year maturity for individual loans. The equipment serves as collateral, and Broadcom reported that no loans had been drawn as of November 1."
+        },
+        {
+          "type": "paragraph",
+          "text": "The similarities between the two agreements support the reported connection, but the filings alone do not establish that Oracle and Broadcom are counterparties to the same transaction."
+        },
+        {
+          "type": "paragraph",
+          "text": "Oracle's agreement also allows early repayment without penalties, although prepayment is required under certain circumstances. The $15.7 billion figure represents the maximum financing commitment rather than money already borrowed or spent. The eventual borrowing cost will depend on the amount drawn and the timing of those withdrawals."
+        },
+        {
+          "type": "heading",
+          "text": "Why the OpenAI Chip Deal Matters"
+        },
+        {
+          "type": "paragraph",
+          "text": "OpenAI unveiled Jalapeño in June. Developed with Broadcom, the processor is designed for AI inference, the computing process that allows applications such as ChatGPT to generate responses to user requests."
+        },
+        {
+          "type": "paragraph",
+          "text": "A leasing arrangement could give OpenAI access to additional computing infrastructure without requiring it to pay the entire equipment purchase price upfront. Oracle could expand its cloud infrastructure business while spreading equipment financing costs over several years. The proposed lease terms have not been publicly disclosed."
+        },
+        {
+          "type": "paragraph",
+          "text": "For Broadcom, financing purchases of its own technology could support equipment sales while introducing exposure to customer repayment risk. The potential combination of supplier and lender roles highlights the increasingly complex financing structures behind the expansion of AI infrastructure."
+        },
+        {
+          "type": "paragraph",
+          "text": "The five-year repayment period is also significant because AI hardware can lose economic value as newer processors become available. Borrowing obligations remain in place even if equipment demand, utilization or pricing weakens before the financing has been fully repaid."
+        },
+        {
+          "type": "heading",
+          "text": "Oracle's AI Spending Surges"
+        },
+        {
+          "type": "paragraph",
+          "text": "The reported arrangement comes as Oracle significantly increases spending on computing infrastructure. Its capital expenditures rose to $59.3 billion in the six months ended November 30, 2026, from $20.5 billion in the corresponding period a year earlier, an increase of approximately 189%."
+        },
+        {
+          "type": "paragraph",
+          "text": "Oracle attributed most of that increase to data center expansion. The company expects capital spending for fiscal 2027 to exceed the previous year's total as it expands existing facilities and establishes new locations to meet demand for cloud services."
+        },
+        {
+          "type": "paragraph",
+          "text": "The company has also raised substantial funding through equity markets. Public offerings of common stock generated approximately $29.8 billion in net proceeds during the first half of fiscal 2027, including $9.9 billion during the second quarter."
+        },
+        {
+          "type": "paragraph",
+          "text": "Supplier financing provides an additional way to fund equipment purchases. However, any borrowing under the agreement would create new repayment obligations alongside Oracle's existing infrastructure and financing commitments."
+        },
+        {
+          "type": "heading",
+          "text": "What Investors Should Watch Next"
+        },
+        {
+          "type": "paragraph",
+          "text": "The financial implications will depend partly on how much of the available financing Oracle uses, when the equipment enters service and whether the infrastructure generates sufficient revenue relative to financing, operating and equipment depreciation costs."
+        },
+        {
+          "type": "paragraph",
+          "text": "Future regulatory filings may provide further information about borrowing under the agreement. Direct confirmation from Oracle, Broadcom or OpenAI would also help establish whether the two disclosed financing commitments relate to the same transaction and clarify the proposed leasing structure."
+        },
+        {
+          "type": "paragraph",
+          "text": "For now, the financing agreements disclosed by Oracle and Broadcom are documented in their regulatory filings, while the reported connection between the companies and the proposed purchase of OpenAI's chips remain unconfirmed by the companies themselves."
+        }
+      ],
+      "whyItMatters": "The reported financing arrangement highlights how technology companies are exploring supplier-backed funding to support the expensive expansion of AI infrastructure. If confirmed, it would also illustrate how equipment suppliers can assume additional credit exposure while supporting customer purchases.",
+      "whatToWatch": "Official confirmation from Oracle, Broadcom or OpenAI, future borrowing disclosures, equipment deployment schedules, potential leasing terms and Oracle's full-year capital expenditure outlook.",
+      "sources": [
+        {
+          "name": "Oracle Corporation — Quarterly Report for the Period Ended November 30, 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+          "type": "Primary regulatory filing"
+        },
+        {
+          "name": "Broadcom Inc. — Annual Report for the Fiscal Year Ended November 1, 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+          "type": "Primary regulatory filing"
+        },
+        {
+          "name": "The Information — Oracle Borrowing Up To $16 Billion to Buy OpenAI's Jalapeño Chips",
+          "url": "https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips",
+          "type": "Original news reporting"
+        },
+        {
+          "name": "Reuters — Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, The Information reports",
+          "url": "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/",
+          "type": "News agency reporting"
+        }
+      ],
+      "updatedAt": "2026-12-30T04:30:00Z",
+      "verificationNote": "Verified on December 30, 2026. Oracle's financing commitment, interest rate, repayment structure, borrowing deadline, outstanding borrowing status, capital expenditures, spending outlook and equity offering proceeds were checked against its quarterly SEC filing. Broadcom's financing commitment, maturity terms, collateral arrangements and loan draw status were checked against its annual SEC filing. The reported connection between Oracle and Broadcom, the intended purchase of OpenAI's Jalapeño chips and the proposed leasing structure are attributed to The Information and Reuters reporting. Neither company's regulatory filing identifies the other as its counterparty, and the reported transaction has not been independently confirmed by Reuters or publicly confirmed by the companies.",
+      "editorialReviewRequired": false
     }
 
   ],
@@ -10763,6 +10929,231 @@
       "updatedAt": "2026-12-29T04:56:16Z",
       "verificationNote": "Verified on December 29, 2026. The November goods deficit, import and export totals, percentage changes and capital goods figures were checked against the U.S. Census Bureau's December 28 Advance Economic Indicators Report. The previous trade deficit record and reported relationship between AI infrastructure investment and capital goods imports were checked against Reuters and Bloomberg reporting. The Census Bureau does not separately quantify AI-related imports in this release. Second- and third-quarter real GDP growth rates and the January 28 GDP release date were verified against the Bureau of Economic Analysis. The December 23 GDPNow estimate and January 4 update date were confirmed against the Atlanta Federal Reserve. The estimated contribution of net exports to fourth-quarter GDP was attributed to Reuters reporting. The January 7 comprehensive trade release date was attributed to Bloomberg reporting. Trade figures are preliminary, seasonally adjusted, expressed in nominal dollars and subject to revision. The supplied image is a conceptual editorial illustration and does not establish any specific shipping company's involvement in the reported trade figures.",
       "editorialReviewRequired": false
+    },
+    {
+      "id": 46,
+      "slug": "us-power-grid-emergency-coal-plants-five-states",
+      "metaTitle": "US Power Grid Emergency: Coal Orders Cover 5 States",
+      "metaDescription": "U.S. emergency energy orders keep coal plants in five states available through March 2027 amid rising electricity demand and winter blackout risks.",
+      "title": "U.S. Orders Coal Plants in Five States to Stay Available as Winter Power Demand Rises",
+      "excerpt": "Six federal emergency orders keep coal plants in five states available into March 2027, with the Minnesota order taking effect December 31 amid rising electricity demand.",
+      "category": "economy",
+      "eyebrow": "Economy & Public Policy",
+      "newsType": "news",
+      "type": "normal",
+      "date": "30/12/2026",
+      "readTime": "3 min read",
+      "isPublished": true,
+      "authorSlug": "business-standard-editorial-desk",
+      "image": "/images/illustrations/us-power-grid-emergency-five-states.webp",
+      "imageAlt": "Editorial illustration of a coal-fired power plant with smokestacks and generating facilities, representing U.S. emergency energy orders to maintain winter power grid reliability.",
+      "keywords": [
+        "US power grid emergency",
+        "power grid emergency 2026",
+        "which states have a power grid emergency",
+        "winter blackouts 2027",
+        "DOE emergency order",
+        "Section 202(c)",
+        "coal power plants",
+        "US electricity shortage",
+        "electrical grid",
+        "electricity prices 2027",
+        "why is my electric bill going up",
+        "data center power demand",
+        "NERC winter reliability assessment",
+        "Sherco power plant",
+        "US energy policy",
+        "US economy news"
+      ],
+      "keyTakeaways": [
+        "The U.S. Department of Energy issued six emergency orders between December 11 and 18 covering coal plants in Colorado, Indiana, Minnesota, Tennessee and Washington.",
+        "Minnesota's Sherburne County Generating Station order takes effect December 31, 2026, and remains in place through March 31, 2027.",
+        "NERC forecasts higher winter peak electricity demand in 21 of its 23 North American assessment areas.",
+        "A federal appeals court invalidated an earlier emergency order for Michigan's J.H. Campbell coal plant, but that ruling did not automatically cancel the latest orders.",
+        "The Energy Information Administration forecasts a 2.8% increase in average U.S. residential electricity prices in 2027."
+      ],
+      "quote": "",
+      "quoteAuthor": "",
+      "quoteContext": "",
+      "quoteSource": "",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "A federal emergency order requiring part of Minnesota's Sherburne County Generating Station to remain available for electricity generation takes effect Thursday, December 31, as the U.S. Department of Energy seeks to reduce winter blackout risks amid rising power demand."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Minnesota directive is among six emergency orders issued by Energy Secretary Chris Wright between December 11 and 18 covering coal-fired power plants in Colorado, Indiana, Minnesota, Tennessee and Washington. The orders extend into March 2027."
+        },
+        {
+          "type": "paragraph",
+          "text": "Unit 1 at the Minnesota facility, commonly known as Sherco, had been scheduled for retirement at the end of 2026. The federal order requires the unit to remain available through March 31."
+        },
+        {
+          "type": "paragraph",
+          "text": "The emergency orders do not establish that widespread electricity outages are currently occurring in the five states. They are intended to preserve generating capacity that grid operators may need during severe weather or periods of unusually high electricity demand."
+        },
+        {
+          "type": "heading",
+          "text": "Which Power Plants Are Covered?"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Department of Energy's official records identify six power stations covered by the December orders. Washington's Centralia Generating Facility Unit 2 must remain available through March 11, while Tennessee's Cumberland Fossil Plant order continues through March 14."
+        },
+        {
+          "type": "paragraph",
+          "text": "In Indiana, the orders cover Units 17 and 18 at the R.M. Schahfer Generating Station and Unit 2 at the F.B. Culley Generating Station. Both directives remain in effect through March 18."
+        },
+        {
+          "type": "paragraph",
+          "text": "Colorado's Craig Station Unit 1 is covered through March 24, while Minnesota's Sherco Unit 1 must remain available through March 31."
+        },
+        {
+          "type": "paragraph",
+          "text": "The orders were issued under Section 202(c) of the Federal Power Act, which gives the Department of Energy authority to respond to electricity supply emergencies under specified circumstances."
+        },
+        {
+          "type": "paragraph",
+          "text": "The five-state group does not represent the full extent of federal emergency energy measures. Earlier orders also affect facilities in Florida, Maryland, Michigan and Pennsylvania. On December 29, Wright separately issued an emergency order addressing generating capacity concerns in Guam."
+        },
+        {
+          "type": "heading",
+          "text": "Why the Energy Department Is Intervening"
+        },
+        {
+          "type": "paragraph",
+          "text": "The North American Electric Reliability Corporation, or NERC, forecasts higher winter peak electricity demand in 21 of its 23 assessment areas. Its winter reliability assessment identifies expanding data centers, industrial electricity consumption and broader electrification as major contributors to rising demand."
+        },
+        {
+          "type": "paragraph",
+          "text": "NERC expects available electricity resources to be sufficient under normal winter conditions. However, prolonged and widespread extreme cold could create supply shortages in some regions, particularly if natural gas deliveries to power plants are disrupted."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Tennessee Valley Authority told federal officials that without an emergency order it expected to fall approximately 1,000 megawatts short of its winter planning reserve target."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Cumberland Fossil Plant's two generating units have a combined nameplate capacity of 2,210 megawatts. However, the facility's existing air permit restricts their simultaneous operation. Unit 1 had previously been scheduled to retire at the end of 2026."
+        },
+        {
+          "type": "paragraph",
+          "text": "The federal directive allows the Tennessee Valley Authority to operate the facility as needed to maintain sufficient electricity generation while considering the cost of dispatching available resources."
+        },
+        {
+          "type": "heading",
+          "text": "Court Ruling Raises Questions About Emergency Authority"
+        },
+        {
+          "type": "paragraph",
+          "text": "The federal government's approach to delaying coal plant retirements faces legal scrutiny. On September 11, the U.S. Court of Appeals for the District of Columbia Circuit invalidated the Department of Energy's initial emergency order covering Michigan's J.H. Campbell coal plant."
+        },
+        {
+          "type": "paragraph",
+          "text": "The court concluded that the initial order exceeded the department's statutory authority under Section 202(c). On December 4, the court denied the government's request for rehearing."
+        },
+        {
+          "type": "paragraph",
+          "text": "The ruling concerned a specific emergency order and did not automatically invalidate the December directives covering coal plants in the five states. Michigan's Campbell facility remains subject to a separate, subsequent federal order that runs through February 12, 2027."
+        },
+        {
+          "type": "paragraph",
+          "text": "The dispute highlights competing views over the appropriate use of federal emergency authority. Opponents question whether extended plant operations are necessary and raise concerns about electricity costs, environmental consequences and state-approved retirement plans. The Department of Energy maintains that preserving available generation can strengthen grid reliability during periods of high demand."
+        },
+        {
+          "type": "heading",
+          "text": "What It Means for Electricity Bills"
+        },
+        {
+          "type": "paragraph",
+          "text": "For households and businesses, the policy involves balancing reliable electricity supplies against the cost of maintaining older generating facilities. Industrial operations, data centers and residential customers all depend on dependable electricity service, particularly during severe winter weather."
+        },
+        {
+          "type": "paragraph",
+          "text": "The U.S. Energy Information Administration estimates that average residential electricity prices increased by 5.3% in 2026, reaching approximately 18 cents per kilowatt-hour."
+        },
+        {
+          "type": "paragraph",
+          "text": "In its December Short-Term Energy Outlook, the agency forecasts a further increase of 2.8% in 2027, bringing average residential prices to nearly 19 cents per kilowatt-hour. Rising transmission and distribution expenses are among the factors contributing to electricity price increases."
+        },
+        {
+          "type": "paragraph",
+          "text": "These figures represent national electricity price estimates and forecasts. They do not establish that the federal emergency orders are responsible for the projected increases, and actual household electricity bills will depend on local utility rates and consumption."
+        },
+        {
+          "type": "paragraph",
+          "text": "The financial impact of keeping individual coal plants available will depend on factors including their operating requirements, maintenance expenses, fuel costs and the regulatory treatment of those expenses."
+        },
+        {
+          "type": "heading",
+          "text": "What Happens Next?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Minnesota's Sherco order takes effect December 31, adding another federal requirement intended to preserve electricity generating capacity during the winter months."
+        },
+        {
+          "type": "paragraph",
+          "text": "Grid operators will monitor weather conditions, electricity consumption and available generating resources as winter progresses. Further legal challenges, utility cost recovery proceedings and updated electricity demand forecasts could help clarify the longer-term consequences of the emergency orders."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Energy Information Administration is scheduled to release its next Short-Term Energy Outlook on January 12, 2027, providing updated projections for electricity prices, energy consumption and fuel markets."
+        }
+      ],
+      "whyItMatters": "Federal decisions to delay coal plant retirements affect electricity reliability, utility operating costs, household energy expenses and the transition toward different sources of power generation. Rising demand from data centers and industrial facilities is also increasing pressure on electricity infrastructure.",
+      "whatToWatch": "The December 31 implementation of the Sherco emergency order, extreme winter weather, regional electricity demand, further court challenges, utility cost recovery proceedings and the EIA's January 12, 2027, energy outlook.",
+      "sources": [
+        {
+          "name": "U.S. Department of Energy — 2026 Section 202(c) Emergency Orders",
+          "url": "https://www.energy.gov/ceser/2026-doe-202c-orders",
+          "type": "Primary official record"
+        },
+        {
+          "name": "U.S. Department of Energy — Sherburne County Emergency Order No. 202-26-59",
+          "url": "https://www.energy.gov/ceser/federal-power-act-section-202c-sherburne-county-order-no-202-26-59",
+          "type": "Primary government order"
+        },
+        {
+          "name": "U.S. Department of Energy — Energy Department Keeps Tennessee Coal Plant Online to Prevent Blackouts",
+          "url": "https://www.energy.gov/articles/energy-department-keeps-tennessee-coal-plant-online-prevent-blackouts",
+          "type": "Official government announcement"
+        },
+        {
+          "name": "U.S. Department of Energy — Energy Secretary Acts to Prevent Blackouts in Guam, December 29, 2026",
+          "url": "https://www.energy.gov/articles/energy-secretary-acts-prevent-blackouts-guam",
+          "type": "Official government announcement"
+        },
+        {
+          "name": "North American Electric Reliability Corporation — 2026-2027 Winter Reliability Assessment",
+          "url": "https://www.nerc.com/globalassets/programs/rapa/ra/2026-2027_wra.pdf",
+          "type": "Primary grid reliability assessment"
+        },
+        {
+          "name": "U.S. Energy Information Administration — Short-Term Energy Outlook, December 2026",
+          "url": "https://www.eia.gov/outlooks/steo/archives/dec26.pdf",
+          "type": "Official energy forecast"
+        },
+        {
+          "name": "U.S. Court of Appeals for the District of Columbia Circuit — Michigan v. Department of Energy, No. 25-1159, September 11, 2026",
+          "url": "https://media.cadc.uscourts.gov/opinions/docs/2026/09/25-1159.pdf",
+          "type": "Primary court judgment"
+        },
+        {
+          "name": "Michigan Attorney General — Federal Court Denies DOE Rehearing on Campbell Coal Plant Order, December 7, 2026",
+          "url": "https://www.michigan.gov/ag/news/press-releases/2026/12/07/federal-court-denies-doe-rehearing-on-campbell-coal-plant-order",
+          "type": "Official legal update"
+        },
+        {
+          "name": "U.S. Energy Information Administration — Short-Term Energy Outlook Release Schedule",
+          "url": "https://www.eia.gov/outlooks/steo/release_schedule.php",
+          "type": "Official publication schedule"
+        }
+      ],
+      "updatedAt": "2026-12-30T05:16:00Z",
+      "verificationNote": "Verified on December 30, 2026. The six emergency orders, affected generating stations, generating units and effective dates were checked against the U.S. Department of Energy's official Section 202(c) records. The December 31 implementation of the Sherco order and December 29 Guam emergency announcement were checked against separate DOE publications. Tennessee generating capacity and reserve margin figures were checked against the department's official announcement. Winter electricity demand projections and regional reliability risks were checked against NERC's 2026-2027 Winter Reliability Assessment. The September court ruling and December rehearing denial were checked against the court judgment and the Michigan Attorney General's official update. Residential electricity price estimates and forecasts were checked against EIA's December 2026 Short-Term Energy Outlook. The next EIA release date was checked against its official publication schedule. The emergency orders are preventive measures and do not establish that widespread blackouts are currently occurring. The electricity price forecasts do not measure the specific financial impact of the emergency orders. The accompanying image is an editorial illustration and does not document current operating conditions at a specific power plant.",
+      "editorialReviewRequired": false
     }
 
 
@@ -14148,6 +14539,198 @@
       ],
       "updatedAt": "2026-12-29T05:31:33Z",
       "verificationNote": "Verified on December 29, 2026. Bank of America's reported cybersecurity allocation, annual technology budget, AI-related security spending and executive remarks from KeyCorp, Zions Bancorporation and JPMorgan Chase were checked against Reuters reporting published December 28. Federal Reserve cybersecurity monitoring and technology risk management statements were verified against Michelle Bowman's official December 15 Senate testimony. Aon and Marsh cyber insurance claims figures were checked against Insurance Business reporting and represent claims across multiple industries, not exclusively banking or confirmed AI-related incidents. Deposit insurance coverage and its limitations were checked against official FDIC guidance, while electronic fund transfer protections were checked against CFPB guidance. No aggregate industrywide cybersecurity spending increase is claimed. Potential impacts on bank profitability and future technology investment are editorial analysis rather than confirmed financial outcomes. The supplied image is a conceptual editorial illustration and does not depict an actual cybersecurity incident.",
+      "editorialReviewRequired": false
+    },
+    {
+      "id": 27,
+      "slug": "federal-reserve-fednow-cross-border-payments-january-2027",
+      "metaTitle": "FedNow Cross-Border Payment Changes Start January 4",
+      "metaDescription": "FedNow will support the U.S. portion of certain international payments from January 4, 2027. Learn how participating banks and their customers will be affected.",
+      "title": "FedNow to Support U.S. Leg of Cross-Border Payments Starting January 4",
+      "excerpt": "Enrolled U.S. banks and credit unions will be able to use FedNow for the domestic portion of certain international payments from January 4, 2027, while correspondent banks handle the overseas portion.",
+      "category": "finance",
+      "eyebrow": "Banking & Finance",
+      "newsType": "news",
+      "type": "normal",
+      "date": "30/12/2026",
+      "readTime": "3 min read",
+      "isPublished": true,
+      "authorSlug": "business-standard-editorial-desk",
+      "image": "/images/illustrations/federal-reserve-fednow-cross-border-payments.webp",
+      "imageAlt": "Editorial illustration of FedNow branding on a smartphone against a Federal Reserve-themed background, representing its expanded role in cross-border payments.",
+      "keywords": [
+        "FedNow",
+        "FedNow cross-border payments",
+        "what is FedNow",
+        "FedNow January 2027",
+        "Federal Reserve instant payments",
+        "FedNow international transfers",
+        "how does FedNow work",
+        "is FedNow a digital dollar",
+        "FedNow vs CBDC",
+        "FedNow participating banks",
+        "cross-border payment processing",
+        "Regulation J amendment",
+        "correspondent banking",
+        "US banking news",
+        "Federal Reserve payment system"
+      ],
+      "keyTakeaways": [
+        "Beginning January 4, 2027, enrolled financial institutions can use FedNow for the domestic portion of certain international payments.",
+        "The international portion will continue to move through correspondent banking arrangements, so instant end-to-end delivery is not guaranteed.",
+        "Cross-border participation requires separate enrollment and is intended to remain optional until at least 2028.",
+        "Existing anti-money laundering, sanctions and consumer protection obligations remain unchanged.",
+        "FedNow is a payment infrastructure service for financial institutions, not a digital currency or standalone consumer payment application."
+      ],
+      "quote": "more seamless environment for international payment activity",
+      "quoteAuthor": "Nick Stanescu",
+      "quoteContext": "Chief FedNow executive, describing the objective of expanded cross-border payment capabilities in a December 4, 2026, announcement.",
+      "quoteSource": "https://www.frbservices.org/news/press-releases/fednow-enables-cross-border-capabilities/",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "U.S. banks and credit unions will be able to use the Federal Reserve's FedNow Service for the domestic portion of certain international payments beginning January 4, 2027, expanding the role of the country's instant payment infrastructure."
+        },
+        {
+          "type": "paragraph",
+          "text": "The upcoming change follows a final rule announced by the Federal Reserve Board on December 1 and a separate implementation announcement issued by Federal Reserve Financial Services on December 4."
+        },
+        {
+          "type": "paragraph",
+          "text": "The new functionality applies to financial institutions that enroll separately for cross-border transactions. FedNow will handle the U.S. portion of qualifying payments, while the international portion will continue to move through established correspondent banking arrangements."
+        },
+        {
+          "type": "paragraph",
+          "text": "For households and businesses, the distinction is important. Although domestic settlement could become faster, the overall delivery time and cost of an international payment will still depend on the financial institutions involved, compliance reviews and payment systems operating outside the United States."
+        },
+        {
+          "type": "heading",
+          "text": "What the New Federal Reserve Rule Changes"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Federal Reserve Board finalized amendments to Regulation J on December 1, 2026. The final rule was published in the Federal Register on December 4 and is scheduled to take effect on January 4, 2027."
+        },
+        {
+          "type": "paragraph",
+          "text": "Under the revised regulation, FedNow participants can use intermediary banks other than Federal Reserve Banks when transferring funds through the service. The amendment brings FedNow's regulatory framework closer to that of the Fedwire Funds Service, which already accommodates intermediary banking arrangements."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Board did not introduce additional intermediary eligibility requirements, a separate registry or new risk-management standards under Regulation J. It concluded that the correspondent banking arrangements available to FedNow participants would be substantially similar to arrangements already used through Fedwire."
+        },
+        {
+          "type": "paragraph",
+          "text": "The final rule also permits Federal Reserve Banks to rely on an intermediary bank's identifying number when processing a payment order, provided they are unaware of an inconsistency between that number and the bank's name. Reserve Banks are not required to detect such inconsistencies."
+        },
+        {
+          "type": "heading",
+          "text": "How FedNow Cross-Border Payments Would Work"
+        },
+        {
+          "type": "paragraph",
+          "text": "Consider a U.S. business making a payment to an overseas supplier. Its participating bank could use FedNow to transfer the domestic portion of the payment to a U.S. correspondent bank. The intermediary would then use existing international banking arrangements to move the funds toward the supplier's bank."
+        },
+        {
+          "type": "paragraph",
+          "text": "The reverse process could also support incoming international transactions. Enrolled institutions may use the expanded functionality for customers sending payments abroad or receiving funds from overseas."
+        },
+        {
+          "type": "paragraph",
+          "text": "Federal Reserve Financial Services identified international payroll, corporate payments, treasury management, insurance claims and property-related transfers as potential applications of the new functionality."
+        },
+        {
+          "type": "paragraph",
+          "text": "Participating institutions will use enhanced ISO 20022 payment message formats that were previously tested with early adopters. These formats carry more detailed transaction information and are intended to improve payment transparency and traceability."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nick Stanescu, chief FedNow executive, said the expansion is intended to create a \"more seamless environment for international payment activity.\""
+        },
+        {
+          "type": "heading",
+          "text": "Participation Remains Optional for Banks"
+        },
+        {
+          "type": "paragraph",
+          "text": "Customers should not assume that every bank already participating in FedNow will offer international payment functionality on January 4. Financial institutions must enroll separately to send or receive qualifying cross-border payments through the service."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Federal Reserve Banks intend to keep participation in the cross-border functionality optional until at least 2028. If they subsequently decide to make receipt of these payments mandatory, the Federal Reserve Board expects them to seek to provide participating institutions with at least 12 months' notice."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Board also confirmed that FedNow participants can continue using the existing \"accept without posting\" feature. Under applicable conditions, the feature allows a receiving institution to request additional time to determine whether to accept a payment order, including when further compliance checks are necessary."
+        },
+        {
+          "type": "paragraph",
+          "text": "Existing obligations under the Bank Secrecy Act, anti-money laundering regulations, sanctions requirements and consumer protection laws remain unchanged. These obligations are governed by applicable laws and regulations outside the amended provisions of Regulation J."
+        },
+        {
+          "type": "heading",
+          "text": "FedNow Is Not a Digital Dollar"
+        },
+        {
+          "type": "paragraph",
+          "text": "The expansion does not establish a U.S. central bank digital currency, commonly known as a CBDC. FedNow is a payment infrastructure service that allows participating banks and credit unions to transfer existing funds between financial institutions."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Federal Reserve has stated that FedNow is neither a new currency nor a mechanism for eliminating cash. The central bank has not decided whether to issue a CBDC and has indicated that issuing one would require congressional authorization."
+        },
+        {
+          "type": "paragraph",
+          "text": "FedNow also does not operate as a standalone consumer mobile application. Individuals and businesses access payment capabilities through services provided by participating banks and credit unions, which may integrate the infrastructure into their existing banking platforms."
+        },
+        {
+          "type": "heading",
+          "text": "What Customers and Businesses Should Expect"
+        },
+        {
+          "type": "paragraph",
+          "text": "FedNow launched in July 2023 and operates continuously, including weekends and federal holidays. Its expanded functionality could reduce certain domestic settlement delays within international transactions and improve cash management for some businesses."
+        },
+        {
+          "type": "paragraph",
+          "text": "However, the January 4 implementation does not guarantee that every international transfer will become faster or cheaper. Overall processing times, available destinations, currency conversion costs and customer fees will continue to depend on the participating institutions and their international banking arrangements."
+        },
+        {
+          "type": "paragraph",
+          "text": "The next measure of progress will be how many financial institutions adopt the new capability and how effectively they integrate FedNow with correspondent banking networks. Customers interested in the service should check with their bank or credit union about availability, applicable fees and expected delivery times."
+        }
+      ],
+      "whyItMatters": "The expansion of FedNow could modernize the domestic settlement process for certain international transactions, helping participating financial institutions and businesses manage payments and cash flow more efficiently. Overall speed and cost will remain dependent on the complete international payment chain.",
+      "whatToWatch": "The January 4, 2027, implementation date, enrollment by banks and credit unions, customer service availability, international banking partnerships, transaction fees and actual delivery times.",
+      "sources": [
+        {
+          "name": "Federal Reserve Board — Final Rule Allowing Intermediary Banks in FedNow Transfers, December 1, 2026",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+          "type": "Primary official announcement"
+        },
+        {
+          "name": "Federal Reserve Financial Services — FedNow Service Enables Cross-Border Transaction Capabilities, December 4, 2026",
+          "url": "https://www.frbservices.org/news/press-releases/fednow-enables-cross-border-capabilities/",
+          "type": "Primary official announcement"
+        },
+        {
+          "name": "Federal Register — Regulation J Final Rule, December 4, 2026",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-04/html/2026-24595.htm",
+          "type": "Official regulatory text"
+        },
+        {
+          "name": "Federal Reserve Board — FedNow Service Frequently Asked Questions",
+          "url": "https://www.federalreserve.gov/paymentsystems/fednow_faq.htm",
+          "type": "Official guidance"
+        },
+        {
+          "name": "Federal Reserve Financial Services — FedNow Cross-Border Transaction Capabilities, December 17, 2026",
+          "url": "https://www.frbservices.org/news/fed360/issues/fednow-service-enables-cross-border-transaction-capabilities/",
+          "type": "Official explanatory update"
+        }
+      ],
+      "updatedAt": "2026-12-30T05:41:00Z",
+      "verificationNote": "Verified on December 30, 2026, against the Federal Reserve Board's December 1 final rule announcement, Federal Reserve Financial Services' December 4 implementation announcement and December 17 explanatory update, the Federal Register final rule and the Federal Reserve's FedNow FAQs. The January 4, 2027, effective date, domestic settlement scope, intermediary banking provisions, participation requirements, intended optional participation period, compliance provisions and quotation attribution were checked against official sources. The supplier payment example is illustrative. Potential effects on transaction speed, fees and cash management are editorial analysis rather than guaranteed outcomes. The accompanying image is an AI-generated conceptual editorial illustration. Its smartphone display represents FedNow branding and does not depict an actual standalone FedNow consumer application.",
       "editorialReviewRequired": false
     }
     
@@ -20248,6 +20831,223 @@
       "updatedAt": "2026-12-29T06:05:06Z",
       "verificationNote": "Verified on December 29, 2026. The Pentagon's removal decision, notice date, scheduled publication date and ability to relist CXMT were checked against Federal Register public-inspection document 2026-26493. The final published Federal Register page was not independently accessible at the time of review. The legal reasoning was checked against the August 18 judgment of the U.S. Court of Appeals for the District of Columbia Circuit in the Hesai Technology case. Separate federal procurement restrictions and their effective date were checked against Section 5949 of the FY2023 National Defense Authorization Act. Company background, financial performance, IPO figures and policy developments are attributed to Reuters. DRAM market share and stock movements are attributed to Investing.com. Stock prices reflect December 28 premarket trading, not closing figures. The removal does not constitute exoneration or eliminate separate U.S. regulatory restrictions. The accompanying image is a conceptual editorial illustration, not an authenticated photograph of an actual CXMT semiconductor product or Pentagon facility.",
       "editorialReviewRequired": false
+    },
+    {
+      "id": 26,
+      "slug": "google-gemini-ai-code-theft-cybersecurity-breach",
+      "metaTitle": "Google Gemini Hack: Code Stolen From Two AI Models",
+      "metaDescription": "Google confirms code theft involving two Gemini 4 AI models in a Christmas cyberattack. Model weight exposure remains unconfirmed.",
+      "title": "Google Says Hacker Stole Code From Two Gemini 4 AI Models",
+      "excerpt": "Google confirmed that a Christmas cyberattack on a cloud testing environment exposed code from Gemini 4 Hydrogen and Carbon, while questions about the theft of model weights remain unanswered.",
+      "category": "technology",
+      "eyebrow": "Cybersecurity",
+      "newsType": "news",
+      "type": "normal",
+      "date": "30/12/2026",
+      "readTime": "3 min read",
+      "isPublished": true,
+      "authorSlug": "technology-science-editor",
+      "image": "/images/illustrations/google-gemini-code-theft-2026.webp",
+      "imageAlt": "Conceptual editorial illustration of Google's Gemini AI logo, symbolic programming code and digital file icons, representing the confirmed theft of code from two Gemini 4 AI models.",
+      "keywords": [
+        "Google Gemini hack",
+        "Gemini code stolen",
+        "Google data breach",
+        "Google AI breach",
+        "Gemini 4 Hydrogen",
+        "Gemini 4 Carbon",
+        "was Google hacked",
+        "Gemini model weights",
+        "Google hack news today",
+        "Alphabet SEC filing",
+        "Alphabet cyberattack",
+        "FBI Google investigation",
+        "AI cybersecurity",
+        "AI model theft",
+        "GOOGL stock news",
+        "AI intellectual property theft",
+        "Google cybersecurity breach"
+      ],
+      "keyTakeaways": [
+        "Google confirmed that an attacker obtained copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon on December 24 and 25.",
+        "The attacker gained access to a standalone cloud testing environment through a vulnerability involving an employee credential.",
+        "Google reported no evidence of unauthorized access to customer, user or training data, or signs of model tampering.",
+        "The company has not confirmed whether the attacker obtained model weights or disclosed the full scope of the stolen material.",
+        "Alphabet disclosed the incident under Item 1.05 of Form 8-K, which covers material cybersecurity incidents.",
+        "The Financial Times reported that the FBI is investigating the breach, although the bureau declined to comment to Reuters."
+      ],
+      "quote": "",
+      "quoteAuthor": "",
+      "quoteContext": "",
+      "quoteSource": "",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Google has confirmed that a hacker obtained copies of code from two of its Gemini 4 artificial intelligence models after gaining unauthorized access to a cloud testing environment over the Christmas holiday."
+        },
+        {
+          "type": "paragraph",
+          "text": "The intrusion occurred on December 24 and 25 and involved versions of Gemini 4 Hydrogen and Gemini 4 Carbon. Google disclosed the breach in a cybersecurity statement on Tuesday, December 29, while parent company Alphabet reported the incident in a filing with the U.S. Securities and Exchange Commission."
+        },
+        {
+          "type": "paragraph",
+          "text": "According to Google, the attacker exploited a vulnerability involving an employee credential to access the standalone testing environment. The company's security teams subsequently blocked the unauthorized access, and Google is cooperating with law enforcement to investigate the incident and identify the person responsible."
+        },
+        {
+          "type": "heading",
+          "text": "FBI Investigation Reported"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Financial Times reported that Google had notified the Federal Bureau of Investigation and was working with the agency following the cyberattack. The FBI declined to comment when contacted by Reuters, and Google has not publicly identified a suspect."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cybersecurity specialists cited by Reuters described the incident as one of the first publicly disclosed cases of AI technology theft involving a leading Silicon Valley artificial intelligence developer."
+        },
+        {
+          "type": "heading",
+          "text": "What Google Says Was Not Affected"
+        },
+        {
+          "type": "paragraph",
+          "text": "Google reported that its investigation had found no signs of model tampering or insider involvement. The company also said it had identified no evidence of unauthorized access to customer information, user data or training datasets."
+        },
+        {
+          "type": "paragraph",
+          "text": "The company reported no indication that the attacker gained access to other Google AI models, including unreleased next-generation systems. According to Google's statement, its products and business operations continue to function normally."
+        },
+        {
+          "type": "paragraph",
+          "text": "These findings reflect the company's publicly disclosed assessment of the incident. The full technical scope and potential commercial consequences of the breach have not yet been established."
+        },
+        {
+          "type": "heading",
+          "text": "Which Gemini AI Models Were Affected?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Gemini 4 Hydrogen was introduced in November as a model designed for everyday AI applications, coding and agent-based workflows. Google made Hydrogen available across several developer, enterprise and consumer services."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gemini 4 Carbon is designed for more complex reasoning, engineering and cybersecurity-related tasks. Google's original Carbon announcement described a controlled rollout to selected cybersecurity professionals and trusted partners, with broader availability planned as the company evaluated feedback and safety measures."
+        },
+        {
+          "type": "paragraph",
+          "text": "The breach involved code associated with versions of these two models. Google has not released sufficient technical details to establish precisely which components were copied."
+        },
+        {
+          "type": "heading",
+          "text": "Were Gemini Model Weights Stolen?"
+        },
+        {
+          "type": "paragraph",
+          "text": "One of the most significant unanswered questions is whether the attacker obtained model weights. Google's cybersecurity statement and Alphabet's regulatory filing confirm the unauthorized copying of code but do not establish whether model weights were included."
+        },
+        {
+          "type": "paragraph",
+          "text": "Model weights are numerical parameters learned during AI training that help determine how a system processes information and generates responses. Software code, by comparison, contains instructions used to develop, operate or support computing systems."
+        },
+        {
+          "type": "paragraph",
+          "text": "The distinction matters because different categories of stolen technical information can carry substantially different commercial and security implications. Code associated with supporting software does not necessarily provide access to a complete, functioning AI model."
+        },
+        {
+          "type": "paragraph",
+          "text": "Google has not disclosed the quantity of code copied, its specific technical contents or the complete circumstances surrounding the employee credential vulnerability. Without those details, the severity of the intellectual property loss remains difficult to assess."
+        },
+        {
+          "type": "heading",
+          "text": "Why Alphabet's SEC Filing Matters"
+        },
+        {
+          "type": "paragraph",
+          "text": "Alphabet disclosed the breach under Item 1.05 of Form 8-K, the reporting provision that covers material cybersecurity incidents. The filing provides investors with official confirmation of the incident and outlines the company's findings disclosed to date."
+        },
+        {
+          "type": "paragraph",
+          "text": "However, the regulatory disclosure does not quantify any financial loss or establish the long-term commercial impact of the code theft. The materiality classification should not be interpreted as confirmation that the company's AI models, customer accounts or broader infrastructure have been fully compromised."
+        },
+        {
+          "type": "heading",
+          "text": "A Wider Cybersecurity Threat to AI Developers"
+        },
+        {
+          "type": "paragraph",
+          "text": "Google said the incident comes amid repeated attempts to obtain or reproduce valuable AI technology belonging to the company and other artificial intelligence developers."
+        },
+        {
+          "type": "paragraph",
+          "text": "These threats include unauthorized access to proprietary systems and attempts to reproduce aspects of AI models through distillation. Model distillation is a machine learning technique in which one model learns from another model's outputs. It can have legitimate applications, but unauthorized use may raise intellectual property and contractual concerns."
+        },
+        {
+          "type": "paragraph",
+          "text": "Google said its defensive measures include automated threat detection, safeguards against unauthorized model extraction, account enforcement and layered security controls. The company also emphasized continued cooperation with industry partners and the sharing of cybersecurity threat intelligence."
+        },
+        {
+          "type": "paragraph",
+          "text": "The incident highlights the security challenges facing companies that invest heavily in advanced AI research and computing infrastructure. Protecting intellectual property involves securing not only public-facing products but also development environments, internal software systems and employee access."
+        },
+        {
+          "type": "heading",
+          "text": "What Happens Next?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Google and law enforcement authorities are continuing their investigation into the circumstances of the breach. Further disclosures could establish the identity of the attacker, the extent of the unauthorized access and the precise nature of the information obtained."
+        },
+        {
+          "type": "paragraph",
+          "text": "Investors, customers and cybersecurity researchers will be watching for updates on whether model weights were exposed, whether the copied material has been distributed and whether the incident creates additional operational or commercial risks."
+        },
+        {
+          "type": "paragraph",
+          "text": "For now, Google has confirmed the theft of model-related code and reports that its services continue to operate normally. The company has not confirmed theft of model weights, unauthorized access to customer data or the compromise of unreleased AI systems."
+        }
+      ],
+      "whyItMatters": "The incident demonstrates that proprietary AI model code and development infrastructure are valuable targets for cybercriminals. It raises important questions about how technology companies secure employee access, protect intellectual property and disclose cybersecurity incidents to investors and customers.",
+      "whatToWatch": "Further statements from Google or Alphabet, confirmation of whether model weights were exposed, the scope of the stolen code, developments in the reported FBI investigation and any evidence that the copied material has been distributed or misused.",
+      "sources": [
+        {
+          "name": "Google — Unauthorized Exfiltration From a Testing Environment, December 29, 2026",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "type": "Primary company statement"
+        },
+        {
+          "name": "Alphabet Inc. — Form 8-K, Item 1.05: Material Cybersecurity Incidents",
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+          "type": "Primary regulatory filing"
+        },
+        {
+          "name": "Reuters — Google Says Hacker Stole Code of Two Gemini AI Models in Data Breach",
+          "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
+          "type": "Independent wire service reporting"
+        },
+        {
+          "name": "Financial Times — FBI Investigates Theft of Google's State-of-the-Art AI Model",
+          "url": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54",
+          "type": "Independent news reporting"
+        },
+        {
+          "name": "Ynetnews — FBI Investigates Theft of Google's Advanced Gemini AI Model Code",
+          "url": "https://www.ynetnews.com/business/article/b1xwl5wmxg",
+          "type": "Secondary reporting citing the Financial Times"
+        },
+        {
+          "name": "Google — Introducing Gemini 4 Carbon",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
+          "type": "Primary model announcement"
+        },
+        {
+          "name": "Google — Introducing Gemini 4 Hydrogen",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+          "type": "Primary model announcement"
+        }
+      ],
+      "updatedAt": "2026-12-30T06:30:00Z",
+      "verificationNote": "Verified on December 30, 2026. The incident dates, affected Gemini models, employee credential vulnerability, containment measures and reported absence of unauthorized access to customer, user or training data were checked against Google's December 29 cybersecurity statement and Alphabet's Form 8-K. The SEC disclosure classification was verified against Item 1.05 of the original filing. Independent reporting from Reuters was reviewed for additional context and the FBI's decision not to comment. The reported FBI investigation is attributed to the Financial Times, with additional supporting secondary reporting from Ynetnews. The full Financial Times article is subscription-restricted. Model availability and intended applications were checked against Google's original Hydrogen and Carbon product announcements, with restricted Carbon access also noted by Reuters. Theft of model weights, the complete contents of the copied code, financial losses and the attacker's identity remain unconfirmed. The accompanying image is a conceptual editorial illustration. The programming code depicted in the image is illustrative and does not represent authentic stolen Gemini code.",
+      "editorialReviewRequired": false
     }
 
   ],
@@ -23011,6 +23811,227 @@
       ],
       "updatedAt": "2026-12-29T06:24:50Z",
       "verificationNote": "Verified on December 29, 2026. Danelia's guilty plea, age, nationality, offense, maximum statutory penalty, detention status, payments to Centennial Med Supply and investigating agencies were checked against the Justice Department's December 28 announcement. The approximately $2.9 billion in submitted claims, Medicare payment suspension, escrow arrangements and banking allegations were checked against the criminal complaint and supporting affidavit filed on March 27, 2026. Operation Gold Rush background and the 2025 nationwide enforcement figures were checked against official Justice Department and CMS records. Medicare fraud reporting guidance and the telephone number were checked against Medicare.gov. Submitted claims, intended losses and actual payments are distinguished throughout the article. The plea agreement and complete court docket have not been independently reviewed. The supplied image is an editorial composite, not an unaltered government photograph or documentary evidence. The provenance of the surveillance-style component within the composite has not been independently authenticated.",
+      "formatLabel": "Public Records Briefing",
+      "editorialReviewRequired": false
+    },
+    {
+      "id": 21,
+      "slug": "hyundai-kia-80-million-engine-fire-settlement",
+      "metaTitle": "Hyundai, Kia Reach $80 Million Engine Fire Settlement",
+      "metaDescription": "Hyundai and Kia agree to an $80 million multistate settlement over engine fire risks, with additional consumer restitution and warranty benefits for eligible owners.",
+      "title": "Hyundai and Kia Agree to $80 Million Settlement Over Engine Fire Risks",
+      "excerpt": "Hyundai and Kia have agreed to pay states $80 million and expand engine protections for eligible vehicle owners following a multistate investigation. The settlement remains subject to court approval.",
+      "category": "investigation",
+      "eyebrow": "Public Records & Accountability",
+      "newsType": "news",
+      "type": "normal",
+      "date": "30/12/2026",
+      "readTime": "4 min read",
+      "isPublished": true,
+      "authorSlug": "sources-standards-editor",
+      "image": "/images/illustrations/hyundai-kia-80-million-engine-fire-settlement.webp",
+      "imageAlt": "Editorial illustration of Hyundai and Kia dealership signs, representing the proposed $80 million multistate settlement following an investigation into vehicle engine failures and fire risks.",
+      "keywords": [
+        "Hyundai Kia settlement",
+        "Hyundai Kia $80 million settlement",
+        "Hyundai engine fire",
+        "Kia engine fire",
+        "Kia engine settlement",
+        "Hyundai engine recall",
+        "Kia engine recall",
+        "Hyundai lifetime engine warranty",
+        "Kia warranty claim",
+        "Hyundai Kia affected vehicles",
+        "knock sensor detection system",
+        "attorneys general settlement",
+        "Hyundai Kia consumer restitution",
+        "Hyundai Kia engine failure investigation",
+        "vehicle safety settlement"
+      ],
+      "keyTakeaways": [
+        "Hyundai and Kia have agreed to pay $80 million to all 50 U.S. states and the District of Columbia following a multistate consumer protection investigation.",
+        "The automakers must also provide at least $6 million in additional consumer restitution for qualifying engine repair and replacement costs.",
+        "The proposed settlement identifies certain Hyundai vehicles from the 2011-2017 model years and certain Kia vehicles from the 2011-2018 model years.",
+        "Eligible vehicles may receive lifetime engine warranty protection or extended coverage of up to 15 years or 150,000 miles, subject to settlement conditions.",
+        "The agreement includes changes to warranty claim reviews, qualifying repair reimbursements and compensation for certain vehicles destroyed by engine fires.",
+        "The settlement remains subject to court approval and does not include an admission of wrongdoing by the automakers."
+      ],
+      "quote": "",
+      "quoteAuthor": "",
+      "quoteContext": "",
+      "quoteSource": "",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Hyundai and Kia have agreed to pay $80 million to resolve a multistate consumer protection investigation involving vehicles equipped with engines that could fail unexpectedly and, in some cases, catch fire."
+        },
+        {
+          "type": "paragraph",
+          "text": "The settlement was announced on Tuesday, December 29, 2026, by a bipartisan coalition of attorneys general representing all 50 U.S. states and the District of Columbia. The agreement remains subject to court approval."
+        },
+        {
+          "type": "paragraph",
+          "text": "In addition to the $80 million in payments to the states, the automakers must provide at least $6 million in additional consumer restitution for qualifying engine repair and replacement costs. The proposed settlement also includes warranty improvements and changes to how the companies investigate and process consumer claims."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hyundai and Kia have not admitted wrongdoing or liability. The proposed consent judgment states that the companies deny the factual and legal allegations and have agreed to resolve the matter without prolonged litigation."
+        },
+        {
+          "type": "heading",
+          "text": "What Hyundai and Kia Owners Could Receive"
+        },
+        {
+          "type": "paragraph",
+          "text": "The proposed settlement provides several forms of consumer relief, depending on the vehicle, engine type, nature of the failure and whether the owner satisfies the applicable eligibility requirements."
+        },
+        {
+          "type": "paragraph",
+          "text": "Under the proposed consent judgment, qualifying Group 1 vehicles would receive lifetime engine warranty coverage for damage caused by the covered defect, subject to specified conditions and exclusions."
+        },
+        {
+          "type": "paragraph",
+          "text": "Qualifying Group 2 vehicles would receive extended engine warranty protection for up to 15 years or 150,000 miles, whichever comes first, measured from the original retail delivery or in-service date, whichever occurred first."
+        },
+        {
+          "type": "paragraph",
+          "text": "Other potential benefits include loaner vehicles when available, reimbursement for qualifying rental or transportation expenses, reimbursement for certain engine repairs and compensation for vehicles destroyed by qualifying engine fires."
+        },
+        {
+          "type": "paragraph",
+          "text": "The proposed agreement also establishes a review process for certain previously denied warranty claims. The relevant review period covers the 19 months leading up to and including the settlement's effective date, subject to the terms of the consent judgment."
+        },
+        {
+          "type": "heading",
+          "text": "Which Hyundai and Kia Vehicles Are Affected?"
+        },
+        {
+          "type": "paragraph",
+          "text": "The proposed settlement covers certain vehicles equipped with gasoline direct injection and multiport injection engines, including specified Theta II, Gamma and Nu engine variants associated with covered engine defects."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vehicle schedules included in the proposed Connecticut consent judgment identify certain Hyundai vehicles from the 2011 through 2017 model years and certain Kia vehicles from the 2011 through 2018 model years."
+        },
+        {
+          "type": "paragraph",
+          "text": "Listed Hyundai models include certain versions of the Sonata, Sonata Hybrid, Santa Fe, Santa Fe Sport, Tucson and Veloster. Listed Kia models include certain versions of the Optima, Optima Hybrid, Optima Plug-in Hybrid, Sorento, Sportage, Forte, Forte Koup and Soul."
+        },
+        {
+          "type": "paragraph",
+          "text": "Not every vehicle bearing these model names or produced during these years qualifies for settlement benefits. Eligibility depends on the specific model year, engine configuration, applicable recall, nature of the failure and other settlement requirements. The proposed agreement also contains provisions covering certain vehicles recalled for the covered defect in the future."
+        },
+        {
+          "type": "paragraph",
+          "text": "Owners can contact an authorized Hyundai or Kia dealership to check their vehicle's status. They can also use the National Highway Traffic Safety Administration's official recall checker at NHTSA.gov/recalls to identify outstanding safety recalls using their vehicle identification number."
+        },
+        {
+          "type": "paragraph",
+          "text": "A safety recall search does not by itself establish eligibility for settlement compensation. Owners should consult the official settlement notices and claim instructions for the applicable requirements."
+        },
+        {
+          "type": "heading",
+          "text": "What State Investigators Found"
+        },
+        {
+          "type": "paragraph",
+          "text": "The investigation began following reports in 2019 that certain Hyundai and Kia vehicles with four-cylinder engines had caught fire while parked or being driven. State investigators also examined incidents involving unexpected engine stalling, seizure and other mechanical failures that could create safety risks."
+        },
+        {
+          "type": "paragraph",
+          "text": "According to state authorities, the problems were associated with defects involving connecting rod bearings and manufacturing issues affecting certain engine types."
+        },
+        {
+          "type": "paragraph",
+          "text": "State officials alleged that Hyundai had received reports of engine-related problems as early as 2012, while Kia had received reports as early as 2013. Hyundai initiated its first related recall in 2015, followed by Kia in 2017."
+        },
+        {
+          "type": "paragraph",
+          "text": "Between 2015 and 2021, nine recalls covered more than 2.5 million vehicles nationwide. The companies also introduced manufacturing improvements and diagnostic measures intended to identify potential engine failures."
+        },
+        {
+          "type": "paragraph",
+          "text": "The New York Attorney General's Office alleged that the automakers continued promoting vehicle safety despite knowledge of the engine problems and made it difficult for some consumers to obtain warranty coverage or reimbursement. Hyundai and Kia deny wrongdoing, and the proposed consent judgment does not constitute a judicial determination of liability."
+        },
+        {
+          "type": "heading",
+          "text": "Changes to Warranty Claim Procedures"
+        },
+        {
+          "type": "paragraph",
+          "text": "The proposed settlement requires Hyundai and Kia to follow revised procedures when evaluating warranty claims related to qualifying engine failures or fires."
+        },
+        {
+          "type": "paragraph",
+          "text": "The companies must inspect affected engines and, when necessary, carry out a more detailed examination before requesting maintenance records from consumers under the applicable claim review procedures."
+        },
+        {
+          "type": "paragraph",
+          "text": "The agreement also restricts the companies from denying qualifying warranty claims solely because a vehicle lacks the knock sensor detection system, or KSDS. The software is intended to help identify early signs of certain engine problems."
+        },
+        {
+          "type": "paragraph",
+          "text": "Separate conditions may still apply to reimbursement claims and other non-warranty benefits. Consumers must therefore review the specific eligibility requirements before assuming that all expenses will be covered."
+        },
+        {
+          "type": "heading",
+          "text": "Why the Settlement Matters for Vehicle Owners"
+        },
+        {
+          "type": "paragraph",
+          "text": "The $80 million payment is directed to the participating states rather than being distributed directly among vehicle owners. Consumer relief is provided separately through restitution, warranty coverage, qualifying reimbursements and other benefits established by the settlement."
+        },
+        {
+          "type": "paragraph",
+          "text": "Owners who have previously paid for related engine repairs may benefit from retaining relevant documentation, including repair invoices, towing receipts, rental vehicle expenses, maintenance records and written correspondence concerning denied warranty claims."
+        },
+        {
+          "type": "paragraph",
+          "text": "The proposed relief builds on existing recall programs and earlier class-action settlements involving certain Hyundai and Kia engine failures."
+        },
+        {
+          "type": "heading",
+          "text": "What Happens Next?"
+        },
+        {
+          "type": "paragraph",
+          "text": "The settlement remains subject to court approval. The proposed Connecticut consent judgment specifies January 29, 2027, as its effective date, although court approval and the applicable implementation requirements must still be considered."
+        },
+        {
+          "type": "paragraph",
+          "text": "After approval, attention will turn to owner notifications, the availability of claim forms, reimbursement deadlines and implementation of the revised warranty procedures."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hyundai and Kia owners should monitor official notifications from the automakers and state consumer protection authorities for further details. The settlement does not establish automatic compensation for every vehicle owner, and individual claims remain subject to eligibility requirements."
+        }
+      ],
+      "whyItMatters": "The proposed settlement addresses vehicle safety, corporate accountability and consumer protection. It could provide additional financial and warranty relief to eligible Hyundai and Kia owners while requiring changes to how the automakers handle engine failure claims.",
+      "whatToWatch": "Court approval, the proposed January 29, 2027, effective date in Connecticut, official owner notification letters, vehicle-specific eligibility requirements, reimbursement instructions, claim deadlines and the automakers' implementation of revised warranty procedures.",
+      "sources": [
+        {
+          "name": "California Attorney General — $80 Million Settlement With Hyundai and Kia, December 29, 2026",
+          "url": "https://www.oag.ca.gov/news/press-releases/attorney-general-bonta-secures-80-million-settlement-hyundai-kia-risk",
+          "type": "Primary government announcement"
+        },
+        {
+          "name": "New York Attorney General — Settlement and New Benefits for Car Owners, December 29, 2026",
+          "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-secures-80-million-and-new-benefits-car-owners-affected",
+          "type": "Primary government announcement"
+        },
+        {
+          "name": "CBS News — Hyundai and Kia to Pay $80 Million to Settle Engine Claims",
+          "url": "https://www.cbsnews.com/news/hyundai-kia-80-million-settlement-engine-fires/",
+          "type": "Independent news reporting"
+        },
+        {
+          "name": "National Highway Traffic Safety Administration — Official Vehicle Recall Checker",
+          "url": "https://www.nhtsa.gov/recalls",
+          "type": "Official consumer safety resource"
+        }
+      ],
+      "updatedAt": "2026-12-30T07:10:00Z",
+      "verificationNote": "Verified on December 30, 2026. Key facts, including the settlement amount, consumer restitution, owner benefits, investigation timeline, recalls and company positions, were checked against the California and New York attorney general announcements, The Korea Times and CBS News. The consent judgment and complete court docket have not been reviewed. Model-specific eligibility has not been verified.",
       "formatLabel": "Public Records Briefing",
       "editorialReviewRequired": false
     }
