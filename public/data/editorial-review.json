@@ -774,6 +774,26 @@
     "meta-texas-150-million-cambridge-analytica-settlement": {
       "status": "verified",
       "reviewedAt": "2027-01-01"
+    },
+    "jetblue-flight-delays-fort-lauderdale-faa-ground-stop": {
+      "status": "verified",
+      "reviewedAt": "2027-01-02"
+    },
+    "us-minimum-wage-increase-16-states-2027": {
+      "status": "verified",
+      "reviewedAt": "2027-01-02"
+    },
+    "fnbo-inbank-acquisition-2027": {
+      "status": "verified",
+      "reviewedAt": "2027-01-02"
+    },
+    "oil-prices-bitcoin-us-israel-iran-strikes-2027": {
+      "status": "verified",
+      "reviewedAt": "2027-01-02"
+    },
+    "iphone-ios-27-security-threat-january-2027": {
+      "status": "verified",
+      "reviewedAt": "2027-01-02"
     }
   }
 }
